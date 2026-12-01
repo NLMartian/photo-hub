@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.wrangler/
+
+# Local env secrets (R2 keys)
+.env
+.env.local
+
+# Incremental photo processing cache
+.photo-cache.json
+
+# OS & Editor
+.DS_Store
+*.log
+.vscode/
+.idea/
+
+# Photo source files & generated local WebP renditions
+photos/
+public/media/

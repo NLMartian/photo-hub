@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+:root,
+[data-theme='light'] {
+  --bg: #f6f4ef;
+  --bg-elevated: #fdfcf9;
+  --bg-subtle: #ebe7de;
+  --fg: #171614;
+  --fg-secondary: #5c5953;
+  --fg-muted: #8c877e;
+  --border: rgba(23, 22, 20, 0.09);
+  --border-strong: rgba(23, 22, 20, 0.18);
+  --accent: #8b5e3c;
+  --accent-soft: rgba(139, 94, 60, 0.11);
+  --backdrop: rgba(246, 244, 239, 0.84);
+  --frame-shadow: 0 1px 2px rgba(23, 22, 20, 0.04), 0 12px 32px -12px rgba(23, 22, 20, 0.08);
+  --frame-shadow-hover: 0 2px 6px rgba(23, 22, 20, 0.06), 0 22px 44px -14px rgba(23, 22, 20, 0.14);
+}
+
+[data-theme='dark'] {
+  --bg: #0e0e0f;
+  --bg-elevated: #151517;
+  --bg-subtle: #1e1e21;
+  --fg: #f2efe9;
+  --fg-secondary: #a29e96;
+  --fg-muted: #6b6862;
+  --border: rgba(242, 239, 233, 0.09);
+  --border-strong: rgba(242, 239, 233, 0.18);
+  --accent: #c49a6c;
+  --accent-soft: rgba(196, 154, 108, 0.14);
+  --backdrop: rgba(14, 14, 15, 0.84);
+  --frame-shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 16px 36px -14px rgba(0, 0, 0, 0.55);
+  --frame-shadow-hover: 0 4px 12px rgba(0, 0, 0, 0.45), 0 26px 52px -14px rgba(0, 0, 0, 0.72);
+}
+
+@layer base {
+  html {
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB',
+      'Microsoft YaHei', sans-serif;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg);
+    color: var(--fg);
+    transition: background-color 280ms cubic-bezier(0.22, 1, 0.36, 1),
+      color 280ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  ::selection {
+    background-color: var(--accent-soft);
+    color: var(--fg);
+  }
+}
+
+.font-serif-editorial {
+  font-family: 'Cormorant Garamond', 'Noto Serif SC', 'Songti SC', Georgia, serif;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+}
+
+/* Smooth photo reveal animation */
+@keyframes galleryFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-gallery-in {
+  animation: galleryFadeIn 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes lightboxEnter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-lightbox-in {
+  animation: lightboxEnter 200ms ease-out both;
+}

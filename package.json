@@ -1,0 +1,38 @@
+{
+  "name": "photo-hub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/sync-photos.mjs --if-missing && tsc -b && vite build",
+    "preview": "vite preview",
+    "photos:sync": "node scripts/sync-photos.mjs",
+    "photos:sync:r2": "node scripts/sync-photos.mjs --r2",
+    "photos:force": "node scripts/sync-photos.mjs --force",
+    "photos:watch": "node scripts/sync-photos.mjs --watch",
+    "photos:edit": "vite --open /?edit=1",
+    "cf:deploy": "npm run build && npx wrangler pages deploy dist"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@aws-sdk/client-s3": "^3.800.0",
+    "@tailwindcss/vite": "^4.1.7",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.5.0",
+    "chokidar": "^4.0.3",
+    "dotenv": "^16.5.0",
+    "exifr": "^7.1.3",
+    "piexifjs": "^1.0.6",
+    "sharp": "^0.34.2",
+    "tailwindcss": "^4.1.7",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5"
+  }
+}

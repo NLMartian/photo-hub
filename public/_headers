@@ -1,0 +1,13 @@
+# Cloudflare Pages HTTP Headers
+# Static hashed assets & generated photo renditions are content-addressed and immutable.
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/media/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
