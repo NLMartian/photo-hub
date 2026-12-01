@@ -18,6 +18,7 @@ dist/
 .vscode/
 .idea/
 
-# Photo source files & generated local WebP renditions
-photos/
+# Photo source files & generated local WebP renditions (keep captions.json tracked)
+photos/*
+!photos/captions.json
 public/media/
