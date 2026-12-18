@@ -69,6 +69,7 @@ interface EditDraft {
   series: string;
   tagsText: string;
   featured: boolean;
+  hidden: boolean;
   dateTaken: string;
 }
 
@@ -115,8 +116,10 @@ export default function AdminConsole({
   // Manage tab state
   const [manageQuery, setManageQuery] = useState('');
   const [manageSource, setManageSource] = useState<'all' | 'r2' | 'static'>('all');
+  const [manageVisibility, setManageVisibility] = useState<'all' | 'visible' | 'hidden'>('all');
   const [editing, setEditing] = useState<EditDraft | null>(null);
   const [savingEdit, setSavingEdit] = useState(false);
+  const [togglingHiddenId, setTogglingHiddenId] = useState<string | null>(null);
   const [deletingId, setDeletingId] = useState<string | null>(null);
   const [toast, setToast] = useState<{ type: 'ok' | 'err'; text: string } | null>(null);
 
@@ -211,6 +214,7 @@ export default function AdminConsole({
       }
       setPassword('');
       await fetchSession();
+      await onSyncRemote();
     } catch {
       setLoginError('无法连接到后台认证服务');
     } finally {
@@ -221,6 +225,7 @@ export default function AdminConsole({
   const handleLogout = async () => {
     await fetch('/api/auth/logout', { method: 'POST' }).catch(() => {});
     setSession((prev) => ({ ...prev, authenticated: false }));
+    await onSyncRemote();
   };
 
   const handleFilesSelected = useCallback(
@@ -408,6 +413,8 @@ export default function AdminConsole({
 
   const readyCount = queue.filter((i) => i.status === 'ready' || (i.status === 'error' && i.processed)).length;
 
+  const hiddenCount = useMemo(() => photos.filter((p) => p.hidden).length, [photos]);
+
   // Manage list filtering
   const filteredManagePhotos = useMemo(() => {
     const q = manageQuery.trim().toLowerCase();
@@ -415,6 +422,8 @@ export default function AdminConsole({
       const isR2 = p.sourcePath.startsWith('r2/') || p.assets.thumb.startsWith('/r2/') || /^https?:\/\//.test(p.assets.thumb);
       if (manageSource === 'r2' && !isR2) return false;
       if (manageSource === 'static' && isR2) return false;
+      if (manageVisibility === 'visible' && p.hidden) return false;
+      if (manageVisibility === 'hidden' && !p.hidden) return false;
       if (q) {
         const hay = [p.title, p.caption, p.location, p.series, p.exif.camera, ...p.tags]
           .filter(Boolean)
@@ -424,7 +433,7 @@ export default function AdminConsole({
       }
       return true;
     });
-  }, [photos, manageQuery, manageSource]);
+  }, [photos, manageQuery, manageSource, manageVisibility]);
 
   const openEditPhoto = (photo: PhotoItem) => {
     setEditing({
@@ -435,8 +444,36 @@ export default function AdminConsole({
       series: photo.series || '',
       tagsText: photo.tags.join(', '),
       featured: Boolean(photo.featured),
+      hidden: Boolean(photo.hidden),
       dateTaken: photo.dateTaken,
     });
+  };
+
+  const handleToggleHidden = async (photo: PhotoItem) => {
+    if (togglingHiddenId === photo.id) return;
+    const nextHidden = !photo.hidden;
+    setTogglingHiddenId(photo.id);
+    try {
+      const res = await fetch(`/api/admin/photos/${encodeURIComponent(photo.id)}`, {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ hidden: nextHidden }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (res.status === 401) {
+        setSession((prev) => ({ ...prev, authenticated: false }));
+        return;
+      }
+      if (!res.ok || !data.ok) {
+        throw new Error(data.error || '操作失败');
+      }
+      await onSyncRemote();
+      showToast('ok', nextHidden ? `已隐藏「${photo.title}」` : `已取消隐藏「${photo.title}」`);
+    } catch (err) {
+      showToast('err', err instanceof Error ? err.message : '操作失败');
+    } finally {
+      setTogglingHiddenId(null);
+    }
   };
 
   const handleSaveEdit = async (e: React.FormEvent) => {
@@ -454,6 +491,7 @@ export default function AdminConsole({
           series: editing.series.trim(),
           tags: parseTags(editing.tagsText),
           featured: editing.featured,
+          hidden: editing.hidden,
           dateTaken: editing.dateTaken.trim(),
         }),
       });
@@ -1190,7 +1228,7 @@ export default function AdminConsole({
           </div>
         ) : (
           /* Manage Existing Photos Tab */
-          <div className="mx-auto max-w-6xl space-y-5 px-5 py-7 sm:px-8">
+          <div className="mx-auto max-w-6xl space-y-5 px-4 py-5 sm:px-8 sm:py-7">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div
                 className="flex w-full max-w-xs items-center gap-2 rounded-full border px-3.5 py-1.5"
@@ -1206,63 +1244,114 @@ export default function AdminConsole({
                 />
               </div>
 
-              <div className="flex items-center gap-1.5">
-                {(
-                  [
-                    ['all', '全部'],
-                    ['r2', 'R2 云端'],
-                    ['static', '静态内置'],
-                  ] as const
-                ).map(([key, label]) => (
-                  <button
-                    key={key}
-                    type="button"
-                    onClick={() => setManageSource(key)}
-                    className="rounded-full border px-3 py-1 text-xs transition-colors cursor-pointer"
-                    style={{
-                      borderColor: manageSource === key ? 'var(--fg)' : 'var(--border)',
-                      backgroundColor: manageSource === key ? 'var(--fg)' : 'transparent',
-                      color: manageSource === key ? 'var(--bg)' : 'var(--fg-secondary)',
-                    }}
-                  >
-                    {label}
-                  </button>
-                ))}
+              <div className="flex flex-wrap items-center gap-2">
+                <div className="flex items-center gap-1.5">
+                  {(
+                    [
+                      ['all', '全部状态'],
+                      ['visible', '公开'],
+                      ['hidden', `已隐藏${hiddenCount > 0 ? ` (${hiddenCount})` : ''}`],
+                    ] as const
+                  ).map(([key, label]) => (
+                    <button
+                      key={key}
+                      type="button"
+                      onClick={() => setManageVisibility(key)}
+                      className="whitespace-nowrap rounded-full border px-2.5 py-1 text-xs transition-colors cursor-pointer"
+                      style={{
+                        borderColor: manageVisibility === key ? 'var(--accent)' : 'var(--border)',
+                        backgroundColor:
+                          manageVisibility === key ? 'var(--accent-soft)' : 'transparent',
+                        color: manageVisibility === key ? 'var(--accent)' : 'var(--fg-secondary)',
+                      }}
+                    >
+                      {label}
+                    </button>
+                  ))}
+                </div>
+
+                <div className="flex items-center gap-1.5">
+                  {(
+                    [
+                      ['all', '全部来源'],
+                      ['r2', 'R2 云端'],
+                      ['static', '静态内置'],
+                    ] as const
+                  ).map(([key, label]) => (
+                    <button
+                      key={key}
+                      type="button"
+                      onClick={() => setManageSource(key)}
+                      className="whitespace-nowrap rounded-full border px-2.5 py-1 text-xs transition-colors cursor-pointer"
+                      style={{
+                        borderColor: manageSource === key ? 'var(--fg)' : 'var(--border)',
+                        backgroundColor: manageSource === key ? 'var(--fg)' : 'transparent',
+                        color: manageSource === key ? 'var(--bg)' : 'var(--fg-secondary)',
+                      }}
+                    >
+                      {label}
+                    </button>
+                  ))}
+                </div>
               </div>
             </div>
 
+            {filteredManagePhotos.length === 0 ? (
+              <div
+                className="rounded-sm border py-16 text-center text-xs"
+                style={{ borderColor: 'var(--border)', color: 'var(--fg-muted)' }}
+              >
+                当前筛选条件下没有照片
+              </div>
+            ) : (
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {filteredManagePhotos.map((photo) => {
                 const isR2 =
                   photo.sourcePath.startsWith('r2/') ||
                   photo.assets.thumb.startsWith('/r2/') ||
                   /^https?:\/\//.test(photo.assets.thumb);
+                const isHidden = Boolean(photo.hidden);
 
                 return (
                   <div
                     key={photo.id}
-                    className="flex gap-3 rounded-sm border p-3"
+                    className="flex gap-3 rounded-sm border p-3 transition-opacity"
                     style={{
-                      borderColor: 'var(--border)',
+                      borderColor: isHidden ? 'var(--border-strong)' : 'var(--border)',
+                      borderStyle: isHidden ? 'dashed' : 'solid',
                       backgroundColor: 'var(--bg-elevated)',
                     }}
                   >
                     <div
-                      className="h-20 w-20 shrink-0 overflow-hidden rounded-sm"
+                      className="relative h-20 w-20 shrink-0 overflow-hidden rounded-sm"
                       style={{ backgroundColor: 'var(--bg-subtle)' }}
                     >
                       <img
                         src={photo.assets.thumb}
                         alt={photo.title}
                         loading="lazy"
-                        className="h-full w-full object-cover"
+                        className="h-full w-full object-cover transition-opacity"
+                        style={{ opacity: isHidden ? 0.45 : 1 }}
                       />
+                      {isHidden && (
+                        <div className="absolute inset-0 flex items-center justify-center bg-black/35">
+                          <span className="inline-flex items-center gap-0.5 rounded bg-black/75 px-1.5 py-0.5 text-[10px] text-white">
+                            <EyeOff className="h-2.5 w-2.5" />
+                            <span>已隐藏</span>
+                          </span>
+                        </div>
+                      )}
                     </div>
 
                     <div className="flex min-w-0 flex-1 flex-col justify-between">
                       <div className="space-y-0.5">
                         <div className="flex items-center justify-between gap-2">
-                          <h3 className="truncate text-sm font-medium">{photo.title}</h3>
+                          <h3
+                            className="truncate text-sm font-medium"
+                            style={{ opacity: isHidden ? 0.65 : 1 }}
+                          >
+                            {photo.title}
+                          </h3>
                           <span
                             className="font-mono-tech shrink-0 rounded px-1.5 py-0.5 text-[9px] uppercase"
                             style={{
@@ -1283,11 +1372,11 @@ export default function AdminConsole({
                         </div>
                       </div>
 
-                      <div className="mt-2 flex items-center gap-2">
+                      <div className="mt-2 flex flex-wrap items-center gap-1.5">
                         <button
                           type="button"
                           onClick={() => openEditPhoto(photo)}
-                          className="inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-[11px] hover:opacity-75 cursor-pointer"
+                          className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border px-2.5 py-0.5 text-[11px] hover:opacity-75 cursor-pointer"
                           style={{ borderColor: 'var(--border-strong)', color: 'var(--fg)' }}
                         >
                           <PenLine className="h-3 w-3" />
@@ -1295,9 +1384,30 @@ export default function AdminConsole({
                         </button>
                         <button
                           type="button"
+                          onClick={() => handleToggleHidden(photo)}
+                          disabled={togglingHiddenId === photo.id}
+                          className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border px-2.5 py-0.5 text-[11px] hover:opacity-75 disabled:opacity-40 cursor-pointer"
+                          style={{
+                            borderColor: isHidden ? 'var(--accent)' : 'var(--border-strong)',
+                            backgroundColor: isHidden ? 'var(--accent-soft)' : 'transparent',
+                            color: isHidden ? 'var(--accent)' : 'var(--fg-secondary)',
+                          }}
+                          title={isHidden ? '恢复在公开画廊显示' : '仅在前台隐藏，不删除 R2 文件'}
+                        >
+                          {togglingHiddenId === photo.id ? (
+                            <Loader2 className="h-3 w-3 animate-spin" />
+                          ) : isHidden ? (
+                            <Eye className="h-3 w-3" />
+                          ) : (
+                            <EyeOff className="h-3 w-3" />
+                          )}
+                          <span>{isHidden ? '取消隐藏' : '隐藏'}</span>
+                        </button>
+                        <button
+                          type="button"
                           onClick={() => handleDeletePhoto(photo)}
                           disabled={deletingId === photo.id}
-                          className="inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-[11px] hover:opacity-75 disabled:opacity-40 cursor-pointer"
+                          className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border px-2.5 py-0.5 text-[11px] hover:opacity-75 disabled:opacity-40 cursor-pointer"
                           style={{ borderColor: 'rgba(220,38,38,0.3)', color: '#dc2626' }}
                         >
                           {deletingId === photo.id ? (
@@ -1313,6 +1423,7 @@ export default function AdminConsole({
                 );
               })}
             </div>
+            )}
           </div>
         )}
       </div>
@@ -1395,15 +1506,27 @@ export default function AdminConsole({
               />
             </div>
 
-            <label className="inline-flex items-center gap-2 text-xs cursor-pointer">
-              <input
-                type="checkbox"
-                checked={editing.featured}
-                onChange={(e) => setEditing({ ...editing, featured: e.target.checked })}
-                className="h-3.5 w-3.5 accent-[#8b5e3c]"
-              />
-              <span>精选大图展示 (featured)</span>
-            </label>
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+              <label className="inline-flex items-center gap-2 text-xs cursor-pointer">
+                <input
+                  type="checkbox"
+                  checked={editing.featured}
+                  onChange={(e) => setEditing({ ...editing, featured: e.target.checked })}
+                  className="h-3.5 w-3.5 accent-[#8b5e3c]"
+                />
+                <span>精选大图展示 (featured)</span>
+              </label>
+
+              <label className="inline-flex items-center gap-2 text-xs cursor-pointer">
+                <input
+                  type="checkbox"
+                  checked={editing.hidden}
+                  onChange={(e) => setEditing({ ...editing, hidden: e.target.checked })}
+                  className="h-3.5 w-3.5 accent-[#8b5e3c]"
+                />
+                <span>隐藏照片（不在公开画廊展示）</span>
+              </label>
+            </div>
 
             <div className="flex justify-end gap-2 pt-2">
               <button

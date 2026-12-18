@@ -45,6 +45,7 @@ export async function onRequestPatch(
     if (patch.location === '') delete updated.location;
     if (patch.series === '') delete updated.series;
     if (patch.featured === false) delete updated.featured;
+    if (patch.hidden === false) delete updated.hidden;
 
     manifest.photos[idx] = updated;
     await writeR2Manifest(context.env, manifest);
@@ -53,13 +54,21 @@ export async function onRequestPatch(
 
   // Otherwise save metadata override for a statically bundled photo
   const prevOverride = manifest.overrides[photoId] || {};
-  manifest.overrides[photoId] = {
+  const nextOverride = {
     ...prevOverride,
     ...patch,
   };
+  if (patch.hidden === false) delete nextOverride.hidden;
+  if (patch.featured === false) delete nextOverride.featured;
+
+  if (Object.keys(nextOverride).length === 0) {
+    delete manifest.overrides[photoId];
+  } else {
+    manifest.overrides[photoId] = nextOverride;
+  }
   await writeR2Manifest(context.env, manifest);
 
-  return jsonResponse({ ok: true, override: manifest.overrides[photoId] });
+  return jsonResponse({ ok: true, override: nextOverride });
 }
 
 export async function onRequestDelete(

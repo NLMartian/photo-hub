@@ -138,6 +138,9 @@ export function sanitizePatch(input: Record<string, unknown>): PhotoOverridePatc
   if (typeof input.featured === 'boolean') {
     patch.featured = input.featured;
   }
+  if (typeof input.hidden === 'boolean') {
+    patch.hidden = input.hidden;
+  }
   if (typeof input.dateTaken === 'string' && input.dateTaken.trim()) {
     const cleanDate = input.dateTaken.trim();
     const { year, month, day } = parseYearMonthDay(cleanDate);

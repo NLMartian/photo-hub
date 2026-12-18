@@ -41,6 +41,7 @@ function mergePhotos(staticPhotos: PhotoItem[], remote: RemoteManifestResponse |
       if (patch.location === '') delete merged.location;
       if (patch.series === '') delete merged.series;
       if (patch.featured === false) delete merged.featured;
+      if (patch.hidden === false) delete merged.hidden;
       map.set(p.id, merged);
     } else {
       map.set(p.id, p);
@@ -98,6 +99,10 @@ export default function App() {
     () => mergePhotos(manifest.photos, remoteManifest),
     [remoteManifest]
   );
+  const publicPhotos = useMemo(
+    () => allPhotos.filter((p) => !p.hidden),
+    [allPhotos]
+  );
 
   const [theme, setTheme] = useState<ThemeMode>(getInitialTheme);
   const [viewMode, setViewMode] = useState<ViewMode>('timeline');
@@ -126,10 +131,10 @@ export default function App() {
       const data = (await res.json()) as RemoteManifestResponse;
       setRemoteManifest(data);
 
-      // If URL deep-linked to an R2-only photo, activate it once loaded
+      // If URL deep-linked to an R2-only public photo, activate it once loaded
       const slug = new URLSearchParams(window.location.search).get('photo');
       if (slug && data.photos?.length) {
-        const match = data.photos.find((p) => p.slug === slug || p.id === slug);
+        const match = data.photos.find((p) => !p.hidden && (p.slug === slug || p.id === slug));
         if (match) {
           setActivePhotoId((prev) => prev || match.id);
         }
@@ -171,7 +176,7 @@ export default function App() {
     const seriesSet = new Set<string>();
     const gearMap = new Map<string, { count: number; lenses: Map<string, number> }>();
 
-    for (const p of allPhotos) {
+    for (const p of publicPhotos) {
       yearSet.add(p.year);
       if (p.series) seriesSet.add(p.series);
 
@@ -221,11 +226,11 @@ export default function App() {
       yearSpan: span,
       gear: gearSummary,
     };
-  }, [allPhotos]);
+  }, [publicPhotos]);
 
   const filteredPhotos = useMemo(() => {
     const q = filters.query.trim().toLowerCase();
-    return allPhotos.filter((p) => {
+    return publicPhotos.filter((p) => {
       if (filters.year !== null && p.year !== filters.year) return false;
       if (filters.camera !== null && p.exif.camera !== filters.camera) return false;
       if (filters.series !== null && p.series !== filters.series) return false;
@@ -246,7 +251,7 @@ export default function App() {
       }
       return true;
     });
-  }, [allPhotos, filters]);
+  }, [publicPhotos, filters]);
 
   const activeFilterCount =
     (filters.year !== null ? 1 : 0) +
@@ -321,7 +326,7 @@ export default function App() {
         years={years}
         cameras={cameras}
         seriesList={seriesList}
-        totalCount={allPhotos.length}
+        totalCount={publicPhotos.length}
         filteredCount={filteredPhotos.length}
         onChange={setFilters}
         onReset={() => setFilters(INITIAL_FILTERS)}
@@ -364,10 +369,10 @@ export default function App() {
         {filteredPhotos.length === 0 ? (
           <div className="flex flex-col items-center justify-center py-24 text-center">
             <p className="font-serif-editorial text-2xl tracking-wide">
-              {allPhotos.length === 0 ? '档案馆尚无影像作品' : '当前筛选条件下暂无匹配照片'}
+              {publicPhotos.length === 0 ? '档案馆尚无影像作品' : '当前筛选条件下暂无匹配照片'}
             </p>
             <p className="mt-2 text-xs" style={{ color: 'var(--fg-muted)' }}>
-              {allPhotos.length === 0
+              {publicPhotos.length === 0
                 ? '将原图放入 photos/ 目录并运行 npm run photos:sync 即可自动生成展览。'
                 : '可以尝试清除部分筛选条件以浏览全部时间轴作品。'}
             </p>
@@ -478,7 +483,7 @@ export default function App() {
         open={aboutOpen}
         onClose={() => setAboutOpen(false)}
         stats={{
-          total: allPhotos.length,
+          total: publicPhotos.length,
           yearSpan,
           cameraCount: cameras.length,
           storageMode: remoteManifest?.enabled ? 'r2' : manifest.storageMode,

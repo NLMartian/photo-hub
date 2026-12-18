@@ -55,7 +55,17 @@ export interface PagesContext<
 export type PhotoOverridePatch = Partial<
   Pick<
     PhotoItem,
-    'title' | 'caption' | 'location' | 'series' | 'tags' | 'featured' | 'dateTaken' | 'year' | 'month' | 'day'
+    | 'title'
+    | 'caption'
+    | 'location'
+    | 'series'
+    | 'tags'
+    | 'featured'
+    | 'hidden'
+    | 'dateTaken'
+    | 'year'
+    | 'month'
+    | 'day'
   >
 >;
 

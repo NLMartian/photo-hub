@@ -45,6 +45,7 @@ export interface PhotoItem {
   series?: string; // Folder name or custom collection
   tags: string[];
   featured?: boolean;
+  hidden?: boolean;
   dateTaken: string; // ISO 8601 timestamp
   year: number;
   month: number; // 1-12
