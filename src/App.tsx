@@ -1,5 +1,5 @@
-import { Suspense, lazy, useEffect, useMemo, useState } from 'react';
-import { ArrowUp, RotateCcw } from 'lucide-react';
+import { Suspense, lazy, useCallback, useEffect, useMemo, useState } from 'react';
+import { ArrowUp, Lock, RotateCcw } from 'lucide-react';
 import rawManifest from './data/photos.json';
 import { siteConfig } from './config/site';
 import type { PhotoItem, PhotoManifest } from './types/photo';
@@ -14,7 +14,55 @@ const DevCaptionEditor = import.meta.env.DEV
   ? lazy(() => import('./components/CaptionEditor'))
   : null;
 
+const AdminConsole = lazy(() => import('./components/AdminConsole'));
+
 const manifest = rawManifest as PhotoManifest;
+
+interface RemoteManifestResponse {
+  enabled?: boolean;
+  photos?: PhotoItem[];
+  overrides?: Record<string, Partial<PhotoItem>>;
+  deletedIds?: string[];
+}
+
+function mergePhotos(staticPhotos: PhotoItem[], remote: RemoteManifestResponse | null): PhotoItem[] {
+  if (!remote || !remote.enabled) return staticPhotos;
+
+  const deletedSet = new Set(remote.deletedIds || []);
+  const overrides = remote.overrides || {};
+  const map = new Map<string, PhotoItem>();
+
+  for (const p of staticPhotos) {
+    if (deletedSet.has(p.id)) continue;
+    const patch = overrides[p.id];
+    if (patch) {
+      const merged: PhotoItem = { ...p, ...patch };
+      if (patch.caption === '') delete merged.caption;
+      if (patch.location === '') delete merged.location;
+      if (patch.series === '') delete merged.series;
+      if (patch.featured === false) delete merged.featured;
+      map.set(p.id, merged);
+    } else {
+      map.set(p.id, p);
+    }
+  }
+
+  for (const rp of remote.photos || []) {
+    if (!deletedSet.has(rp.id)) {
+      map.set(rp.id, rp);
+    }
+  }
+
+  return [...map.values()].sort(
+    (a, b) => new Date(b.dateTaken).getTime() - new Date(a.dateTaken).getTime()
+  );
+}
+
+function isAdminLocation(): boolean {
+  if (typeof window === 'undefined') return false;
+  const path = window.location.pathname.replace(/\/+$/, '');
+  return path === '/admin' || new URLSearchParams(window.location.search).get('admin') === '1';
+}
 
 const INITIAL_FILTERS: FilterState = {
   year: null,
@@ -45,13 +93,18 @@ function cleanLensLabel(lens: string, camera: string, model?: string): string {
 const GENERIC_LENS_PATTERN = /^\d+(?:\.\d+)?(?:-\d+(?:\.\d+)?)?\s*mm\s+f\/\d+(?:\.\d+)?(?:-\d+(?:\.\d+)?)?$/i;
 
 export default function App() {
-  const allPhotos = manifest.photos;
+  const [remoteManifest, setRemoteManifest] = useState<RemoteManifestResponse | null>(null);
+  const allPhotos = useMemo(
+    () => mergePhotos(manifest.photos, remoteManifest),
+    [remoteManifest]
+  );
 
   const [theme, setTheme] = useState<ThemeMode>(getInitialTheme);
   const [viewMode, setViewMode] = useState<ViewMode>('timeline');
   const [filterOpen, setFilterOpen] = useState(false);
   const [filters, setFilters] = useState<FilterState>(INITIAL_FILTERS);
   const [aboutOpen, setAboutOpen] = useState(false);
+  const [adminOpen, setAdminOpen] = useState<boolean>(isAdminLocation);
   const [editorOpen, setEditorOpen] = useState<boolean>(() => {
     if (!import.meta.env.DEV || typeof window === 'undefined') return false;
     return new URLSearchParams(window.location.search).get('edit') === '1';
@@ -61,9 +114,42 @@ export default function App() {
     if (typeof window === 'undefined') return null;
     const slug = new URLSearchParams(window.location.search).get('photo');
     if (!slug) return null;
-    const found = allPhotos.find((p) => p.slug === slug || p.id === slug);
+    const found = manifest.photos.find((p) => p.slug === slug || p.id === slug);
     return found ? found.id : null;
   });
+
+  const syncRemotePhotos = useCallback(async () => {
+    try {
+      const res = await fetch('/api/photos', { cache: 'no-store' });
+      const contentType = res.headers.get('content-type') || '';
+      if (!res.ok || !contentType.includes('application/json')) return;
+      const data = (await res.json()) as RemoteManifestResponse;
+      setRemoteManifest(data);
+
+      // If URL deep-linked to an R2-only photo, activate it once loaded
+      const slug = new URLSearchParams(window.location.search).get('photo');
+      if (slug && data.photos?.length) {
+        const match = data.photos.find((p) => p.slug === slug || p.id === slug);
+        if (match) {
+          setActivePhotoId((prev) => prev || match.id);
+        }
+      }
+    } catch {
+      // Pure static mode without Pages Functions — ignore silently
+    }
+  }, []);
+
+  useEffect(() => {
+    void syncRemotePhotos();
+  }, [syncRemotePhotos]);
+
+  useEffect(() => {
+    const onPopState = () => {
+      setAdminOpen(isAdminLocation());
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, []);
 
   useEffect(() => {
     document.title = siteConfig.title;
@@ -173,7 +259,7 @@ export default function App() {
     return filteredPhotos.findIndex((p) => p.id === activePhotoId);
   }, [activePhotoId, filteredPhotos]);
 
-  // Sync ?photo=<slug> and dev ?edit=1 in URL without polluting history
+  // Sync ?photo=<slug>, /admin, and dev ?edit=1 in URL without polluting history
   useEffect(() => {
     const url = new URL(window.location.href);
     if (activeIndex >= 0) {
@@ -186,8 +272,18 @@ export default function App() {
     } else {
       url.searchParams.delete('edit');
     }
+    if (adminOpen) {
+      if (url.pathname.replace(/\/+$/, '') !== '/admin') {
+        url.searchParams.set('admin', '1');
+      }
+    } else {
+      url.searchParams.delete('admin');
+      if (url.pathname.replace(/\/+$/, '') === '/admin') {
+        url.pathname = '/';
+      }
+    }
     window.history.replaceState({}, '', url.toString());
-  }, [activeIndex, filteredPhotos, editorOpen]);
+  }, [activeIndex, filteredPhotos, editorOpen, adminOpen]);
 
   const handleSelectPhoto = (photo: PhotoItem) => {
     setActivePhotoId(photo.id);
@@ -303,8 +399,26 @@ export default function App() {
         style={{ borderColor: 'var(--border)' }}
       >
         <div className="mx-auto flex max-w-[1440px] flex-col items-center justify-between gap-4 px-5 text-xs sm:flex-row sm:px-8 lg:px-12">
-          <div className="font-mono-tech text-[11px] tracking-wider" style={{ color: 'var(--fg-muted)' }}>
-            {siteConfig.copyright}
+          <div className="flex items-center gap-4">
+            <div
+              className="font-mono-tech text-[11px] tracking-wider"
+              style={{ color: 'var(--fg-muted)' }}
+            >
+              {siteConfig.copyright}
+            </div>
+            <button
+              type="button"
+              onClick={() => {
+                setActivePhotoId(null);
+                setAdminOpen(true);
+              }}
+              className="font-mono-tech inline-flex items-center gap-1 text-[10px] tracking-[0.14em] uppercase opacity-55 transition-opacity hover:opacity-100 cursor-pointer"
+              style={{ color: 'var(--fg-muted)' }}
+              title="管理后台（上传照片至 R2）"
+            >
+              <Lock className="h-3 w-3" strokeWidth={1.6} />
+              <span>ADMIN</span>
+            </button>
           </div>
           <button
             type="button"
@@ -348,6 +462,17 @@ export default function App() {
         </Suspense>
       )}
 
+      {/* Password-Protected R2 Admin Console (Lazy-Loaded) */}
+      {adminOpen && (
+        <Suspense fallback={null}>
+          <AdminConsole
+            photos={allPhotos}
+            onClose={() => setAdminOpen(false)}
+            onSyncRemote={syncRemotePhotos}
+          />
+        </Suspense>
+      )}
+
       {/* Colophon / About Modal */}
       <AboutModal
         open={aboutOpen}
@@ -356,7 +481,7 @@ export default function App() {
           total: allPhotos.length,
           yearSpan,
           cameraCount: cameras.length,
-          storageMode: manifest.storageMode,
+          storageMode: remoteManifest?.enabled ? 'r2' : manifest.storageMode,
         }}
         gear={gear}
         onSelectCamera={(camera) => {

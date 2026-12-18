@@ -1,3 +1,9 @@
 name = "photo-hub"
 compatibility_date = "2026-01-01"
 pages_build_output_dir = "dist"
+
+# Cloudflare R2 存储桶绑定（用于后台直接上传 WebP 图片和 manifest）
+# 请先在 Cloudflare 控制台或命令行执行 `npx wrangler r2 bucket create photo-hub` 创建对应存储桶
+[[r2_buckets]]
+binding = "PHOTO_BUCKET"
+bucket_name = "photo-hub"

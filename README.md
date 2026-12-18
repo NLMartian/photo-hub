@@ -11,8 +11,25 @@
 - **沉浸式画廊灯箱**：支持键盘 `←/→` 切换、`Z` 高清原图缩放、`M` 切换暗房/宣纸底色、`I` 开关 EXIF 面板，以及 `?photo=slug` 单张作品直链分享。
 - **宣纸白 / 暗房深灰双主题**：衬线标题 + 等宽 EXIF 参数，记忆用户偏好且首屏零闪烁。
 - **极简更新体验 & 混合存储模式**：
-  - **默认本地 / Git 模式**：零配置，放图 → 同步 → `git push` 自动上线。
-  - **可选 Cloudflare R2 模式**：免费 10GB 存储 + 免出口流量费，一条命令将优化后的 WebP 上传至 R2，Git 仅保留轻量的索引 JSON。
+  - **网页后台直传 R2（带密码保护）**：访问 `/admin` 输入后台密码即可拖拽批量上传照片，浏览器端自动解析 EXIF/直方图/色板并压缩 3 档 WebP，**不保存原图**，直接存入 Cloudflare R2 并实时上线（同时支持后台在线编辑文案与删除）。
+  - **本地命令行同步**：也兼容将原图放进 `photos/` 目录，运行 `npm run photos:sync` 自动处理。
+
+---
+
+## 网页后台直接上传至 Cloudflare R2（推荐）
+
+无需配置数据库、无需保存原图，只需在 Cloudflare 完成以下 2 项免费配置即可使用线上 `/admin` 后台：
+
+1. **创建 R2 存储桶**：在 Cloudflare 控制台 → **R2 Object Storage** 创建桶 `photo-hub`（或运行 `npx wrangler r2 bucket create photo-hub`）。
+2. **绑定 R2 与设置后台密码**（在 Cloudflare Pages → `photo-hub` → **Settings**）：
+   - **Bindings** → 添加 R2 bucket 绑定：Variable name 填 `PHOTO_BUCKET`，选择 `photo-hub`（已写入 `wrangler.toml`，CLI 部署时也会自动绑定）。
+   - **Variables and Secrets** → 添加 Secret：
+     - `ADMIN_PASSWORD`：你的后台登录密码（必填）
+     - `R2_PUBLIC_URL`（可选）：如已给 R2 绑定自定义域名可填入；留空则自动通过 `/r2/*` 代理并启用 Cloudflare 边缘强缓存。
+   - 也可通过命令行设置线上密码：`npx wrangler pages secret put ADMIN_PASSWORD --project-name photo-hub`
+3. **部署并使用**：运行 `npm run cf:deploy` 部署后，打开 `https://你的域名/admin`（或点击页脚 `ADMIN` 入口）输入密码即可拖拽上传、编辑文案或删除照片。
+
+> 本地联调 R2 后台：在项目根目录新建 `.dev.vars` 写入 `ADMIN_PASSWORD=你的测试密码`，然后运行 `npm run cf:dev` 即可在本地模拟完整的 R2 + 登录后台。
 
 ---
 

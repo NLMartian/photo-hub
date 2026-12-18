@@ -7,6 +7,12 @@
 /media/*
   Cache-Control: public, max-age=31536000, immutable
 
+/r2/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/api/*
+  Cache-Control: no-store
+
 /*
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY

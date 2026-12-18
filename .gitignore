@@ -5,9 +5,10 @@ node_modules/
 dist/
 .wrangler/
 
-# Local env secrets (R2 keys)
+# Local env secrets (R2 keys & Cloudflare Pages Functions local vars)
 .env
 .env.local
+.dev.vars
 
 # Incremental photo processing cache
 .photo-cache.json
