@@ -675,7 +675,7 @@ export default function AdminConsole({
   // Authenticated Admin Studio
   return (
     <div
-      className="fixed inset-0 z-50 flex flex-col"
+      className="fixed inset-0 z-50 flex h-dvh flex-col"
       style={{ backgroundColor: 'var(--bg)', color: 'var(--fg)' }}
       role="dialog"
       aria-modal="true"
@@ -683,38 +683,117 @@ export default function AdminConsole({
     >
       {/* Top Bar */}
       <header
-        className="flex h-15 shrink-0 items-center justify-between gap-3 border-b px-4 sm:px-6 lg:px-8"
+        className="shrink-0 border-b"
         style={{
           backgroundColor: 'var(--bg-elevated)',
           borderColor: 'var(--border)',
         }}
       >
-        <div className="flex min-w-0 items-center gap-3">
-          <span className="font-serif-editorial text-xl font-medium tracking-[0.12em]">
-            {siteConfig.brand}
-          </span>
-          <span
-            className="font-mono-tech rounded-full px-2 py-0.5 text-[10px] tracking-[0.14em] uppercase"
-            style={{ backgroundColor: 'var(--accent-soft)', color: 'var(--accent)' }}
-          >
-            R2 ADMIN
-          </span>
+        {/* Row 1: Brand + (Desktop Tabs) + Actions */}
+        <div className="flex h-14 items-center justify-between gap-2 px-4 sm:px-6 lg:px-8">
+          <div className="flex min-w-0 items-center gap-2 sm:gap-3">
+            <span className="font-serif-editorial shrink-0 whitespace-nowrap text-lg font-medium tracking-[0.12em] sm:text-xl">
+              {siteConfig.brand}
+            </span>
+            <span
+              className="font-mono-tech shrink-0 whitespace-nowrap rounded-full px-2 py-0.5 text-[10px] tracking-[0.12em] uppercase"
+              style={{ backgroundColor: 'var(--accent-soft)', color: 'var(--accent)' }}
+            >
+              R2 ADMIN
+            </span>
 
-          {/* Tabs */}
+            {/* Desktop Inline Tabs */}
+            <div
+              className="ml-2 hidden shrink-0 items-center rounded-full border p-0.5 md:flex"
+              style={{ borderColor: 'var(--border)', backgroundColor: 'var(--bg)' }}
+            >
+              <button
+                type="button"
+                onClick={() => setTab('upload')}
+                className="flex items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-1 text-xs transition-colors cursor-pointer"
+                style={{
+                  backgroundColor: tab === 'upload' ? 'var(--fg)' : 'transparent',
+                  color: tab === 'upload' ? 'var(--bg)' : 'var(--fg-secondary)',
+                }}
+              >
+                <CloudUpload className="h-3.5 w-3.5 shrink-0" />
+                <span>上传照片</span>
+                {queue.length > 0 && (
+                  <span className="font-mono-tech text-[10px] opacity-80">({queue.length})</span>
+                )}
+              </button>
+              <button
+                type="button"
+                onClick={() => setTab('manage')}
+                className="flex items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-1 text-xs transition-colors cursor-pointer"
+                style={{
+                  backgroundColor: tab === 'manage' ? 'var(--fg)' : 'transparent',
+                  color: tab === 'manage' ? 'var(--bg)' : 'var(--fg-secondary)',
+                }}
+              >
+                <Cloud className="h-3.5 w-3.5 shrink-0" />
+                <span>管理图库</span>
+                <span className="font-mono-tech text-[10px] opacity-80">({photos.length})</span>
+              </button>
+            </div>
+          </div>
+
+          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+            {toast && (
+              <span
+                className="font-mono-tech hidden items-center gap-1 whitespace-nowrap rounded-full px-2.5 py-1 text-[11px] lg:inline-flex"
+                style={{
+                  backgroundColor:
+                    toast.type === 'ok' ? 'var(--accent-soft)' : 'rgba(220,38,38,0.14)',
+                  color: toast.type === 'ok' ? 'var(--accent)' : '#dc2626',
+                }}
+              >
+                {toast.type === 'ok' && <Check className="h-3 w-3 shrink-0" />}
+                <span>{toast.text}</span>
+              </span>
+            )}
+
+            <button
+              type="button"
+              onClick={handleLogout}
+              className="flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-2.5 text-xs transition-opacity hover:opacity-75 sm:px-3 cursor-pointer"
+              style={{ borderColor: 'var(--border)', color: 'var(--fg-secondary)' }}
+              title="退出管理员登录"
+              aria-label="退出管理员登录"
+            >
+              <LogOut className="h-3.5 w-3.5 shrink-0" />
+              <span className="hidden sm:inline">退出</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={onClose}
+              className="flex h-8 shrink-0 items-center gap-1 whitespace-nowrap rounded-full border px-2.5 text-xs transition-opacity hover:opacity-75 sm:gap-1.5 sm:px-3 cursor-pointer"
+              style={{ borderColor: 'var(--border-strong)', color: 'var(--fg)' }}
+            >
+              <X className="h-3.5 w-3.5 shrink-0" />
+              <span className="sm:hidden">返回</span>
+              <span className="hidden sm:inline">返回画廊</span>
+            </button>
+          </div>
+        </div>
+
+        {/* Row 2: Mobile / Tablet Full-Width Tab Switcher */}
+        <div className="px-4 pb-2.5 md:hidden">
           <div
-            className="ml-2 flex items-center rounded-full border p-0.5"
+            className="grid grid-cols-2 rounded-full border p-0.5"
             style={{ borderColor: 'var(--border)', backgroundColor: 'var(--bg)' }}
           >
             <button
               type="button"
               onClick={() => setTab('upload')}
-              className="flex items-center gap-1.5 rounded-full px-3 py-1 text-xs transition-colors cursor-pointer"
+              className="flex items-center justify-center gap-1.5 whitespace-nowrap rounded-full py-1.5 text-xs transition-colors cursor-pointer"
               style={{
                 backgroundColor: tab === 'upload' ? 'var(--fg)' : 'transparent',
                 color: tab === 'upload' ? 'var(--bg)' : 'var(--fg-secondary)',
               }}
             >
-              <CloudUpload className="h-3.5 w-3.5" />
+              <CloudUpload className="h-3.5 w-3.5 shrink-0" />
               <span>上传照片</span>
               {queue.length > 0 && (
                 <span className="font-mono-tech text-[10px] opacity-80">({queue.length})</span>
@@ -723,56 +802,36 @@ export default function AdminConsole({
             <button
               type="button"
               onClick={() => setTab('manage')}
-              className="flex items-center gap-1.5 rounded-full px-3 py-1 text-xs transition-colors cursor-pointer"
+              className="flex items-center justify-center gap-1.5 whitespace-nowrap rounded-full py-1.5 text-xs transition-colors cursor-pointer"
               style={{
                 backgroundColor: tab === 'manage' ? 'var(--fg)' : 'transparent',
                 color: tab === 'manage' ? 'var(--bg)' : 'var(--fg-secondary)',
               }}
             >
-              <Cloud className="h-3.5 w-3.5" />
+              <Cloud className="h-3.5 w-3.5 shrink-0" />
               <span>管理图库</span>
               <span className="font-mono-tech text-[10px] opacity-80">({photos.length})</span>
             </button>
           </div>
         </div>
-
-        <div className="flex items-center gap-2">
-          {toast && (
-            <span
-              className="font-mono-tech hidden items-center gap-1 rounded-full px-2.5 py-1 text-[11px] sm:inline-flex"
-              style={{
-                backgroundColor:
-                  toast.type === 'ok' ? 'var(--accent-soft)' : 'rgba(220,38,38,0.14)',
-                color: toast.type === 'ok' ? 'var(--accent)' : '#dc2626',
-              }}
-            >
-              {toast.type === 'ok' && <Check className="h-3 w-3" />}
-              <span>{toast.text}</span>
-            </span>
-          )}
-
-          <button
-            type="button"
-            onClick={handleLogout}
-            className="flex h-8 items-center gap-1.5 rounded-full border px-3 text-xs transition-opacity hover:opacity-75 cursor-pointer"
-            style={{ borderColor: 'var(--border)', color: 'var(--fg-secondary)' }}
-            title="退出管理员登录"
-          >
-            <LogOut className="h-3.5 w-3.5" />
-            <span className="hidden sm:inline">退出</span>
-          </button>
-
-          <button
-            type="button"
-            onClick={onClose}
-            className="flex h-8 items-center gap-1.5 rounded-full border px-3 text-xs transition-opacity hover:opacity-75 cursor-pointer"
-            style={{ borderColor: 'var(--border-strong)', color: 'var(--fg)' }}
-          >
-            <X className="h-3.5 w-3.5" />
-            <span>返回画廊</span>
-          </button>
-        </div>
       </header>
+
+      {/* Mobile / Tablet Floating Toast */}
+      {toast && (
+        <div className="pointer-events-none fixed right-4 bottom-5 left-4 z-60 flex justify-center lg:hidden">
+          <span
+            className="font-mono-tech inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs shadow-lg backdrop-blur-md"
+            style={{
+              backgroundColor: 'var(--bg-elevated)',
+              borderColor: toast.type === 'ok' ? 'var(--accent)' : '#dc2626',
+              color: toast.type === 'ok' ? 'var(--accent)' : '#dc2626',
+            }}
+          >
+            {toast.type === 'ok' && <Check className="h-3.5 w-3.5 shrink-0" />}
+            <span>{toast.text}</span>
+          </span>
+        </div>
+      )}
 
       {/* R2 Binding Warning */}
       {!session.hasBucket && (
@@ -791,7 +850,7 @@ export default function AdminConsole({
       {/* Body */}
       <div className="min-h-0 flex-1 overflow-y-auto">
         {tab === 'upload' ? (
-          <div className="mx-auto max-w-5xl space-y-6 px-5 py-8 sm:px-8">
+          <div className="mx-auto max-w-5xl space-y-5 px-4 py-5 sm:space-y-6 sm:px-8 sm:py-8">
             {/* Dropzone */}
             <div
               onDragOver={(e) => {
@@ -1261,7 +1320,7 @@ export default function AdminConsole({
       {/* Edit Existing Photo Modal */}
       {editing && (
         <div
-          className="fixed inset-0 z-60 flex items-center justify-center p-5 backdrop-blur-sm"
+          className="fixed inset-0 z-60 flex items-center justify-center p-4 backdrop-blur-sm sm:p-5"
           style={{ backgroundColor: 'rgba(12,12,13,0.58)' }}
           onClick={(e) => {
             if (e.target === e.currentTarget) setEditing(null);
@@ -1269,7 +1328,7 @@ export default function AdminConsole({
         >
           <form
             onSubmit={handleSaveEdit}
-            className="w-full max-w-lg space-y-4 border p-6 sm:p-7"
+            className="max-h-[90dvh] w-full max-w-lg space-y-4 overflow-y-auto border p-5 sm:p-7"
             style={{
               backgroundColor: 'var(--bg-elevated)',
               borderColor: 'var(--border-strong)',
