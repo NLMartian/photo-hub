@@ -15,6 +15,7 @@ import {
   PenLine,
   Search,
   Sparkles,
+  Tag,
   Trash2,
   X,
 } from 'lucide-react';
@@ -34,6 +35,7 @@ import {
 
 interface AdminConsoleProps {
   photos: PhotoItem[];
+  hiddenTags: string[];
   onClose: () => void;
   onSyncRemote: () => Promise<void>;
 }
@@ -86,6 +88,7 @@ function parseTags(raw: string): string[] {
 
 export default function AdminConsole({
   photos,
+  hiddenTags,
   onClose,
   onSyncRemote,
 }: AdminConsoleProps) {
@@ -120,6 +123,8 @@ export default function AdminConsole({
   const [editing, setEditing] = useState<EditDraft | null>(null);
   const [savingEdit, setSavingEdit] = useState(false);
   const [togglingHiddenId, setTogglingHiddenId] = useState<string | null>(null);
+  const [togglingTag, setTogglingTag] = useState<string | null>(null);
+  const [newHiddenTag, setNewHiddenTag] = useState('');
   const [deletingId, setDeletingId] = useState<string | null>(null);
   const [toast, setToast] = useState<{ type: 'ok' | 'err'; text: string } | null>(null);
 
@@ -413,17 +418,43 @@ export default function AdminConsole({
 
   const readyCount = queue.filter((i) => i.status === 'ready' || (i.status === 'error' && i.processed)).length;
 
-  const hiddenCount = useMemo(() => photos.filter((p) => p.hidden).length, [photos]);
+  const hiddenTagSet = useMemo(() => new Set(hiddenTags), [hiddenTags]);
+
+  const tagEntries = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const p of photos) {
+      for (const t of p.tags) {
+        counts.set(t, (counts.get(t) || 0) + 1);
+      }
+    }
+    for (const t of hiddenTags) {
+      if (!counts.has(t)) counts.set(t, 0);
+    }
+    return [...counts.entries()]
+      .map(([tag, count]) => ({ tag, count, hidden: hiddenTagSet.has(tag) }))
+      .sort(
+        (a, b) =>
+          Number(b.hidden) - Number(a.hidden) ||
+          b.count - a.count ||
+          a.tag.localeCompare(b.tag)
+      );
+  }, [photos, hiddenTags, hiddenTagSet]);
+
+  const hiddenCount = useMemo(
+    () => photos.filter((p) => Boolean(p.hidden) || p.tags.some((t) => hiddenTagSet.has(t))).length,
+    [photos, hiddenTagSet]
+  );
 
   // Manage list filtering
   const filteredManagePhotos = useMemo(() => {
     const q = manageQuery.trim().toLowerCase();
     return photos.filter((p) => {
       const isR2 = p.sourcePath.startsWith('r2/') || p.assets.thumb.startsWith('/r2/') || /^https?:\/\//.test(p.assets.thumb);
+      const isEffectivelyHidden = Boolean(p.hidden) || p.tags.some((t) => hiddenTagSet.has(t));
       if (manageSource === 'r2' && !isR2) return false;
       if (manageSource === 'static' && isR2) return false;
-      if (manageVisibility === 'visible' && p.hidden) return false;
-      if (manageVisibility === 'hidden' && !p.hidden) return false;
+      if (manageVisibility === 'visible' && isEffectivelyHidden) return false;
+      if (manageVisibility === 'hidden' && !isEffectivelyHidden) return false;
       if (q) {
         const hay = [p.title, p.caption, p.location, p.series, p.exif.camera, ...p.tags]
           .filter(Boolean)
@@ -433,7 +464,7 @@ export default function AdminConsole({
       }
       return true;
     });
-  }, [photos, manageQuery, manageSource, manageVisibility]);
+  }, [photos, manageQuery, manageSource, manageVisibility, hiddenTagSet]);
 
   const openEditPhoto = (photo: PhotoItem) => {
     setEditing({
@@ -474,6 +505,56 @@ export default function AdminConsole({
     } finally {
       setTogglingHiddenId(null);
     }
+  };
+
+  const handleToggleTagHidden = async (tag: string, nextHidden: boolean): Promise<boolean> => {
+    const cleanTag = tag.replace(/^#+/, '').trim();
+    if (!cleanTag || togglingTag === cleanTag) return false;
+    setTogglingTag(cleanTag);
+    try {
+      const res = await fetch('/api/admin/tags', {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ tag: cleanTag, hidden: nextHidden }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (res.status === 401) {
+        setSession((prev) => ({ ...prev, authenticated: false }));
+        return false;
+      }
+      if (!res.ok || !data.ok) {
+        throw new Error(data.error || '操作失败');
+      }
+      await onSyncRemote();
+      const matchedCount = photos.filter((p) => p.tags.includes(cleanTag)).length;
+      showToast(
+        'ok',
+        nextHidden
+          ? matchedCount > 0
+            ? `已隐藏标签 #${cleanTag}（${matchedCount} 张照片）`
+            : `已隐藏标签 #${cleanTag}（后续含此标签的照片将自动隐藏）`
+          : `已取消隐藏标签 #${cleanTag}`
+      );
+      return true;
+    } catch (err) {
+      showToast('err', err instanceof Error ? err.message : '操作失败');
+      return false;
+    } finally {
+      setTogglingTag(null);
+    }
+  };
+
+  const handleAddHiddenTag = async (e: React.FormEvent) => {
+    e.preventDefault();
+    const cleanTag = newHiddenTag.replace(/^#+/, '').trim();
+    if (!cleanTag) return;
+    if (hiddenTagSet.has(cleanTag)) {
+      setNewHiddenTag('');
+      showToast('ok', `标签 #${cleanTag} 已处于隐藏状态`);
+      return;
+    }
+    const ok = await handleToggleTagHidden(cleanTag, true);
+    if (ok) setNewHiddenTag('');
   };
 
   const handleSaveEdit = async (e: React.FormEvent) => {
@@ -1296,6 +1377,90 @@ export default function AdminConsole({
               </div>
             </div>
 
+            {/* Tag Visibility Management Bar */}
+            <div
+              className="flex flex-col gap-3 rounded-sm border p-3.5 sm:flex-row sm:items-center sm:justify-between"
+              style={{ borderColor: 'var(--border)', backgroundColor: 'var(--bg-elevated)' }}
+            >
+              <div className="flex min-w-0 flex-1 flex-wrap items-center gap-2">
+                <span
+                  className="font-mono-tech inline-flex shrink-0 items-center gap-1.5 text-[10px] tracking-[0.16em] uppercase"
+                  style={{ color: 'var(--fg-muted)' }}
+                >
+                  <Tag className="h-3 w-3" />
+                  <span>标签隐藏</span>
+                </span>
+
+                {tagEntries.length === 0 ? (
+                  <span className="text-xs" style={{ color: 'var(--fg-muted)' }}>
+                    暂无照片标签，可先预添加需要隐藏的标签
+                  </span>
+                ) : (
+                  tagEntries.map(({ tag, count, hidden }) => {
+                    const busy = togglingTag === tag;
+                    return (
+                      <button
+                        key={tag}
+                        type="button"
+                        onClick={() => void handleToggleTagHidden(tag, !hidden)}
+                        disabled={busy}
+                        className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border px-2.5 py-0.5 text-[11px] transition-colors hover:opacity-80 disabled:opacity-45 cursor-pointer"
+                        style={{
+                          borderColor: hidden ? 'var(--accent)' : 'var(--border-strong)',
+                          borderStyle: hidden ? 'dashed' : 'solid',
+                          backgroundColor: hidden ? 'var(--accent-soft)' : 'transparent',
+                          color: hidden ? 'var(--accent)' : 'var(--fg-secondary)',
+                        }}
+                        title={
+                          hidden
+                            ? `点击取消隐藏 #${tag}（恢复 ${count} 张照片在公开画廊展示）`
+                            : `点击隐藏 #${tag}（将在公开画廊隐藏包含该标签的 ${count} 张照片）`
+                        }
+                      >
+                        {busy ? (
+                          <Loader2 className="h-2.5 w-2.5 animate-spin" />
+                        ) : hidden ? (
+                          <EyeOff className="h-2.5 w-2.5" />
+                        ) : (
+                          <Eye className="h-2.5 w-2.5 opacity-60" />
+                        )}
+                        <span className={hidden ? 'line-through' : ''}>#{tag}</span>
+                        <span className="font-mono-tech text-[10px] opacity-65">{count}</span>
+                      </button>
+                    );
+                  })
+                )}
+              </div>
+
+              <form onSubmit={handleAddHiddenTag} className="flex shrink-0 items-center gap-1.5">
+                <input
+                  type="text"
+                  value={newHiddenTag}
+                  onChange={(e) => setNewHiddenTag(e.target.value)}
+                  placeholder="输入要隐藏的标签"
+                  className="h-7 w-36 rounded-full border px-3 text-xs focus:outline-none sm:w-40"
+                  style={{
+                    borderColor: 'var(--border-strong)',
+                    backgroundColor: 'var(--bg)',
+                    color: 'var(--fg)',
+                  }}
+                />
+                <button
+                  type="submit"
+                  disabled={!newHiddenTag.trim() || togglingTag !== null}
+                  className="inline-flex h-7 items-center gap-1 whitespace-nowrap rounded-full border px-3 text-[11px] transition-opacity hover:opacity-80 disabled:opacity-40 cursor-pointer"
+                  style={{
+                    borderColor: 'var(--border-strong)',
+                    backgroundColor: 'var(--fg)',
+                    color: 'var(--bg)',
+                  }}
+                >
+                  <EyeOff className="h-3 w-3" />
+                  <span>隐藏</span>
+                </button>
+              </form>
+            </div>
+
             {filteredManagePhotos.length === 0 ? (
               <div
                 className="rounded-sm border py-16 text-center text-xs"
@@ -1310,7 +1475,10 @@ export default function AdminConsole({
                   photo.sourcePath.startsWith('r2/') ||
                   photo.assets.thumb.startsWith('/r2/') ||
                   /^https?:\/\//.test(photo.assets.thumb);
-                const isHidden = Boolean(photo.hidden);
+                const isHiddenByPhoto = Boolean(photo.hidden);
+                const photoHiddenTags = photo.tags.filter((t) => hiddenTagSet.has(t));
+                const isHiddenByTag = photoHiddenTags.length > 0;
+                const isHidden = isHiddenByPhoto || isHiddenByTag;
 
                 return (
                   <div
@@ -1337,7 +1505,7 @@ export default function AdminConsole({
                         <div className="absolute inset-0 flex items-center justify-center bg-black/35">
                           <span className="inline-flex items-center gap-0.5 rounded bg-black/75 px-1.5 py-0.5 text-[10px] text-white">
                             <EyeOff className="h-2.5 w-2.5" />
-                            <span>已隐藏</span>
+                            <span>{isHiddenByPhoto ? '已隐藏' : '标签隐藏'}</span>
                           </span>
                         </div>
                       )}
@@ -1370,6 +1538,28 @@ export default function AdminConsole({
                             .filter(Boolean)
                             .join(' · ') || '—'}
                         </div>
+                        {photo.tags.length > 0 && (
+                          <div className="flex flex-wrap gap-1 pt-0.5">
+                            {photo.tags.map((tag) => {
+                              const tagHidden = hiddenTagSet.has(tag);
+                              return (
+                                <span
+                                  key={tag}
+                                  className="inline-flex items-center gap-0.5 rounded px-1.5 py-0 text-[10px]"
+                                  style={{
+                                    backgroundColor: tagHidden
+                                      ? 'var(--accent-soft)'
+                                      : 'var(--bg-subtle)',
+                                    color: tagHidden ? 'var(--accent)' : 'var(--fg-muted)',
+                                  }}
+                                >
+                                  {tagHidden && <EyeOff className="h-2.5 w-2.5" />}
+                                  <span>#{tag}</span>
+                                </span>
+                              );
+                            })}
+                          </div>
+                        )}
                       </div>
 
                       <div className="mt-2 flex flex-wrap items-center gap-1.5">
@@ -1388,20 +1578,24 @@ export default function AdminConsole({
                           disabled={togglingHiddenId === photo.id}
                           className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border px-2.5 py-0.5 text-[11px] hover:opacity-75 disabled:opacity-40 cursor-pointer"
                           style={{
-                            borderColor: isHidden ? 'var(--accent)' : 'var(--border-strong)',
-                            backgroundColor: isHidden ? 'var(--accent-soft)' : 'transparent',
-                            color: isHidden ? 'var(--accent)' : 'var(--fg-secondary)',
+                            borderColor: isHiddenByPhoto ? 'var(--accent)' : 'var(--border-strong)',
+                            backgroundColor: isHiddenByPhoto ? 'var(--accent-soft)' : 'transparent',
+                            color: isHiddenByPhoto ? 'var(--accent)' : 'var(--fg-secondary)',
                           }}
-                          title={isHidden ? '恢复在公开画廊显示' : '仅在前台隐藏，不删除 R2 文件'}
+                          title={
+                            isHiddenByPhoto
+                              ? '取消单独隐藏（若仍含隐藏标签则仍不公开显示）'
+                              : '仅在前台隐藏，不删除 R2 文件'
+                          }
                         >
                           {togglingHiddenId === photo.id ? (
                             <Loader2 className="h-3 w-3 animate-spin" />
-                          ) : isHidden ? (
+                          ) : isHiddenByPhoto ? (
                             <Eye className="h-3 w-3" />
                           ) : (
                             <EyeOff className="h-3 w-3" />
                           )}
-                          <span>{isHidden ? '取消隐藏' : '隐藏'}</span>
+                          <span>{isHiddenByPhoto ? '取消隐藏' : '隐藏'}</span>
                         </button>
                         <button
                           type="button"
@@ -1505,6 +1699,22 @@ export default function AdminConsole({
                 onChange={(v) => setEditing({ ...editing, dateTaken: v })}
               />
             </div>
+
+            {(() => {
+              const matchedHidden = parseTags(editing.tagsText).filter((t) => hiddenTagSet.has(t));
+              if (matchedHidden.length === 0) return null;
+              return (
+                <p
+                  className="flex items-center gap-1.5 text-[11px]"
+                  style={{ color: 'var(--accent)' }}
+                >
+                  <EyeOff className="h-3.5 w-3.5 shrink-0" />
+                  <span>
+                    含隐藏标签 {matchedHidden.map((t) => `#${t}`).join('、')}，保存后将在公开画廊隐藏
+                  </span>
+                </p>
+              );
+            })()}
 
             <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
               <label className="inline-flex items-center gap-2 text-xs cursor-pointer">

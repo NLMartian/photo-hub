@@ -18,6 +18,19 @@ export function jsonResponse(
   });
 }
 
+export function normalizeTags(tags: unknown): string[] {
+  if (!Array.isArray(tags)) return [];
+  return [...new Set(tags.map((t) => String(t).trim()).filter(Boolean))];
+}
+
+export function hasHiddenTag(
+  tags: readonly string[] | undefined,
+  hiddenTagSet: ReadonlySet<string>
+): boolean {
+  if (hiddenTagSet.size === 0 || !tags || tags.length === 0) return false;
+  return tags.some((t) => hiddenTagSet.has(t));
+}
+
 export function createEmptyManifest(): R2PhotoManifest {
   return {
     version: 1,
@@ -25,6 +38,7 @@ export function createEmptyManifest(): R2PhotoManifest {
     photos: [],
     overrides: {},
     deletedIds: [],
+    hiddenTags: [],
   };
 }
 
@@ -80,6 +94,7 @@ export async function readR2Manifest(env: PagesEnv): Promise<R2PhotoManifest> {
       overrides:
         parsed.overrides && typeof parsed.overrides === 'object' ? parsed.overrides : {},
       deletedIds: Array.isArray(parsed.deletedIds) ? parsed.deletedIds : [],
+      hiddenTags: normalizeTags(parsed.hiddenTags),
     };
   } catch {
     return createEmptyManifest();
@@ -133,7 +148,7 @@ export function sanitizePatch(input: Record<string, unknown>): PhotoOverridePatc
     patch.series = input.series.trim();
   }
   if (Array.isArray(input.tags)) {
-    patch.tags = [...new Set(input.tags.map((t) => String(t).trim()).filter(Boolean))];
+    patch.tags = normalizeTags(input.tags);
   }
   if (typeof input.featured === 'boolean') {
     patch.featured = input.featured;

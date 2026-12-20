@@ -1,5 +1,5 @@
 import { isAuthenticated } from '../_lib/auth';
-import { hydratePhotoUrls, jsonResponse, readR2Manifest } from '../_lib/manifest';
+import { hasHiddenTag, hydratePhotoUrls, jsonResponse, readR2Manifest } from '../_lib/manifest';
 import type { PagesContext } from '../_lib/types';
 
 export async function onRequestGet(context: PagesContext): Promise<Response> {
@@ -11,6 +11,7 @@ export async function onRequestGet(context: PagesContext): Promise<Response> {
       photos: [],
       overrides: {},
       deletedIds: [],
+      hiddenTags: [],
     });
   }
 
@@ -27,19 +28,23 @@ export async function onRequestGet(context: PagesContext): Promise<Response> {
       photos: manifest.photos.map((p) => hydratePhotoUrls(p, context.env)),
       overrides: manifest.overrides,
       deletedIds: manifest.deletedIds,
+      hiddenTags: manifest.hiddenTags,
     });
   }
 
-  // Public visitors: never expose hidden R2 photos; hide hidden static photos via deletedIds
+  const hiddenTagSet = new Set(manifest.hiddenTags);
+
+  // Public visitors: never expose hidden R2 photos or photos matching hidden tags;
+  // hide hidden static photos (and static overrides matching hidden tags) via deletedIds
   const publicPhotos = manifest.photos
-    .filter((p) => !p.hidden)
+    .filter((p) => !p.hidden && !hasHiddenTag(p.tags, hiddenTagSet))
     .map((p) => hydratePhotoUrls(p, context.env));
 
   const publicOverrides: typeof manifest.overrides = {};
   const hiddenStaticIds: string[] = [];
 
   for (const [id, patch] of Object.entries(manifest.overrides)) {
-    if (patch?.hidden) {
+    if (patch?.hidden || hasHiddenTag(patch?.tags, hiddenTagSet)) {
       hiddenStaticIds.push(id);
     } else {
       publicOverrides[id] = patch;
@@ -53,5 +58,6 @@ export async function onRequestGet(context: PagesContext): Promise<Response> {
     photos: publicPhotos,
     overrides: publicOverrides,
     deletedIds: [...new Set([...manifest.deletedIds, ...hiddenStaticIds])],
+    hiddenTags: manifest.hiddenTags,
   });
 }

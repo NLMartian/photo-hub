@@ -23,6 +23,7 @@ interface RemoteManifestResponse {
   photos?: PhotoItem[];
   overrides?: Record<string, Partial<PhotoItem>>;
   deletedIds?: string[];
+  hiddenTags?: string[];
 }
 
 function mergePhotos(staticPhotos: PhotoItem[], remote: RemoteManifestResponse | null): PhotoItem[] {
@@ -99,9 +100,14 @@ export default function App() {
     () => mergePhotos(manifest.photos, remoteManifest),
     [remoteManifest]
   );
+  const hiddenTags = useMemo(
+    () => remoteManifest?.hiddenTags || [],
+    [remoteManifest]
+  );
+  const hiddenTagSet = useMemo(() => new Set(hiddenTags), [hiddenTags]);
   const publicPhotos = useMemo(
-    () => allPhotos.filter((p) => !p.hidden),
-    [allPhotos]
+    () => allPhotos.filter((p) => !p.hidden && !p.tags.some((t) => hiddenTagSet.has(t))),
+    [allPhotos, hiddenTagSet]
   );
 
   const [theme, setTheme] = useState<ThemeMode>(getInitialTheme);
@@ -134,7 +140,13 @@ export default function App() {
       // If URL deep-linked to an R2-only public photo, activate it once loaded
       const slug = new URLSearchParams(window.location.search).get('photo');
       if (slug && data.photos?.length) {
-        const match = data.photos.find((p) => !p.hidden && (p.slug === slug || p.id === slug));
+        const remoteHiddenTags = new Set(data.hiddenTags || []);
+        const match = data.photos.find(
+          (p) =>
+            !p.hidden &&
+            !p.tags.some((t) => remoteHiddenTags.has(t)) &&
+            (p.slug === slug || p.id === slug)
+        );
         if (match) {
           setActivePhotoId((prev) => prev || match.id);
         }
@@ -472,6 +484,7 @@ export default function App() {
         <Suspense fallback={null}>
           <AdminConsole
             photos={allPhotos}
+            hiddenTags={hiddenTags}
             onClose={() => setAdminOpen(false)}
             onSyncRemote={syncRemotePhotos}
           />

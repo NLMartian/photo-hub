@@ -78,4 +78,6 @@ export interface R2PhotoManifest {
   overrides: Record<string, PhotoOverridePatch>;
   /** Static photo IDs hidden/deleted via admin */
   deletedIds: string[];
+  /** Tags whose photos are hidden from the public gallery */
+  hiddenTags: string[];
 }
