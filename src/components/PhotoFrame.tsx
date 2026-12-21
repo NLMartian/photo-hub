@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { MapPin } from 'lucide-react';
 import type { PhotoItem } from '../types/photo';
 import { formatExifInline, formatMonthDay } from '../utils/format';
@@ -17,8 +17,16 @@ export function PhotoFrame({
   onSelect,
 }: PhotoFrameProps) {
   const [loaded, setLoaded] = useState(false);
+  const imgRef = useRef<HTMLImageElement>(null);
   const exifSummary = formatExifInline(photo.exif);
   const plateStr = String(plateNumber).padStart(2, '0');
+
+  useEffect(() => {
+    const img = imgRef.current;
+    if (img && img.complete && img.naturalWidth > 0) {
+      setLoaded(true);
+    }
+  }, [photo.assets.thumb]);
 
   return (
     <figure className="group animate-gallery-in flex flex-col">
@@ -46,6 +54,7 @@ export function PhotoFrame({
 
         {/* Crisp WebP Image */}
         <img
+          ref={imgRef}
           src={photo.assets.thumb}
           srcSet={`${photo.assets.thumb} 800w, ${photo.assets.medium} 1600w`}
           sizes={
@@ -59,6 +68,7 @@ export function PhotoFrame({
           loading="lazy"
           decoding="async"
           onLoad={() => setLoaded(true)}
+          onError={() => setLoaded(true)}
           className="relative h-full w-full object-cover transition-all duration-700 ease-out group-hover:scale-[1.018]"
           style={{
             opacity: loaded ? 1 : 0,

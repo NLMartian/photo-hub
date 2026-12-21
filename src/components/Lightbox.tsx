@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import {
   Aperture,
   Camera,
@@ -47,6 +47,14 @@ export function Lightbox({
   const [paperMat, setPaperMat] = useState(false);
   const [imgLoaded, setImgLoaded] = useState(false);
   const [copiedHex, setCopiedHex] = useState<string | null>(null);
+  const stageImgRef = useRef<HTMLImageElement>(null);
+
+  useEffect(() => {
+    const img = stageImgRef.current;
+    if (img && img.complete && img.naturalWidth > 0) {
+      setImgLoaded(true);
+    }
+  }, [photo?.id, fullscreen]);
 
   const hasPrev = activeIndex > 0;
   const hasNext = activeIndex < photos.length - 1;
@@ -287,14 +295,14 @@ export function Lightbox({
             </button>
           )}
 
-          {/* Photo Viewport: Strictly constrained to available container height/width so portraits never crop */}
+          {/* Photo Viewport: Absolute inset-0 guarantees definite height on iOS Safari & WebKit flexbox */}
           <div
             onClick={(e) => {
               if (e.target !== e.currentTarget) return;
               if (fullscreen) setFullscreen(false);
               else onClose();
             }}
-            className={`relative flex h-full w-full items-center justify-center overflow-hidden ${
+            className={`absolute inset-0 flex items-center justify-center overflow-hidden ${
               fullscreen
                 ? 'cursor-zoom-out p-2 sm:p-4'
                 : 'p-3 sm:p-8 sm:pb-16 lg:p-12 lg:pb-16'
@@ -309,10 +317,12 @@ export function Lightbox({
               />
             )}
             <img
+              ref={stageImgRef}
               key={photo.id}
               src={fullscreen ? photo.assets.full : photo.assets.medium}
               alt={photo.title}
               onLoad={() => setImgLoaded(true)}
+              onError={() => setImgLoaded(true)}
               onClick={(e) => {
                 e.stopPropagation();
                 setFullscreen((v) => !v);

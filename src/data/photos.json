@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-11-30T12:17:33.698Z",
-  "storageMode": "local",
+  "storageMode": "r2",
   "total": 120,
   "photos": [
     {
@@ -64,9 +64,9 @@
         "colorSpace": "sRGB"
       },
       "assets": {
-        "thumb": "/media/default-img-6422-d2c4ea-thumb.webp",
-        "medium": "/media/default-img-6422-d2c4ea-medium.webp",
-        "full": "/media/default-img-6422-d2c4ea-full.webp",
+        "thumb": "/r2/photos/default-img-6422-d2c4ea-thumb.webp",
+        "medium": "/r2/photos/default-img-6422-d2c4ea-medium.webp",
+        "full": "/r2/photos/default-img-6422-d2c4ea-full.webp",
         "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAACQBACdASoYABAAPt1apkyopSOiMAgBEBuJaACdMoMrZEoo8qfWFMGI3X3qhwAA/kn/caSQk5MJqmsJ0nOfnHbrohmu0F8qdRQDO46sN4KsVeilrQpyTtaIM+8PBQwCDuLWbFpsaKul92D48c7x8/LbxKqOUk/DaPOPHwtzLqOIF8f1q/AMbZ5SarFvMuA04NU4P2xWtbvt6sFZ8J5r0EQC+kWXEnS45fgSwgqWfxGJPu9iSoAAAA=="
       }
     },
@@ -131,9 +131,9 @@
         "colorSpace": "sRGB"
       },
       "assets": {
-        "thumb": "/media/default-img-6421-df5a9f-thumb.webp",
-        "medium": "/media/default-img-6421-df5a9f-medium.webp",
-        "full": "/media/default-img-6421-df5a9f-full.webp",
+        "thumb": "/r2/photos/default-img-6421-df5a9f-thumb.webp",
+        "medium": "/r2/photos/default-img-6421-df5a9f-medium.webp",
+        "full": "/r2/photos/default-img-6421-df5a9f-full.webp",
         "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQBACdASoQABgAPt1apkyopSOiMAgBEBuJagCdAB6yRXCKwy+eNtBHOAD40YrTinf7Ze9u2NUsE+WvJr+UAWwIUYzO1U8O9Jzp6QxuW4ZNc6DWzqTfbO7U4OHEV+AZmeyp0zlC/ltyPAAA"
       }
     },
@@ -198,9 +198,9 @@
         "colorSpace": "sRGB"
       },
       "assets": {
-        "thumb": "/media/default-img-6425-931860-thumb.webp",
-        "medium": "/media/default-img-6425-931860-medium.webp",
-        "full": "/media/default-img-6425-931860-full.webp",
+        "thumb": "/r2/photos/default-img-6425-931860-thumb.webp",
+        "medium": "/r2/photos/default-img-6425-931860-medium.webp",
+        "full": "/r2/photos/default-img-6425-931860-full.webp",
         "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAACQBACdASoYABIAPt1ep06opKMiMBgIARAbiWIArDNkAHLL8afmnjmXQ/h8CrQA/rw1+VJDS+V7i13nyLF6FgCe47zrdItp4JtCbOKpPxWZeyFeuydHDxx4wLTCoXTELZCDyYWNVMEGY37jcEGeQ4wKqXimfa/CPoYz9ei/BxBeqzQxdHXhwJW/+INqFHyJOz+lCxSz9fVbYFJDQQX9p3ZgCsTwDbKk4AA="
       }
     },
@@ -265,9 +265,9 @@
         "colorSpace": "sRGB"
       },
       "assets": {
-        "thumb": "/media/default-img-6426-bc431a-thumb.webp",
-        "medium": "/media/default-img-6426-bc431a-medium.webp",
-        "full": "/media/default-img-6426-bc431a-full.webp",
+        "thumb": "/r2/photos/default-img-6426-bc431a-thumb.webp",
+        "medium": "/r2/photos/default-img-6426-bc431a-medium.webp",
+        "full": "/r2/photos/default-img-6426-bc431a-full.webp",
         "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAACwBACdASoYABAAPt1apkyopSOiMAgBEBuJagCdMoAlxxOalo0FdbNvm5U8VVxQAP71e7RTMICxoDsjo1SyQ4HibHeRffwh2GZ+wnyvH1MYWuO5bg7y7XAkrpznDbEKl/e/bmznD/O4QcACURitZd+lziqCKBRHIG6bIqdN6qeCfNw6GSokxEoC/wlIta3FWhlksLYtQA+6Gisb/clXWh2x7G1Tj9yRPV3USNbp0hSParOHZ4fzuy34mTvAtcBEQx1JvSAA"
       }
     },
@@ -352,9 +352,9 @@
         }
       },
       "assets": {
-        "thumb": "/media/default-p1123588-319f93-thumb.webp",
-        "medium": "/media/default-p1123588-319f93-medium.webp",
-        "full": "/media/default-p1123588-319f93-full.webp",
+        "thumb": "/r2/photos/default-p1123588-319f93-thumb.webp",
+        "medium": "/r2/photos/default-p1123588-319f93-medium.webp",
+        "full": "/r2/photos/default-p1123588-319f93-full.webp",
         "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACwBACdASoYABIAPt1gp0yopaOiMAgBEBuJZQC/7CLZmeY0YEf4Y9Q326+wed5AAP7ZWtZcXfwzaVMbO4Fr5KC4wMvJQ1VcJtu+S461JtFiHOmvTYG4fC+IeVQoxYxKjqVKsBkAXGfBjAAA"
       },
       "location": "嘉定体育中心"
@@ -440,9 +440,9 @@
         }
       },
       "assets": {
-        "thumb": "/media/default-p1123554-1cc3fb-thumb.webp",
-        "medium": "/media/default-p1123554-1cc3fb-medium.webp",
-        "full": "/media/default-p1123554-1cc3fb-full.webp",
+        "thumb": "/r2/photos/default-p1123554-1cc3fb-thumb.webp",
+        "medium": "/r2/photos/default-p1123554-1cc3fb-medium.webp",
+        "full": "/r2/photos/default-p1123554-1cc3fb-full.webp",
         "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAACwBACdASoSABgAPt1gpk6opaMiKA1REBuJQBfLP/wDca/XWTYUt6upcFziy+8AAP7Xzfxua+nBrez5pt9HTEz0JlLusA2zl7WZ4/pA/bEfoqeYr0hJ+shn7f4CCFYZT7rDoV5djKvyup3if5PfUmj23/TODCBMTHwBZ/z9QOefu9qXp9rVWvefw1h2tzsF2+NMaGrHSNoWwAAA"
       },
       "location": "上海 · 嘉定体育中心"
@@ -524,9 +524,9 @@
         "software": "Ver.1.9"
       },
       "assets": {
-        "thumb": "/media/default-p1123323-68c185-thumb.webp",
-        "medium": "/media/default-p1123323-68c185-medium.webp",
-        "full": "/media/default-p1123323-68c185-full.webp",
+        "thumb": "/r2/photos/default-p1123323-68c185-thumb.webp",
+        "medium": "/r2/photos/default-p1123323-68c185-medium.webp",
+        "full": "/r2/photos/default-p1123323-68c185-full.webp",
         "lqip": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAABwBQCdASoYABIAPt1iqE+opSOiKAqpEBuJYwC7Ad5lhAO+ubZpG9H5UWbdZEuZvZmyt2OgAP6qH41Ktw6TeVx0rVBR19KUgK09tAO0Wwm6wQxGweS/RHNbfzBtekvLR5KMn7Vdw0eMEsjr+UN68HmBLb7hd4abHBSBNPu3PtJ8efJvxAbdaMTlBKQl5fLeW1SymiZZ5IY0O8hzIsxjSJkpvEIFGdLGMq/NCvpcL6J9srlqcXNIzIp++W1di7q/sgcczrgVQyAanHCAygx7S8O8L84AAA=="
       },
       "caption": "路上偶遇一辆老普桑警车"
@@ -610,9 +610,9 @@
         }
       },
       "assets": {
-        "thumb": "/media/default-img-20261120-120850-021584-thumb.webp",
-        "medium": "/media/default-img-20261120-120850-021584-medium.webp",
-        "full": "/media/default-img-20261120-120850-021584-full.webp",
+        "thumb": "/r2/photos/default-img-20261120-120850-021584-thumb.webp",
+        "medium": "/r2/photos/default-img-20261120-120850-021584-medium.webp",
+        "full": "/r2/photos/default-img-20261120-120850-021584-full.webp",
         "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABQBACdASoYABIAPt1ep0yopSOiMAgBEBuJYgDE2BuCjbWT4ozNYU0USBmgAOD+4AZnY42R2seoPv93/h3vExS/jI3gDx/8R56YMXMY2yRhVAS1A/T7yHOXtfKtmjUaDLBgLTIE9RJoAAAA"
       },
       "caption": "难得11月的上海也大烧了好几回",
@@ -696,9 +696,9 @@
         }
       },
       "assets": {
-        "thumb": "/media/default-img-20261125-130911-761d4d-thumb.webp",
-        "medium": "/media/default-img-20261125-130911-761d4d-medium.webp",
-        "full": "/media/default-img-20261125-130911-761d4d-full.webp",
+        "thumb": "/r2/photos/default-img-20261125-130911-761d4d-thumb.webp",
+        "medium": "/r2/photos/default-img-20261125-130911-761d4d-medium.webp",
+        "full": "/r2/photos/default-img-20261125-130911-761d4d-full.webp",
         "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABwBACdASoYABIAPt1ipk4opaMiMBgIARAbiWMAuwAQ8AczmzJfgL1KVF2bAAD+9WeJwnwnEKRw839UCSyQjAOCO6ixKaklPZGUCiP3w8rn/tVglARaIhoOk1uLUH3P9Sqvb38AAAA="
       },
       "caption": "暖黄的路灯把草坪也照的很温暖"
@@ -784,9 +784,9 @@
         }
       },
       "assets": {
-        "thumb": "/media/default-p1123256-28c9de-thumb.webp",
-        "medium": "/media/default-p1123256-28c9de-medium.webp",
-        "full": "/media/default-p1123256-28c9de-full.webp",
+        "thumb": "/r2/photos/default-p1123256-28c9de-thumb.webp",
+        "medium": "/r2/photos/default-p1123256-28c9de-medium.webp",
+        "full": "/r2/photos/default-p1123256-28c9de-full.webp",
         "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABQBQCdASoYABIAPt1grE8opSSiKAqpEBuJZACsMvIBq8l4mhrNXpxQ5PrP5326j/hP+AAA/vSI7kVe9AxynuU0AckLJ05Av1KAnICRYVW75ZLKJfuQVQ5GZWgmwBLr+SU73mt11pBU1NmvHWigwaAHqTaOJKTLcjPU9axwVoeapZrnFcmuHvk2dcT2ZNFqWAAAAA=="
       }
     },
@@ -867,9 +867,9 @@
         "software": "Ver.03.01"
       },
       "assets": {
-        "thumb": "/media/default-dsc-1023-6052cd-thumb.webp",
-        "medium": "/media/default-dsc-1023-6052cd-medium.webp",
-        "full": "/media/default-dsc-1023-6052cd-full.webp",
+        "thumb": "/r2/photos/default-dsc-1023-6052cd-thumb.webp",
+        "medium": "/r2/photos/default-dsc-1023-6052cd-medium.webp",
+        "full": "/r2/photos/default-dsc-1023-6052cd-full.webp",
         "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAABwBACdASoQABgAPt1cpkyopSOiMAgBEBuJZAC/OYx24I17f6HSRT1HOBykAAD+8Ms/RmS7LHo5EnHBGa092PqwE2rV/t4lz7f10OYYTl3U3YObM/l7xgAK4yvZHvCwa1tShQn13lXwQ4k2+b67zYNSEhOX4E7isaBYSJBD5azxiH7J0bY9+n4R5YQKBdmLe6nJC0yiGcH4iDdBd1AAAA=="
       }
     },
@@ -950,9 +950,9 @@
         "software": "Ver.03.01"
       },
       "assets": {
-        "thumb": "/media/default-dsc-0986-a429c2-thumb.webp",
-        "medium": "/media/default-dsc-0986-a429c2-medium.webp",
-        "full": "/media/default-dsc-0986-a429c2-full.webp",
+        "thumb": "/r2/photos/default-dsc-0986-a429c2-thumb.webp",
+        "medium": "/r2/photos/default-dsc-0986-a429c2-medium.webp",
+        "full": "/r2/photos/default-dsc-0986-a429c2-full.webp",
         "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQAwCdASoYABAAPt1cpkyopSOiMAgBEBuJQBOgBDuV/Fi0CJ+LCVAA/c45JjtUvl25iZvvNDsFPMd/2WhMdJ8ZKujQ8ltHzn8sXkXiecbDFV2gtOItYq4tjm102zgQIv67PoFuhHpMAAAA"
       },
       "caption": "远香湖 & 保利大剧院"
@@ -1038,9 +1038,9 @@
         }
       },
       "assets": {
-        "thumb": "/media/default-img20261005161211-abbc80-thumb.webp",
-        "medium": "/media/default-img20261005161211-abbc80-medium.webp",
-        "full": "/media/default-img20261005161211-abbc80-full.webp",
+        "thumb": "/r2/photos/default-img20261005161211-abbc80-thumb.webp",
+        "medium": "/r2/photos/default-img20261005161211-abbc80-medium.webp",
+        "full": "/r2/photos/default-img20261005161211-abbc80-full.webp",
         "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwBACdASoYABIAPt1cpkyopSOiMAgBEBuJYwC3uB6GOmKRABNN3A+e6wAAzb7uhohNmSNfYTzpHDXpT1ALZrm4cGLQeMK401ZR4Ic1xNuGZZV/vVbnvcrSY4B9Jqmce9mjz3ZXYMl3IicgAAA="
       },
       "caption": "国庆的稻田，还没开始变黄"
@@ -1126,9 +1126,9 @@
         }
       },
       "assets": {
-        "thumb": "/media/default-img20260906171817-b0412d-thumb.webp",
-        "medium": "/media/default-img20260906171817-b0412d-medium.webp",
-        "full": "/media/default-img20260906171817-b0412d-full.webp",
+        "thumb": "/r2/photos/default-img20260906171817-b0412d-thumb.webp",
+        "medium": "/r2/photos/default-img20260906171817-b0412d-medium.webp",
+        "full": "/r2/photos/default-img20260906171817-b0412d-full.webp",
         "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAACwBACdASoSABgAPt1apEyopSMiMBgMARAbiWMAwNwPYJJJ9YH1mQw9eu4f82MAAPYCjnwpTUZgp9qkLvymOkyjgvWB4oXcJ5d1/Y/fOQWn4l/C6gL7xApcM1z4wQT9ExHinhaldzBiTCPOP8bcx23JJKnG+AAA"
       }
     },
@@ -1213,9 +1213,9 @@
         }
       },
       "assets": {
-        "thumb": "/media/default-img20260905182357-ee7a37-thumb.webp",
-        "medium": "/media/default-img20260905182357-ee7a37-medium.webp",
-        "full": "/media/default-img20260905182357-ee7a37-full.webp",
+        "thumb": "/r2/photos/default-img20260905182357-ee7a37-thumb.webp",
+        "medium": "/r2/photos/default-img20260905182357-ee7a37-medium.webp",
+        "full": "/r2/photos/default-img20260905182357-ee7a37-full.webp",
         "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACwBACdASoSABgAPt1ap0yopSOiMBgMARAbiWQAyNFAAGcZgs55mk+XgJpPSv2QAP7L+xb8Wd9pyCXsgIaOyFbqFyc3wWVgN9/ObCAO96qZI/7hDgY4nS8bqaQoAP6ORhzEnJYUX1XSCJXG+x7BNwZm5K1m6TaLJ2UiAAAA"
       }
     },
@@ -1298,9 +1298,9 @@
         }
       },
       "assets": {
-        "thumb": "/media/default-img-20260829-174715-abc496-thumb.webp",
-        "medium": "/media/default-img-20260829-174715-abc496-medium.webp",
-        "full": "/media/default-img-20260829-174715-abc496-full.webp",
+        "thumb": "/r2/photos/default-img-20260829-174715-abc496-thumb.webp",
+        "medium": "/r2/photos/default-img-20260829-174715-abc496-medium.webp",
+        "full": "/r2/photos/default-img-20260829-174715-abc496-full.webp",
         "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAAAQBQCdASoSABgAPt1iqE4opaOvMBgIAeAbiUATpmTGoDegAq8mKQgIMvF3INZcYB4AAP7o8ZXdLdnWr0NrqowdFQZFQA7VpD6c3gPvgBaVZBHNZtxCpNbyjWT/U3HBsmrjQtgwV8nQ/J1ZAB4fqAvYVJwkydpgEBBXruF859CV2ac1qSu5z0D5AIG/A+cIL6PrnZMH5FjoAAAA"
       },
       "caption": "浦美这个窗户可以把东方明珠完美容纳进来"
@@ -1386,9 +1386,9 @@
         }
       },
       "assets": {
-        "thumb": "/media/default-img20260819182224-5c4e7f-thumb.webp",
-        "medium": "/media/default-img20260819182224-5c4e7f-medium.webp",
-        "full": "/media/default-img20260819182224-5c4e7f-full.webp",
+        "thumb": "/r2/photos/default-img20260819182224-5c4e7f-thumb.webp",
+        "medium": "/r2/photos/default-img20260819182224-5c4e7f-medium.webp",
+        "full": "/r2/photos/default-img20260819182224-5c4e7f-full.webp",
         "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAQBACdASoYABIAPt1gqE4opaOiMBgIARAbiUAXYAHdclFdis36I9spAAD+u+KCwQPCDeT+Hu4q7m5VZrgBD3AZ7TkZhco2Ph3sGqgd44jxNMep+UNpPkXY1pLOgjmLO62e/+TtPcoH65OB8DPXNbHAnpIMAAAA"
       }
     },
@@ -1471,9 +1471,9 @@
         }
       },
       "assets": {
-        "thumb": "/media/default-img-20260723-184107-960376-thumb.webp",
-        "medium": "/media/default-img-20260723-184107-960376-medium.webp",
-        "full": "/media/default-img-20260723-184107-960376-full.webp",
+        "thumb": "/r2/photos/default-img-20260723-184107-960376-thumb.webp",
+        "medium": "/r2/photos/default-img-20260723-184107-960376-medium.webp",
+        "full": "/r2/photos/default-img-20260723-184107-960376-full.webp",
         "lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAwAwCdASoSABgAPt1orVEopaQiqAgBEBuJQBXJeBAn6rQAAP7nqbyt+p3s0VB/1XvZ51vB/xbzX3tk74pXAOAt88jShg7MYY6gAA=="
       }
     },
@@ -1556,9 +1556,9 @@
         }
       },
       "assets": {
-        "thumb": "/media/default-img-20260714-194727-1cabda-thumb.webp",
-        "medium": "/media/default-img-20260714-194727-1cabda-medium.webp",
-        "full": "/media/default-img-20260714-194727-1cabda-full.webp",
+        "thumb": "/r2/photos/default-img-20260714-194727-1cabda-thumb.webp",
+        "medium": "/r2/photos/default-img-20260714-194727-1cabda-medium.webp",
+        "full": "/r2/photos/default-img-20260714-194727-1cabda-full.webp",
         "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAQBQCdASoYABIAPt1apUyopSOiMAgBEBuJagCdM21GcsAAhSHFZzsdI1qoQR96w/QAAP2InuG7SwjJBO3Ld4F4rMzHZeZ299ly1fJAHXN9KRQsEKjYldXPTEA96cQFv/XgY7KTvJLNhq6KxcM3WQ5Y6c5fh5uoaZUSMqTtzzvAdXegAAA="
       }
     },
@@ -1643,9 +1643,9 @@
         }
       },
       "assets": {
-        "thumb": "/media/default-img20260709075910-c20502-thumb.webp",
-        "medium": "/media/default-img20260709075910-c20502-medium.webp",
-        "full": "/media/default-img20260709075910-c20502-full.webp",
+        "thumb": "/r2/photos/default-img20260709075910-c20502-thumb.webp",
+        "medium": "/r2/photos/default-img20260709075910-c20502-medium.webp",
+        "full": "/r2/photos/default-img20260709075910-c20502-full.webp",
         "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwBACdASoYABIAPt1iqU4opaQiMBgIARAbiWkAAC6ASoNmsxs+Pa1MOgAAyydwxrxDwZ2uMHzSOvSoL1dTB7rSaPfx9/E0oY/ioQEPw7ABDLftH5cTTEHzvtqzMLJySRgAAA=="
       }
     },
@@ -1730,9 +1730,9 @@
         }
       },
       "assets": {
-        "thumb": "/media/default-img20260609184013-e63b1c-thumb.webp",
-        "medium": "/media/default-img20260609184013-e63b1c-medium.webp",
-        "full": "/media/default-img20260609184013-e63b1c-full.webp",
+        "thumb": "/r2/photos/default-img20260609184013-e63b1c-thumb.webp",
+        "medium": "/r2/photos/default-img20260609184013-e63b1c-medium.webp",
+        "full": "/r2/photos/default-img20260609184013-e63b1c-full.webp",
         "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADwBACdASoYABIAPt1co00opSMiMBgMARAbiUAYmwG2Oed8CL6rrNZcFHKcaaKHlQAAyrGPzouq+ZB8VI6mjb9aLg/xnqX3TJwmP4v4jrOgRs6I0Fwe1qEeCKQEEigtBc+R6ZUMfdoB6uIMH0xorm8Et2dWHtqiAAA="
       }
     },
@@ -1812,9 +1812,9 @@
         "software": "Ver.03.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-0342-55f458-thumb.webp",
-        "medium": "/media/default-dsc-0342-55f458-medium.webp",
-        "full": "/media/default-dsc-0342-55f458-full.webp",
+        "thumb": "/r2/photos/default-dsc-0342-55f458-thumb.webp",
+        "medium": "/r2/photos/default-dsc-0342-55f458-medium.webp",
+        "full": "/r2/photos/default-dsc-0342-55f458-full.webp",
         "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAACwBACdASoQABgAPt1cpkyopSOiMAgBEBuJZgCdIIjDEq7v7k7wtfz3eEmGpwc4AP54oIw7q4+ZtgyWQQDnmgveOCBl3tAmHIB0bkMdCQ+5Yue6Q4wVuVG+W4ir+4rN4xzosB+yUT+2qNkqzACdUgpCSs0DJmlSeQJ+H4KEHrXd94tvAt/8h/IVlvs2TD360W8E0bN68KcCCZWn1UTDAAAA"
       }
     },
@@ -1895,9 +1895,9 @@
         "software": "Ver.03.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-0325-d23d7d-thumb.webp",
-        "medium": "/media/default-dsc-0325-d23d7d-medium.webp",
-        "full": "/media/default-dsc-0325-d23d7d-full.webp",
+        "thumb": "/r2/photos/default-dsc-0325-d23d7d-thumb.webp",
+        "medium": "/r2/photos/default-dsc-0325-d23d7d-medium.webp",
+        "full": "/r2/photos/default-dsc-0325-d23d7d-full.webp",
         "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADwAwCdASoQABgAPt1apkyopSOiMAgBEBuJQBOgBDuulmI9SEKMayQAAP70IENX83sqq0cj8pxsJPNcDAcZU3unYqXnZoL6O+uuFR8JBO32N+wNQQ1aCFGjztaPlXltD7UkU1365hO6+VOtWDwhawNg8RalLj01v8ScxbUWuOMRWSJBY+9gAA=="
       }
     },
@@ -1978,9 +1978,9 @@
         "software": "Ver.03.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-0242-b6cb83-thumb.webp",
-        "medium": "/media/default-dsc-0242-b6cb83-medium.webp",
-        "full": "/media/default-dsc-0242-b6cb83-full.webp",
+        "thumb": "/r2/photos/default-dsc-0242-b6cb83-thumb.webp",
+        "medium": "/r2/photos/default-dsc-0242-b6cb83-medium.webp",
+        "full": "/r2/photos/default-dsc-0242-b6cb83-full.webp",
         "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAAAQBQCdASoYABAAPt1cpkyopSOiMAgBEBuJQBOmUGY0z/gQDdl3HyrMNJTjeluHvF4AAP7q0/oSYQnhZorS8F9JjKx1vpexBb4vtFdBB06pnxcHsi+ZCZnue6SuwVyVxi1zhvKW2i+VWBNN0fQkV8OajvKz6PQzxeZlkh+wSL2H+QEkDt73OO71gDwhZiUAkTpShQhyE3QFWfQtvBJHRNFtptDaJe6QrAZaePEp2TM7KoQTEPBYBznMJjX/kFAA"
       }
     },
@@ -2061,9 +2061,9 @@
         "software": "Ver.03.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-0170-a13455-thumb.webp",
-        "medium": "/media/default-dsc-0170-a13455-medium.webp",
-        "full": "/media/default-dsc-0170-a13455-full.webp",
+        "thumb": "/r2/photos/default-dsc-0170-a13455-thumb.webp",
+        "medium": "/r2/photos/default-dsc-0170-a13455-medium.webp",
+        "full": "/r2/photos/default-dsc-0170-a13455-full.webp",
         "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwBACdASoQABgAPt1cpkyopSOiMAgBEBuJZQC/an8AxlyB5KSQhWH32wAA/u9bqITIaeWJUjP0RFS4lNHL4f9nfQZsg/NhsoNwMPvUaHGiwMNugYISac4YkikU9LpZBU4cgvrwXSgVpnQA"
       }
     },
@@ -2143,9 +2143,9 @@
         "software": "RICOH GR III HDF Ver. 1.91"
       },
       "assets": {
-        "thumb": "/media/default-r0003433-2b2abe-thumb.webp",
-        "medium": "/media/default-r0003433-2b2abe-medium.webp",
-        "full": "/media/default-r0003433-2b2abe-full.webp",
+        "thumb": "/r2/photos/default-r0003433-2b2abe-thumb.webp",
+        "medium": "/r2/photos/default-r0003433-2b2abe-medium.webp",
+        "full": "/r2/photos/default-r0003433-2b2abe-full.webp",
         "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAAAwBACdASoQABgAPt1apkyopSOiMAgBEBuJQBadMY7W0sLWsOqhWR52UbwA/B2iNJokPlkG+lvxOaZsttO6bc0+O12jjtvsBZjVuzomQwac/P7u+Ac9U3FBBCATIOamIEOTHfpOdWau9b8ZoiEyyjSeKsv7F9j+6dXdavYSM4xUv0SYXW3wFw+dHv3g4mGosdAjgB+JRzzFOUrLnR/En7X44fsW1OJiHGAuSZb7umw4AA=="
       }
     },
@@ -2225,9 +2225,9 @@
         "software": "RICOH GR III HDF Ver. 1.91"
       },
       "assets": {
-        "thumb": "/media/family-r0003406-94f775-thumb.webp",
-        "medium": "/media/family-r0003406-94f775-medium.webp",
-        "full": "/media/family-r0003406-94f775-full.webp",
+        "thumb": "/r2/photos/family-r0003406-94f775-thumb.webp",
+        "medium": "/r2/photos/family-r0003406-94f775-medium.webp",
+        "full": "/r2/photos/family-r0003406-94f775-full.webp",
         "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADwAwCdASoQABgAPt1apkyopSOiMAgBEBuJQBdkDgA6n57t5cuoKONwAP7rwMdJKegMbjigFwulvS8E/SPWPpeb0z5OcNK6iEF197tmItn/pLW06ignG+W1Qo/wrmtumHELT0JnrR/M2YIy52MbaATBJKp8sFAWT1uaAhjCfSxJkCWAAAA="
       }
     },
@@ -2307,9 +2307,9 @@
         "software": "RICOH GR III HDF Ver. 1.91"
       },
       "assets": {
-        "thumb": "/media/default-r0003402-ecb764-thumb.webp",
-        "medium": "/media/default-r0003402-ecb764-medium.webp",
-        "full": "/media/default-r0003402-ecb764-full.webp",
+        "thumb": "/r2/photos/default-r0003402-ecb764-thumb.webp",
+        "medium": "/r2/photos/default-r0003402-ecb764-medium.webp",
+        "full": "/r2/photos/default-r0003402-ecb764-full.webp",
         "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAABQBACdASoQABgAPt1cpkyopSOiMAgBEBuJYwC7AYy8o+YbMMQ5XUT1HZIAAP7qnR+Kouv1uFSxehoarB2SWSmSfMubmV+tCFEU5gRSiXvmx0k8bzgP2uhwz9k2YRvX8NwGtzJG+EM+XvDWY7WfiISYg+5wr8W9qz+iNlIxES2+DTDsbXcBFD6guU0u5qzKyxR8UPjttw0EKvJxUzDbhNjX2sIAAA=="
       }
     },
@@ -2389,9 +2389,9 @@
         "software": "RICOH GR III HDF Ver. 1.91"
       },
       "assets": {
-        "thumb": "/media/default-r0003201-6e4a7c-thumb.webp",
-        "medium": "/media/default-r0003201-6e4a7c-medium.webp",
-        "full": "/media/default-r0003201-6e4a7c-full.webp",
+        "thumb": "/r2/photos/default-r0003201-6e4a7c-thumb.webp",
+        "medium": "/r2/photos/default-r0003201-6e4a7c-medium.webp",
+        "full": "/r2/photos/default-r0003201-6e4a7c-full.webp",
         "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAwBACdASoYABAAPt1apkyopSOiMAgBEBuJaQAAVX+Im3mKQUJHYIfrNAAA/msi90q/uI+bU6PlGmBbg403k8DlFZK/Byiea7VpFUgCQkPosRlvqyKAZfL14HjUxTxnlMcI5umlK1joIS4vUVbLu2aV3peHonN5fEaiNU06J6+EMsQ0U0oQAA=="
       }
     },
@@ -2472,9 +2472,9 @@
         "software": "Adobe Lightroom 11.1.1 (iOS)"
       },
       "assets": {
-        "thumb": "/media/default-dsc-9679-550874-thumb.webp",
-        "medium": "/media/default-dsc-9679-550874-medium.webp",
-        "full": "/media/default-dsc-9679-550874-full.webp",
+        "thumb": "/r2/photos/default-dsc-9679-550874-thumb.webp",
+        "medium": "/r2/photos/default-dsc-9679-550874-medium.webp",
+        "full": "/r2/photos/default-dsc-9679-550874-full.webp",
         "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAACQBACdASoYABAAPt1apkyopSOiMAgBEBuJaACdMoR3Ff/gNpj5DcxKR6meLwAA/nau7fW0t99WE1SnGgZRYmionUzo0v5f/Au5OTuEBy0YNZHuNkkmU+hf3Ym0JDr7o+WNIfEcoiO770jwOvHwf2/Nd2ued/js0+O3Lu85cgvymgx+CWFCAAAA"
       }
     },
@@ -2555,9 +2555,9 @@
         "software": "Ver.03.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-9643-f518ab-thumb.webp",
-        "medium": "/media/default-dsc-9643-f518ab-medium.webp",
-        "full": "/media/default-dsc-9643-f518ab-full.webp",
+        "thumb": "/r2/photos/default-dsc-9643-f518ab-thumb.webp",
+        "medium": "/r2/photos/default-dsc-9643-f518ab-medium.webp",
+        "full": "/r2/photos/default-dsc-9643-f518ab-full.webp",
         "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoYABAAPt1cqE0opSQiMAgBEBuJYgCdACHoaNrAO57dhQAA/iaPrAIad3Gm0L0EgNShMwJuk4u9ypMo4BPwEawYlQVeCxJobSBXQVt7ePbXxqwAAAA="
       },
       "caption": "青海湖边",
@@ -2640,9 +2640,9 @@
         "software": "Adobe Lightroom 11.1.1 (iOS)"
       },
       "assets": {
-        "thumb": "/media/default-dsc-9604-a56c93-thumb.webp",
-        "medium": "/media/default-dsc-9604-a56c93-medium.webp",
-        "full": "/media/default-dsc-9604-a56c93-full.webp",
+        "thumb": "/r2/photos/default-dsc-9604-a56c93-thumb.webp",
+        "medium": "/r2/photos/default-dsc-9604-a56c93-medium.webp",
+        "full": "/r2/photos/default-dsc-9604-a56c93-full.webp",
         "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAADQBACdASoYABAAPt1cpkyopSOiMAgBEBuJagCdMoMYLIBz/4Duf9qyCteHiIeDMAD6TiLC310xZLjUwgH4QJedkS2QcV0mENqYnLdQRfelmFHg4FcLtQwdrMvy+KXiF57CIl8RWs3niyv29yRW3odMPQbH0/H14yL/m9HBi8ze9so7eDG4puVE86TpkCMqLJNdBDdCNDMTHy2sPPsmDNoEZ9AAAA=="
       },
       "caption": "天峻的高速下来，遇到雪山下吃草的牦牛",
@@ -2725,9 +2725,9 @@
         "software": "Adobe Lightroom 11.1.1 (iOS)"
       },
       "assets": {
-        "thumb": "/media/default-dsc-9536-3b02d3-thumb.webp",
-        "medium": "/media/default-dsc-9536-3b02d3-medium.webp",
-        "full": "/media/default-dsc-9536-3b02d3-full.webp",
+        "thumb": "/r2/photos/default-dsc-9536-3b02d3-thumb.webp",
+        "medium": "/r2/photos/default-dsc-9536-3b02d3-medium.webp",
+        "full": "/r2/photos/default-dsc-9536-3b02d3-full.webp",
         "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAwCdASoYABAAPt1ep00opSOiMAgBEBuJYgCdACHhgbwDTPb54iJIAPzS/yEFMtWvbo3TLTmxHenfWr1WwDVVtMGXIhQqWDIvzGSJoDeP9dnvWia/rtVsZQWx3IgAAAA="
       },
       "caption": "小柴旦湖"
@@ -2809,9 +2809,9 @@
         "software": "Ver.03.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-9404-55f9b6-thumb.webp",
-        "medium": "/media/default-dsc-9404-55f9b6-medium.webp",
-        "full": "/media/default-dsc-9404-55f9b6-full.webp",
+        "thumb": "/r2/photos/default-dsc-9404-55f9b6-thumb.webp",
+        "medium": "/r2/photos/default-dsc-9404-55f9b6-medium.webp",
+        "full": "/r2/photos/default-dsc-9404-55f9b6-full.webp",
         "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACwAwCdASoYABAAPt1cpkyopSOiMAgBEBuJQBYdg8MyLJ80lUKjgAD+9o5v64ceb8rnhqYTSR5hNNDTRc/coHczLBo7XgID2dcMLmbClYht/UoAAAA="
       },
       "caption": "冷湖到大柴旦的路上"
@@ -2893,9 +2893,9 @@
         "software": "Adobe Lightroom 11.1.1 (iOS)"
       },
       "assets": {
-        "thumb": "/media/default-dsc-9362-f1e9c9-thumb.webp",
-        "medium": "/media/default-dsc-9362-f1e9c9-medium.webp",
-        "full": "/media/default-dsc-9362-f1e9c9-full.webp",
+        "thumb": "/r2/photos/default-dsc-9362-f1e9c9-thumb.webp",
+        "medium": "/r2/photos/default-dsc-9362-f1e9c9-medium.webp",
+        "full": "/r2/photos/default-dsc-9362-f1e9c9-full.webp",
         "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAwCdASoQABgAPt1cpkyopSOiMAgBEBuJaACw7CHMus7R4LH+ArAA8nLQiSzWd81R262dUB0wDIfu9l4S08rO+hj/98fB9m6NaJ24GIAv2AMkD6AdW5mAoRtr9tSj0AAAAA=="
       }
     },
@@ -2980,9 +2980,9 @@
         }
       },
       "assets": {
-        "thumb": "/media/xibei-dji-0026-766271-thumb.webp",
-        "medium": "/media/xibei-dji-0026-766271-medium.webp",
-        "full": "/media/xibei-dji-0026-766271-full.webp",
+        "thumb": "/r2/photos/xibei-dji-0026-766271-thumb.webp",
+        "medium": "/r2/photos/xibei-dji-0026-766271-medium.webp",
+        "full": "/r2/photos/xibei-dji-0026-766271-full.webp",
         "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACwBACdASoYABIAPt1apUyopSOiMAgBEBuJYwC7ACHWv2jOmKbsoImITWVbKaoAAP1y7bRrWRxdci05uoHb9LPsfL1tWjfF+rHutEhcHxlPRAY+BHNBQsS8mx6KVXMTM5GwGaOQ4ffmxG/HLOipXlejVEuntEbKJ0zJeDfA9oAAAA=="
       },
       "caption": "冷湖石油小镇遗址"
@@ -3064,9 +3064,9 @@
         "software": "Adobe Imagecore (Linux)"
       },
       "assets": {
-        "thumb": "/media/xibei-dsc-9312-eb0eba-thumb.webp",
-        "medium": "/media/xibei-dsc-9312-eb0eba-medium.webp",
-        "full": "/media/xibei-dsc-9312-eb0eba-full.webp",
+        "thumb": "/r2/photos/xibei-dsc-9312-eb0eba-thumb.webp",
+        "medium": "/r2/photos/xibei-dsc-9312-eb0eba-medium.webp",
+        "full": "/r2/photos/xibei-dsc-9312-eb0eba-full.webp",
         "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAADQBACdASoYABAAPt1apkyopSOiMAgBEBuJZgCdMoMYPX+z/4DEWakRehw8YW5dQAD+QICdqGJmGIXoI138d0aXZfP+OzmGamOH4PMOobq0JSIJOBTNVQ/j90VTF5p/QLiTNAAA1zK/WJZEfw/RvBVyvpTSK6almW1aPbNwrAC2OcQblAf6r3RSeSGRQ5TiJ/4RkApjQAAAAA=="
       },
       "caption": "石油小镇的残垣断壁，远处是雪山"
@@ -3148,9 +3148,9 @@
         "software": "Adobe Imagecore (Linux)"
       },
       "assets": {
-        "thumb": "/media/xibei-dsc-9249-ae96b3-thumb.webp",
-        "medium": "/media/xibei-dsc-9249-ae96b3-medium.webp",
-        "full": "/media/xibei-dsc-9249-ae96b3-full.webp",
+        "thumb": "/r2/photos/xibei-dsc-9249-ae96b3-thumb.webp",
+        "medium": "/r2/photos/xibei-dsc-9249-ae96b3-medium.webp",
+        "full": "/r2/photos/xibei-dsc-9249-ae96b3-full.webp",
         "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwBACdASoYABAAPt1apkyopSOiMAgBEBuJaACdIAeCuJlBemFCQb5kEoAA4bbMwKn5vcZyUba6s9QMi3C8wmeTfWqE0bYL0Oi4jNcB05v9J/jozNxGHlxmGkKPVp8bHjRq6ifQOA3kMGhj1AA="
       }
     },
@@ -3231,9 +3231,9 @@
         "software": "Adobe Lightroom 11.1.1 (iOS)"
       },
       "assets": {
-        "thumb": "/media/default-dsc-9184-ab15e7-thumb.webp",
-        "medium": "/media/default-dsc-9184-ab15e7-medium.webp",
-        "full": "/media/default-dsc-9184-ab15e7-full.webp",
+        "thumb": "/r2/photos/default-dsc-9184-ab15e7-thumb.webp",
+        "medium": "/r2/photos/default-dsc-9184-ab15e7-medium.webp",
+        "full": "/r2/photos/default-dsc-9184-ab15e7-full.webp",
         "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAwBACdASoQABgAPt1apkyopSOiMAgBEBuJZACdMoR4GBC37IuRW5lLAjAA/j9MLhIChXVCzLDuAygVtAQqDLZKHuY+l4hbjhWk/pZuNUnBZ3WU7TX3M8wdNW9m9iwLJeLeSz6eycEi9L+mCWSBe7JnR6/Ev/b1vfkvR2lqIgAAAA=="
       },
       "caption": "阿克塞到冷湖的路上，前一晚下了雪"
@@ -3320,9 +3320,9 @@
         }
       },
       "assets": {
-        "thumb": "/media/default-dsc-9045-7d0b9b-thumb.webp",
-        "medium": "/media/default-dsc-9045-7d0b9b-medium.webp",
-        "full": "/media/default-dsc-9045-7d0b9b-full.webp",
+        "thumb": "/r2/photos/default-dsc-9045-7d0b9b-thumb.webp",
+        "medium": "/r2/photos/default-dsc-9045-7d0b9b-medium.webp",
+        "full": "/r2/photos/default-dsc-9045-7d0b9b-full.webp",
         "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADQAwCdASoYABAAPt1cpkyopSOiMAgBEBuJQBOgBCXOBB9J/yj8XAQA/sAmfuWTyAj8dTBPeWSJ6FJXZwQprrL4WCfkgjOx766F6gkC5SLxtnMAzNia0ND6lUXVQLDV8++PQP9ge6wAAA=="
       }
     },
@@ -3403,9 +3403,9 @@
         "software": "Ver.03.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-9029-167124-thumb.webp",
-        "medium": "/media/default-dsc-9029-167124-medium.webp",
-        "full": "/media/default-dsc-9029-167124-full.webp",
+        "thumb": "/r2/photos/default-dsc-9029-167124-thumb.webp",
+        "medium": "/r2/photos/default-dsc-9029-167124-medium.webp",
+        "full": "/r2/photos/default-dsc-9029-167124-full.webp",
         "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQBACdASoQABgAPt1epkyopSOiMAgBEBuJQBTig3BIm5UfsBj24AXgAADdkO/2N1dRsHKp831142/MlYDU3N+DxDQTOUvHTbmFea2jtfBABD4uPDhW+K1dQJuaotslFMJ1xjwmkYLir4NYAAA="
       },
       "location": "敦煌 · 鸣沙山"
@@ -3487,9 +3487,9 @@
         "software": "SpektraLab"
       },
       "assets": {
-        "thumb": "/media/xibei-dsc-8935-73afe0-thumb.webp",
-        "medium": "/media/xibei-dsc-8935-73afe0-medium.webp",
-        "full": "/media/xibei-dsc-8935-73afe0-full.webp",
+        "thumb": "/r2/photos/xibei-dsc-8935-73afe0-thumb.webp",
+        "medium": "/r2/photos/xibei-dsc-8935-73afe0-medium.webp",
+        "full": "/r2/photos/xibei-dsc-8935-73afe0-full.webp",
         "lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAQAwCdASoQABgAPt1apkyopSOiMAgBEBuJZQAAKqlbuwAA/jdYsCxiMG7/jxN9t4fSbwEQ732vx+obIEAAAA=="
       }
     },
@@ -3570,9 +3570,9 @@
         "software": "SpektraLab"
       },
       "assets": {
-        "thumb": "/media/xibei-dsc-8932-eb1abd-thumb.webp",
-        "medium": "/media/xibei-dsc-8932-eb1abd-medium.webp",
-        "full": "/media/xibei-dsc-8932-eb1abd-full.webp",
+        "thumb": "/r2/photos/xibei-dsc-8932-eb1abd-thumb.webp",
+        "medium": "/r2/photos/xibei-dsc-8932-eb1abd-medium.webp",
+        "full": "/r2/photos/xibei-dsc-8932-eb1abd-full.webp",
         "lqip": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASoYABAAPt1kqU2opaQiMAgBEBuJZQC2yB6Gjh8Xs7cBXmKgAP7D/bMMiFZtJniub/RPu9Ew34MRJiArBpZB2X5h/NVQV9vGVw8D0kfWbcVrjMgA"
       }
     },
@@ -3653,9 +3653,9 @@
         "software": "SpektraLab"
       },
       "assets": {
-        "thumb": "/media/xibei-dsc-8919-afba78-thumb.webp",
-        "medium": "/media/xibei-dsc-8919-afba78-medium.webp",
-        "full": "/media/xibei-dsc-8919-afba78-full.webp",
+        "thumb": "/r2/photos/xibei-dsc-8919-afba78-thumb.webp",
+        "medium": "/r2/photos/xibei-dsc-8919-afba78-medium.webp",
+        "full": "/r2/photos/xibei-dsc-8919-afba78-full.webp",
         "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAABwBACdASoYABAAPt1apkyopSOiMAgBEBuJYwCdEf/gPGPO3SuDXV2mqwkdHADOITyXBjdN/HewmUQvMpCEmBPRhbCBP6o659OHdB/TGt4WdVK/w0BE6VL93NMhMwkKtOT9LaYSIcO9SKDzR0Prk7/E6sAAAA=="
       }
     },
@@ -3736,9 +3736,9 @@
         "software": "Ver.03.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-8840-c09260-thumb.webp",
-        "medium": "/media/default-dsc-8840-c09260-medium.webp",
-        "full": "/media/default-dsc-8840-c09260-full.webp",
+        "thumb": "/r2/photos/default-dsc-8840-c09260-thumb.webp",
+        "medium": "/r2/photos/default-dsc-8840-c09260-medium.webp",
+        "full": "/r2/photos/default-dsc-8840-c09260-full.webp",
         "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADwAwCdASoQABgALqVut1ujKKioiICkSzgGN6Ic/f81MYNrdNfVLx54AP7xy/zPs3ssSevQ1rwb8jeUmObJ18VbWQDKMRgwdOtnvcfjcCaxORLwG1AkZW10oWgrYMNAs2gKZ+DmHqxkdD74AAA="
       }
     },
@@ -3819,9 +3819,9 @@
         "software": "Adobe Imagecore (Linux)"
       },
       "assets": {
-        "thumb": "/media/xibei-dsc-8795-d64e85-thumb.webp",
-        "medium": "/media/xibei-dsc-8795-d64e85-medium.webp",
-        "full": "/media/xibei-dsc-8795-d64e85-full.webp",
+        "thumb": "/r2/photos/xibei-dsc-8795-d64e85-thumb.webp",
+        "medium": "/r2/photos/xibei-dsc-8795-d64e85-medium.webp",
+        "full": "/r2/photos/xibei-dsc-8795-d64e85-full.webp",
         "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAwCdASoYABAAPt1cpkyopSOiMAgBEBuJQBOgA9BUXxwi6Os25QAA+mDOVCrpHypC4eCpNg1Hja5D7y/y8cnT31Z+467eYOb3yUPktsulg9XcAAA="
       },
       "location": "酒泉 · 洪水河大峡谷"
@@ -3907,9 +3907,9 @@
         }
       },
       "assets": {
-        "thumb": "/media/default-ca77d0fd2eca7721ac1944bc7f566033-8bd87f-thumb.webp",
-        "medium": "/media/default-ca77d0fd2eca7721ac1944bc7f566033-8bd87f-medium.webp",
-        "full": "/media/default-ca77d0fd2eca7721ac1944bc7f566033-8bd87f-full.webp",
+        "thumb": "/r2/photos/default-ca77d0fd2eca7721ac1944bc7f566033-8bd87f-thumb.webp",
+        "medium": "/r2/photos/default-ca77d0fd2eca7721ac1944bc7f566033-8bd87f-medium.webp",
+        "full": "/r2/photos/default-ca77d0fd2eca7721ac1944bc7f566033-8bd87f-full.webp",
         "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADQBACdASoYABIAPs1QokynpKMiN/qoAPAZiWcAygAh12wVLv5WNWBuxpp9UosIwAD+8fS9jy8gfjFyBCOIPB2SK6Od/mgHaE7kawyTfeCEdeEUe9iMM7bsUIXnkpyJyNniJsbAAAA="
       },
       "location": "酒泉 · 洪水河大峡谷"
@@ -3991,9 +3991,9 @@
         "software": "Adobe Lightroom 11.1.1 (iOS)"
       },
       "assets": {
-        "thumb": "/media/default-dsc-8535-254810-thumb.webp",
-        "medium": "/media/default-dsc-8535-254810-medium.webp",
-        "full": "/media/default-dsc-8535-254810-full.webp",
+        "thumb": "/r2/photos/default-dsc-8535-254810-thumb.webp",
+        "medium": "/r2/photos/default-dsc-8535-254810-medium.webp",
+        "full": "/r2/photos/default-dsc-8535-254810-full.webp",
         "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAADwAwCdASoQABgAPt1apkyopSOiMAgBEBuJYgCdMoACr8FG39oK90XQAP7npAUYRS/1+mZRItGsHrcrCiEJrmCLWfPitM2BD+iR88URL+4tDSeWca4f0/D1n2SVCY7Gs49pzIZG9VuMy///xt5ybeem9/4i/AyVS00n/mRJajPvC2oFpkJd1/AwIzV0/fX7e+Qiv5AAAAA="
       },
       "location": "张掖 · 马蹄寺"
@@ -4075,9 +4075,9 @@
         "software": "Adobe Lightroom 11.1.1 (iOS)"
       },
       "assets": {
-        "thumb": "/media/default-dsc-8292-597e18-thumb.webp",
-        "medium": "/media/default-dsc-8292-597e18-medium.webp",
-        "full": "/media/default-dsc-8292-597e18-full.webp",
+        "thumb": "/r2/photos/default-dsc-8292-597e18-thumb.webp",
+        "medium": "/r2/photos/default-dsc-8292-597e18-medium.webp",
+        "full": "/r2/photos/default-dsc-8292-597e18-full.webp",
         "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAQBACdASoQABgAPt1apkyopSOiMAgBEBuJYgCw7CHoofzAfk1q3pUcAADhrLRsKhpOT9DRMDg9U7bXg+AiXeJZx/j+d/sSY1x/oYvnfHrHPAeC+XCNFkT1v7GgFlPAqx2JAN4IV2zcP7Bjbn5kUZ2SAAA="
       },
       "location": "岗什卡雪峰"
@@ -4159,9 +4159,9 @@
         "software": "Ver.03.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-8060-f8d31e-thumb.webp",
-        "medium": "/media/default-dsc-8060-f8d31e-medium.webp",
-        "full": "/media/default-dsc-8060-f8d31e-full.webp",
+        "thumb": "/r2/photos/default-dsc-8060-f8d31e-thumb.webp",
+        "medium": "/r2/photos/default-dsc-8060-f8d31e-medium.webp",
+        "full": "/r2/photos/default-dsc-8060-f8d31e-full.webp",
         "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAwBACdASoQABgAPt1cpkyopSOiMAgBEBuJZAC2yCHccuqBG94ambMHCHAA/vVq+P8RPxvjhvFujcocp7Bh3r0DYaf+oCUWlkJ8qqr85AFfDh1Ysk5Ws9aCify56xV9wcNA3Cy4ibayBS7TM/zJR+bd9ZEfyEHMOD5VrfQA"
       }
     },
@@ -4242,9 +4242,9 @@
         "software": "Adobe Lightroom 11.1.0 (iOS)"
       },
       "assets": {
-        "thumb": "/media/default-dsc-7994-4c3420-thumb.webp",
-        "medium": "/media/default-dsc-7994-4c3420-medium.webp",
-        "full": "/media/default-dsc-7994-4c3420-full.webp",
+        "thumb": "/r2/photos/default-dsc-7994-4c3420-thumb.webp",
+        "medium": "/r2/photos/default-dsc-7994-4c3420-medium.webp",
+        "full": "/r2/photos/default-dsc-7994-4c3420-full.webp",
         "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAACQBACdASoQABgAPt1cp0yopSOiMAgBEBuJbACdMoRwAII9CvgD2b/v6Bt+DAAA/d3/XdUdhH2bjq4RqdVSFwcFyd6zfCNpVw1aKYY4faU4Ojvf/y0vOzlI0cJZYVHf+QptsvPpXsVKr/1ZS04hKFNXBtlv2S5ob8Cg4AkFP8EUkXIEB62+5GnbvereMOSyh3KgC8AA"
       },
       "location": "上海 · 宝山寺"
@@ -4326,9 +4326,9 @@
         "software": "Adobe Lightroom 11.1.0 (iOS)"
       },
       "assets": {
-        "thumb": "/media/default-dsc-7959-11c2aa-thumb.webp",
-        "medium": "/media/default-dsc-7959-11c2aa-medium.webp",
-        "full": "/media/default-dsc-7959-11c2aa-full.webp",
+        "thumb": "/r2/photos/default-dsc-7959-11c2aa-thumb.webp",
+        "medium": "/r2/photos/default-dsc-7959-11c2aa-medium.webp",
+        "full": "/r2/photos/default-dsc-7959-11c2aa-full.webp",
         "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoQABgAPt1cp0yopSOiMAgBEBuJZwCw7B6OOMtceE92Nmo9AAD+n9I0XZtCQCQ5fziEsbmLXsnzOZiQtR3ZOapeBMWUs55UohpSEZCiS7tzzmHHAFFr8AAA"
       },
       "location": "上海 · 南翔北站"
@@ -4410,9 +4410,9 @@
         "software": "Ver.03.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-7913-01a625-thumb.webp",
-        "medium": "/media/default-dsc-7913-01a625-medium.webp",
-        "full": "/media/default-dsc-7913-01a625-full.webp",
+        "thumb": "/r2/photos/default-dsc-7913-01a625-thumb.webp",
+        "medium": "/r2/photos/default-dsc-7913-01a625-medium.webp",
+        "full": "/r2/photos/default-dsc-7913-01a625-full.webp",
         "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABQBACdASoQABgAPt1apkyopSOiMAgBEBuJaACdAYwIyUtlUKoNWa9B22QQAP6tE5GTv0+G3MWwPg5owLb9Wiqj47CDjRye27/+ppj6ICTMIVQcFby3SQYsYJdXnhjllLthlB3QIdPO0xVtLgjFET2nUZi5+sGPjqrdUDJ/OqQf/Bh2Lo356LVr/ZLAhT38n7sN96AhUuAAAA=="
       }
     },
@@ -4493,9 +4493,9 @@
         "software": "Ver.03.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-7888-423fae-thumb.webp",
-        "medium": "/media/default-dsc-7888-423fae-medium.webp",
-        "full": "/media/default-dsc-7888-423fae-full.webp",
+        "thumb": "/r2/photos/default-dsc-7888-423fae-thumb.webp",
+        "medium": "/r2/photos/default-dsc-7888-423fae-medium.webp",
+        "full": "/r2/photos/default-dsc-7888-423fae-full.webp",
         "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAwCdASoYABAAPt1apkyopSOiMAgBEBuJYwBUfoTpFgy0aYvdWgAA+1DIqAjoAW8LaJCcptufn/Tu9ZiR6hb9NKqXjlcfkxPdzYKXruTAuVXhdgGLLRyY8u92w4tZb0AAAA=="
       }
     },
@@ -4576,9 +4576,9 @@
         "software": "Ver.03.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-7880-985813-thumb.webp",
-        "medium": "/media/default-dsc-7880-985813-medium.webp",
-        "full": "/media/default-dsc-7880-985813-full.webp",
+        "thumb": "/r2/photos/default-dsc-7880-985813-thumb.webp",
+        "medium": "/r2/photos/default-dsc-7880-985813-medium.webp",
+        "full": "/r2/photos/default-dsc-7880-985813-full.webp",
         "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwBACdASoQABgAPt1cpkyopSOiMAgBEBuJagCdACFfiC0eG5fF9Pwd+GgA/sG9FD7FrHmUnREMdQR2wZ3ak9PmG7LXs00Xi/zqmwwnJaM2UDXqO8W1R/DpFohlsvqHjYk+JdDQRlMxdNpe2icSM/4AAAA="
       }
     },
@@ -4659,9 +4659,9 @@
         "software": "Ver.03.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-7877-6f0577-thumb.webp",
-        "medium": "/media/default-dsc-7877-6f0577-medium.webp",
-        "full": "/media/default-dsc-7877-6f0577-full.webp",
+        "thumb": "/r2/photos/default-dsc-7877-6f0577-thumb.webp",
+        "medium": "/r2/photos/default-dsc-7877-6f0577-medium.webp",
+        "full": "/r2/photos/default-dsc-7877-6f0577-full.webp",
         "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQBACdASoYABAAPt1cpkyopSOiMAgBEBuJZwAAUq6ijuyTMn9HKRwAAAD+7qGNg69NTNOKWWyigfgphQsnY8YOwABn58jZ7f/97jN2T8nNsAOd8UG0xx9anPxFs19S2LUAAA=="
       },
       "caption": "早起看到客厅里的光影"
@@ -4743,9 +4743,9 @@
         "software": "Ver.03.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-7816-315360-thumb.webp",
-        "medium": "/media/default-dsc-7816-315360-medium.webp",
-        "full": "/media/default-dsc-7816-315360-full.webp",
+        "thumb": "/r2/photos/default-dsc-7816-315360-thumb.webp",
+        "medium": "/r2/photos/default-dsc-7816-315360-medium.webp",
+        "full": "/r2/photos/default-dsc-7816-315360-full.webp",
         "lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACQAwCdASoYABAAPt1cp0yopSOiMAgBEBuJZwAAUfJDmoQZEkkgAP65u/E+TNeh50DdoM6Fjm89qBFVtX+nzLUV9L7PnEmu9l8AAA=="
       },
       "location": "远香湖"
@@ -4832,9 +4832,9 @@
         }
       },
       "assets": {
-        "thumb": "/media/default-img-5110-73f00d-thumb.webp",
-        "medium": "/media/default-img-5110-73f00d-medium.webp",
-        "full": "/media/default-img-5110-73f00d-full.webp",
+        "thumb": "/r2/photos/default-img-5110-73f00d-thumb.webp",
+        "medium": "/r2/photos/default-img-5110-73f00d-medium.webp",
+        "full": "/r2/photos/default-img-5110-73f00d-full.webp",
         "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACwAwCdASoSABgAPt1cpkyopSOiMAgBEBuJQBadA0RCR505pNzMsADpQDZd1FDLEpY02hExE+1K9HX6nWFUKpb5d6KMi/z3iumYx6nBM89B2Lm25fw7ns8pa4oAAA=="
       }
     },
@@ -4915,9 +4915,9 @@
         "software": "Ver.03.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-7743-c7cdad-thumb.webp",
-        "medium": "/media/default-dsc-7743-c7cdad-medium.webp",
-        "full": "/media/default-dsc-7743-c7cdad-full.webp",
+        "thumb": "/r2/photos/default-dsc-7743-c7cdad-thumb.webp",
+        "medium": "/r2/photos/default-dsc-7743-c7cdad-medium.webp",
+        "full": "/r2/photos/default-dsc-7743-c7cdad-full.webp",
         "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADQAwCdASoQABgAPt1apkyopSOiMAgBEBuJQBhQA1myqtJyQqXtS8AA/u0mPGPTvn5eFC8oyH90+BoGzuLPteV+PaMZ4LCzHcFNxzn6nzu5bUUsMYzLZr50g0J58P2sP4rHiT+C1QmPOXef7vvC2ha97q1TG4VozegAAA=="
       }
     },
@@ -4998,9 +4998,9 @@
         "software": "Ver.02.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-7295-f6bdfe-thumb.webp",
-        "medium": "/media/default-dsc-7295-f6bdfe-medium.webp",
-        "full": "/media/default-dsc-7295-f6bdfe-full.webp",
+        "thumb": "/r2/photos/default-dsc-7295-f6bdfe-thumb.webp",
+        "medium": "/r2/photos/default-dsc-7295-f6bdfe-medium.webp",
+        "full": "/r2/photos/default-dsc-7295-f6bdfe-full.webp",
         "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoQABgAPt1cqUyopSQiMAgBEBuJYwCw7Gt7qLE2nxco6J0c5AD+8l5+BycgcQ2nNQ6yP/JMycJWgxHX5oX3Mg0iZiZk+8nOBbrZb5Vwt2OTuIdzsGyIku6zk/NxNJMwAAA="
       },
       "location": "舟山 · 马目山风车营地"
@@ -5082,9 +5082,9 @@
         "software": "Ver.02.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-7227-f46170-thumb.webp",
-        "medium": "/media/default-dsc-7227-f46170-medium.webp",
-        "full": "/media/default-dsc-7227-f46170-full.webp",
+        "thumb": "/r2/photos/default-dsc-7227-f46170-thumb.webp",
+        "medium": "/r2/photos/default-dsc-7227-f46170-medium.webp",
+        "full": "/r2/photos/default-dsc-7227-f46170-full.webp",
         "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQBACdASoQABgAPt1apkyopSOiMAgBEBuJYwCdACHZw/XMwrqcV5QuMAD+52dVietqWCLzezZHq89K/zZneO3Tb12bfsEIrNPo/lZYfb1zvP2eO4roRCnGY95QyNqGJSH47PzK0hNeAA=="
       },
       "location": "舟山 · 马目山风车营地"
@@ -5166,9 +5166,9 @@
         "software": "Ver.02.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-7207-018248-thumb.webp",
-        "medium": "/media/default-dsc-7207-018248-medium.webp",
-        "full": "/media/default-dsc-7207-018248-full.webp",
+        "thumb": "/r2/photos/default-dsc-7207-018248-thumb.webp",
+        "medium": "/r2/photos/default-dsc-7207-018248-medium.webp",
+        "full": "/r2/photos/default-dsc-7207-018248-full.webp",
         "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoQABgAPt1cp0yopSOiMAgBEBuJZACdMoADTSgaQJ+7mWAA/s1Eri2ZnlFLIL28sQtQ+pKWIhyR8tsvSz/bqB8Z7WrmEbVpQlIlLrsvfreH+KseAAA="
       },
       "location": "舟山 · 马目山风车营地"
@@ -5250,9 +5250,9 @@
         "software": "Ver.02.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-7056-bf4502-thumb.webp",
-        "medium": "/media/default-dsc-7056-bf4502-medium.webp",
-        "full": "/media/default-dsc-7056-bf4502-full.webp",
+        "thumb": "/r2/photos/default-dsc-7056-bf4502-thumb.webp",
+        "medium": "/r2/photos/default-dsc-7056-bf4502-medium.webp",
+        "full": "/r2/photos/default-dsc-7056-bf4502-full.webp",
         "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACwAwCdASoYABAAPt1cp0yopSOiMAgBEBuJZwAAWlVwlG/izuVkAAD+9XUXnk+TJQetBoD/i0tb16zL9t1JvCdy2iRVMrhsNpSO5Dn9149prqKJuFuaTgAAAAA="
       },
       "location": "嘉定体育中心"
@@ -5334,9 +5334,9 @@
         "software": "Ver.02.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-6953-c2e208-thumb.webp",
-        "medium": "/media/default-dsc-6953-c2e208-medium.webp",
-        "full": "/media/default-dsc-6953-c2e208-full.webp",
+        "thumb": "/r2/photos/default-dsc-6953-c2e208-thumb.webp",
+        "medium": "/r2/photos/default-dsc-6953-c2e208-medium.webp",
+        "full": "/r2/photos/default-dsc-6953-c2e208-full.webp",
         "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAABQBACdASoQABgAPt1apkyopSOiMAgBEBuJZQDImYvCxolLNTJ7K69g734AAP7y4fS6Z4R3/r9avzHKdtOlXHZItJbkA3xn7drssN8p2dSkH7H+AlXyWOBLpdHOsx3FITTsUndI+27XUqj2SRBxZt/XenRu2E8NcRsNrIDj01/nXy/Q85yNRA3f2hNIVkp+D8CAAFiNwHiM+xpmAAA="
       },
       "location": "上海 · 上生新所"
@@ -5418,9 +5418,9 @@
         "software": "Ver.02.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-6849-83b191-thumb.webp",
-        "medium": "/media/default-dsc-6849-83b191-medium.webp",
-        "full": "/media/default-dsc-6849-83b191-full.webp",
+        "thumb": "/r2/photos/default-dsc-6849-83b191-thumb.webp",
+        "medium": "/r2/photos/default-dsc-6849-83b191-medium.webp",
+        "full": "/r2/photos/default-dsc-6849-83b191-full.webp",
         "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAACQBACdASoQABgAPt1apkyopSOiMAgBEBuJZQC+SywBwAoIdiYmE2V6488TaoAA9Ezvr66JfXTHmaSwMY4eBjcH5jKQ9a21+2Gdq+VWqyqrya5II/9q0o2psK9rYys61KQpFQXm5FGd9+lZGkd1i3M1cnF48H5mhEBi7YHJWn59JnDRkRnsNPHhGG0JSxSgWMLKEdDR2dhUAA=="
       },
       "location": "上海 · 上生新所"
@@ -5507,9 +5507,9 @@
         }
       },
       "assets": {
-        "thumb": "/media/default-img-3833-72033c-thumb.webp",
-        "medium": "/media/default-img-3833-72033c-medium.webp",
-        "full": "/media/default-img-3833-72033c-full.webp",
+        "thumb": "/r2/photos/default-img-3833-72033c-thumb.webp",
+        "medium": "/r2/photos/default-img-3833-72033c-medium.webp",
+        "full": "/r2/photos/default-img-3833-72033c-full.webp",
         "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAQBQCdASoYABIAPt1epUyopSOiMAgBEBuJQBOmY4/qA9cho2YoPzboG9Ojo36W1jqYAP4zPALbM12pWZsWwQA77zgpyFn3+dMHy7VCWBMDaJWEHedM0BUa8+yWuMqlPGVtDX1oshiJ088Zvu0amWcNLVj/V5gSJtTvJhpwi0RVyDiKwK/Pb0XHbqKVBQ5oV85fBzF3kuZziZRgAAA="
       }
     },
@@ -5590,9 +5590,9 @@
         "software": "Ver.02.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-6611-953a4e-thumb.webp",
-        "medium": "/media/default-dsc-6611-953a4e-medium.webp",
-        "full": "/media/default-dsc-6611-953a4e-full.webp",
+        "thumb": "/r2/photos/default-dsc-6611-953a4e-thumb.webp",
+        "medium": "/r2/photos/default-dsc-6611-953a4e-medium.webp",
+        "full": "/r2/photos/default-dsc-6611-953a4e-full.webp",
         "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAwCdASoYABAAPt1cpkyopSOiMAgBEBuJYwCsABe+kN63kOyxXVHAANk8ICxWWEJARR5FPN35vF9YMCS33Y6V2BGMEDk1resZ7Mf9wbt0jRsKC46tu/d+xsAAAA=="
       }
     },
@@ -5673,9 +5673,9 @@
         "software": "Ver.02.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-6009-adc9d1-thumb.webp",
-        "medium": "/media/default-dsc-6009-adc9d1-medium.webp",
-        "full": "/media/default-dsc-6009-adc9d1-full.webp",
+        "thumb": "/r2/photos/default-dsc-6009-adc9d1-thumb.webp",
+        "medium": "/r2/photos/default-dsc-6009-adc9d1-medium.webp",
+        "full": "/r2/photos/default-dsc-6009-adc9d1-full.webp",
         "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQBACdASoQABgAPt1ep00opSOiMAgBEBuJbACdB3gB4DjtFLWCFRhwgAD++3jFKA0gj5V/LpqOP/R1k0s7taEB+qOm+XIqofXeAbtXRNTKD8tBqFinTy9wMg4tpRo6zGfcOhA5+BfHcAgfmjQAAA=="
       }
     },
@@ -5756,9 +5756,9 @@
         "software": "Ver.02.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-5757-2b9a97-thumb.webp",
-        "medium": "/media/default-dsc-5757-2b9a97-medium.webp",
-        "full": "/media/default-dsc-5757-2b9a97-full.webp",
+        "thumb": "/r2/photos/default-dsc-5757-2b9a97-thumb.webp",
+        "medium": "/r2/photos/default-dsc-5757-2b9a97-medium.webp",
+        "full": "/r2/photos/default-dsc-5757-2b9a97-full.webp",
         "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAACwAwCdASoQABgAPt1apkyopSOiMAgBEBuJQAAKTE7kRGTpbo3NHAD+6pbLxIb9fFFXuxUNoOB45QOSKCAQncIQS14t9f8MlDqZhxfbJ+g9hghLkkrIR3kv98vDmuYjTrTqnWpgPm1d1qcPZt/3N2cr90+LoAAA"
       },
       "location": "上海 · 沥江生态园"
@@ -5840,9 +5840,9 @@
         "software": "Ver.02.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-5583-4ad958-thumb.webp",
-        "medium": "/media/default-dsc-5583-4ad958-medium.webp",
-        "full": "/media/default-dsc-5583-4ad958-full.webp",
+        "thumb": "/r2/photos/default-dsc-5583-4ad958-thumb.webp",
+        "medium": "/r2/photos/default-dsc-5583-4ad958-medium.webp",
+        "full": "/r2/photos/default-dsc-5583-4ad958-full.webp",
         "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAwBACdASoQABgAPt1apkyopSOiMAgBEBuJQBakKABYniGaB/urOT5YmCAA/ql75S28nne+aygnlPEpJt2xAuZPm9Xu6bb+kqSVstqrdG5X9ygBw9fjByvC4h7uR1UnQruzNitQzjQb9G8dtdVvahE8TZcg/LUzkDSGwQELtAAAAA=="
       }
     },
@@ -5923,9 +5923,9 @@
         "software": "Ver.02.00"
       },
       "assets": {
-        "thumb": "/media/default-dsc-4527-45e9d7-thumb.webp",
-        "medium": "/media/default-dsc-4527-45e9d7-medium.webp",
-        "full": "/media/default-dsc-4527-45e9d7-full.webp",
+        "thumb": "/r2/photos/default-dsc-4527-45e9d7-thumb.webp",
+        "medium": "/r2/photos/default-dsc-4527-45e9d7-medium.webp",
+        "full": "/r2/photos/default-dsc-4527-45e9d7-full.webp",
         "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAADwAwCdASoQABgAPt1apkyopSOiMAgBEBuJZQAD5tni6xfwi/2asmYgAPx4R7Gk5g35CnraEpQT9p+cjPd3xoj6qM6nrmHypB8ax2ClbeUwmcii2dD/euCWKw5PWqde1bbBD3uP8IWdH1MI/AbVzwDCFlbU/e9rE/Xmp1HXyjbD+XA+7mK0SoBjmJMutswDgcr/lKS/w16s2QM9noI9m/Ag/iXxv4HlkF4EmBK3ST5cE9hTuMhYAA=="
       }
     },
@@ -6006,9 +6006,9 @@
         "software": "Ver.01.21"
       },
       "assets": {
-        "thumb": "/media/default-dsc-4033-94e5fc-thumb.webp",
-        "medium": "/media/default-dsc-4033-94e5fc-medium.webp",
-        "full": "/media/default-dsc-4033-94e5fc-full.webp",
+        "thumb": "/r2/photos/default-dsc-4033-94e5fc-thumb.webp",
+        "medium": "/r2/photos/default-dsc-4033-94e5fc-medium.webp",
+        "full": "/r2/photos/default-dsc-4033-94e5fc-full.webp",
         "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABwBACdASoYABAAPt1apkyopSOiMAgBEBuJZACdAy6gq8nEeOsQ5oZHQa/SAAD+qVpkLnJLn8dcZr7Rhjb+4fmVuI9nOZPjwQGMLYluee2eS+S2p3xPaZ+6Gw27yn0AX5MZIlHbPN7ZQ0PvWuSZao1ZAwf0rry7kNmNQ5B3gA4gAA=="
       }
     },
@@ -6089,9 +6089,9 @@
         "software": "Ver.01.21"
       },
       "assets": {
-        "thumb": "/media/default-dsc-4004-f27375-thumb.webp",
-        "medium": "/media/default-dsc-4004-f27375-medium.webp",
-        "full": "/media/default-dsc-4004-f27375-full.webp",
+        "thumb": "/r2/photos/default-dsc-4004-f27375-thumb.webp",
+        "medium": "/r2/photos/default-dsc-4004-f27375-medium.webp",
+        "full": "/r2/photos/default-dsc-4004-f27375-full.webp",
         "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAwBACdASoYABAAPt1apkyopSOiMAgBEBuJZAC7AB0+Ab+bRVE9eo91qEAA/uy9GfDKsri3O2OwLUXfQ4BnzQBzrEy8hrRp5DFn4t45v1CJ5R+OhNolo9ixEZwzmwtENriycsJVsi9l8NR3uTXrAlwDSJJHe/DExGTuCc27C8TKHitjJADSHGre3WHF/wvS1+47yPmZxGiVhbkHhQVIgHBa0VwAAA=="
       }
     },
@@ -6172,9 +6172,9 @@
         "software": "Ver.01.21"
       },
       "assets": {
-        "thumb": "/media/default-dsc-3961-d87173-thumb.webp",
-        "medium": "/media/default-dsc-3961-d87173-medium.webp",
-        "full": "/media/default-dsc-3961-d87173-full.webp",
+        "thumb": "/r2/photos/default-dsc-3961-d87173-thumb.webp",
+        "medium": "/r2/photos/default-dsc-3961-d87173-medium.webp",
+        "full": "/r2/photos/default-dsc-3961-d87173-full.webp",
         "lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAwCdASoYABAAPt1ep00opSOiMAgBEBuJZQDDNCHYDHRzBtjGgAD8vD2VDu/xQGBFkX95SlVtNMGa8qibdAkmn48+PzQy0UAAAA=="
       }
     },
@@ -6255,9 +6255,9 @@
         "software": "Ver.01.21"
       },
       "assets": {
-        "thumb": "/media/family-dsc-3817-334a65-thumb.webp",
-        "medium": "/media/family-dsc-3817-334a65-medium.webp",
-        "full": "/media/family-dsc-3817-334a65-full.webp",
+        "thumb": "/r2/photos/family-dsc-3817-334a65-thumb.webp",
+        "medium": "/r2/photos/family-dsc-3817-334a65-medium.webp",
+        "full": "/r2/photos/family-dsc-3817-334a65-full.webp",
         "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAABQBACdASoYABAAPt1apkyopSOiMAgBEBuJaAB3ADKVF2Y/sXWB27oavBugAPdHoM29qlzJ0Ua5NRP2+4jLZWiUJPmuJJZj/+10xuXrn11lXUQCxpnxOde3Msx7PlYcRiQVgk62Z3f/TIB0AjQ5GZn3uK+lbrZmMSD+0c4UbbW/dtV4MDvRhAnXMRyp1tA6rvQSgYCAz5eL01pOQjBGGPgA"
       }
     },
@@ -6338,9 +6338,9 @@
         "software": "Xingtu iOS 11.9.1"
       },
       "assets": {
-        "thumb": "/media/default-img-2749-5768b6-thumb.webp",
-        "medium": "/media/default-img-2749-5768b6-medium.webp",
-        "full": "/media/default-img-2749-5768b6-full.webp",
+        "thumb": "/r2/photos/default-img-2749-5768b6-thumb.webp",
+        "medium": "/r2/photos/default-img-2749-5768b6-medium.webp",
+        "full": "/r2/photos/default-img-2749-5768b6-full.webp",
         "lqip": "data:image/webp;base64,UklGRt4AAABXRUJQVlA4INIAAADQBQCdASoSABgAPt1kqE+opaOiKAqpEBuJZQDKtmwJVi3jEbRN5+llYvFUBskObCMRFpr12JYAAP6NU9WjQv0dQiIrZKJ/5DNZA/e8TRc+gUzLTpQQiB6G0WyHp0vsInc/pbBrzh/lX4wUpop2Gme3D+5QJAZ3WScA5v/2SjuugPDohte6k+YTQyGpGNw2cxZbpGzJPaLdX2O7t7GBJlz/bfHBLjenWDBjOQ+R0xMhkgV+aiZazGMAdqC6K2Sgu96UJlfW++4WCBWgaS7WQMFNAAA="
       },
       "location": "上海 · 大学路"
@@ -6422,9 +6422,9 @@
         "software": "Adobe Lightroom 10.0.2 (iOS)"
       },
       "assets": {
-        "thumb": "/media/default-dsc-1067-8b5372-thumb.webp",
-        "medium": "/media/default-dsc-1067-8b5372-medium.webp",
-        "full": "/media/default-dsc-1067-8b5372-full.webp",
+        "thumb": "/r2/photos/default-dsc-1067-8b5372-thumb.webp",
+        "medium": "/r2/photos/default-dsc-1067-8b5372-medium.webp",
+        "full": "/r2/photos/default-dsc-1067-8b5372-full.webp",
         "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAACQBACdASoYABAAPt1apkyopSOiMAgBEBuJQBOgO58wbOXLYfYtVgdj0USnI4AA/r4XEoysCq6q1vLuOtghyX0HHB3gMqFO6CL7gzw1deibb71Z5V+aDtbQUPDdBnrynMSeQjyDxiTeFHUepBjCO27zKjj0r8BfqbA05of33Wpkkxz9dxgcku32HLyrFlw5xb73HE7efgZBqW8qNQiwvYtexngMgEhNkqVxAAZhztAAAA=="
       },
       "location": "上海 · 启良路"
@@ -6506,9 +6506,9 @@
         "software": "Adobe Lightroom 10.0.2 (iOS)"
       },
       "assets": {
-        "thumb": "/media/default-dsc-0991-6582f7-thumb.webp",
-        "medium": "/media/default-dsc-0991-6582f7-medium.webp",
-        "full": "/media/default-dsc-0991-6582f7-full.webp",
+        "thumb": "/r2/photos/default-dsc-0991-6582f7-thumb.webp",
+        "medium": "/r2/photos/default-dsc-0991-6582f7-medium.webp",
+        "full": "/r2/photos/default-dsc-0991-6582f7-full.webp",
         "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACQBACdASoYABAAPt1apkyopSOiMAgBEBuJbACdMoR3JzKCh4FuE5nPLqotHAAA/ukGbUocZTkroiKK+CwiP7nZjbw3Vqdu5T5GeLjJ28P9QLbekJWvAtbVJu+WtdrvG6567gfZuPE4Sl2XOC6IhKy4KbaiuSx9D1D17G5suIPSXsDnTQ6Tr9mCrgPdn+4K4i/6anzrPNPnsewYaQfhRfmsBTuAAAAA"
       },
       "location": "汇龙潭公园"
@@ -6590,9 +6590,9 @@
         "software": "Adobe Lightroom 10.0.2 (iOS)"
       },
       "assets": {
-        "thumb": "/media/default-dsc-0912-71c0e7-thumb.webp",
-        "medium": "/media/default-dsc-0912-71c0e7-medium.webp",
-        "full": "/media/default-dsc-0912-71c0e7-full.webp",
+        "thumb": "/r2/photos/default-dsc-0912-71c0e7-thumb.webp",
+        "medium": "/r2/photos/default-dsc-0912-71c0e7-medium.webp",
+        "full": "/r2/photos/default-dsc-0912-71c0e7-full.webp",
         "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQBACdASoQABgAPt1cpkyopSOiMAgBEBuJYgCsMoADTnOatyCEcx1sAAD+9XNgrvkebky5aSIZOjdecI2v2ZtPip4HJK16S+p5J40yOe80o6LVIRIfIDJylWgpEEIuYbfw8vW6F9YwNpC68wLAAA=="
       },
       "location": "外滩"
@@ -6674,9 +6674,9 @@
         "software": "Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-0754-875994-thumb.webp",
-        "medium": "/media/default-dsc-0754-875994-medium.webp",
-        "full": "/media/default-dsc-0754-875994-full.webp",
+        "thumb": "/r2/photos/default-dsc-0754-875994-thumb.webp",
+        "medium": "/r2/photos/default-dsc-0754-875994-medium.webp",
+        "full": "/r2/photos/default-dsc-0754-875994-full.webp",
         "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABwBACdASoYABAAPt1apkyopSOiMAgBEBuJaACdMoADZcs7f+ReU1x6/6keAAD+H1S1R4L8oI3F6Uv71Je+uvItz3pqanV3gb/Fa7YIJjFiEAWEnnlPzZe4ci0rFSEQAWilcNhHH0Vp+G2RjwsL2+CovhvnDSJnx3wHV9KeN16RTrvPYIN+zx9Q29vlBrENpwigZYAA"
       }
     },
@@ -6757,9 +6757,9 @@
         "software": "Adobe Lightroom 10.0.2 (iOS)"
       },
       "assets": {
-        "thumb": "/media/default-dsc-0674-268b77-thumb.webp",
-        "medium": "/media/default-dsc-0674-268b77-medium.webp",
-        "full": "/media/default-dsc-0674-268b77-full.webp",
+        "thumb": "/r2/photos/default-dsc-0674-268b77-thumb.webp",
+        "medium": "/r2/photos/default-dsc-0674-268b77-medium.webp",
+        "full": "/r2/photos/default-dsc-0674-268b77-full.webp",
         "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAABQBACdASoQABgAPt1cpkyopSOiMAgBEBuJZACuHYv+4D/ybu5NIexuTW7gAP7ulodOPtq/hwzMmNBzhTEzAqnFH6aEj9S6Nx6MKXw99EZ5ZI/maIlmWtoiRwBcp0mJ+Own7MBOycZqvy6FgkZQMzBt79QrUzFuezcSugOTXfEEh5laSuem9oXW3yxFRtwp4jb6QxxrOJSZ+ao6Y4Vw9mGhCU3x2dsnEvKDV1AA"
       }
     },
@@ -6840,9 +6840,9 @@
         "software": "Adobe Lightroom 10.0.2 (iOS)"
       },
       "assets": {
-        "thumb": "/media/default-dsc-0656-d71389-thumb.webp",
-        "medium": "/media/default-dsc-0656-d71389-medium.webp",
-        "full": "/media/default-dsc-0656-d71389-full.webp",
+        "thumb": "/r2/photos/default-dsc-0656-d71389-thumb.webp",
+        "medium": "/r2/photos/default-dsc-0656-d71389-medium.webp",
+        "full": "/r2/photos/default-dsc-0656-d71389-full.webp",
         "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAwBACdASoYABAAPt1apkyopSOiMAgBEBuJYwCw7CFq6Ok342DXSWEQfLgA/vGAsb6ds/1AEbqueWVdLTTze2yfz540vfNd6wm3/SywbWuR8KTSrpKkJGyCIK6IOPHvVw+6wLcWick61oEnUPX9Ffrg0Tuuab9qLo0NbClm7WxWwUK98e3pg5rATxjsq2nDKQAAAA=="
       }
     },
@@ -6923,9 +6923,9 @@
         "software": "Adobe Lightroom 10.0.1 (iOS)"
       },
       "assets": {
-        "thumb": "/media/default-dsc-0532-eed06c-thumb.webp",
-        "medium": "/media/default-dsc-0532-eed06c-medium.webp",
-        "full": "/media/default-dsc-0532-eed06c-full.webp",
+        "thumb": "/r2/photos/default-dsc-0532-eed06c-thumb.webp",
+        "medium": "/r2/photos/default-dsc-0532-eed06c-medium.webp",
+        "full": "/r2/photos/default-dsc-0532-eed06c-full.webp",
         "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABwBACdASoQABgAPt1apkyopSOiMAgBEBuJbACdMoJYBhf4Dx/IgdMlDiJdAAD8Ux3bumEryNXjKYdmxyLmDFyQUHWKZL+3B0J6WWODNvCicqQwLvLvvtGuNMq1n3zqjwvr5TVB9fiBuwPhjQlby/aN3JewcfKEjzDEJJLl9HE7NHLEn37y+ch6CaAXy1HPAAA="
       }
     },
@@ -7006,9 +7006,9 @@
         "software": "Adobe Lightroom 10.0.1 (iOS)"
       },
       "assets": {
-        "thumb": "/media/default-dsc-0524-d4683f-thumb.webp",
-        "medium": "/media/default-dsc-0524-d4683f-medium.webp",
-        "full": "/media/default-dsc-0524-d4683f-full.webp",
+        "thumb": "/r2/photos/default-dsc-0524-d4683f-thumb.webp",
+        "medium": "/r2/photos/default-dsc-0524-d4683f-medium.webp",
+        "full": "/r2/photos/default-dsc-0524-d4683f-full.webp",
         "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAABwBACdASoYABAAPt1ap0yopSOiMAgBEBuJaACdMoFWAASeijCm2iSlJAGagAD+uUh+XY91+zEFoEklxlhOdt3BFXeb5LEJiq7ooGuvPFvii4ff0/u0Rs9SMgGjD1dvgBBHtaKx6D3Z+xAQyqO8RmAw1L6/3kDMHumH8yplxdngadfTSMLRG0oMnt0+yDoj/MeRaw3hPf2Rty+AAAA="
       }
     },
@@ -7089,9 +7089,9 @@
         "software": "Adobe Lightroom 10.0.1 (iOS)"
       },
       "assets": {
-        "thumb": "/media/default-dsc-0495-d3d410-thumb.webp",
-        "medium": "/media/default-dsc-0495-d3d410-medium.webp",
-        "full": "/media/default-dsc-0495-d3d410-full.webp",
+        "thumb": "/r2/photos/default-dsc-0495-d3d410-thumb.webp",
+        "medium": "/r2/photos/default-dsc-0495-d3d410-medium.webp",
+        "full": "/r2/photos/default-dsc-0495-d3d410-full.webp",
         "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAABwBACdASoRABgAPt1cqU6opKOiMBgIARAbiWMArAAPH4cMtuOWJX7GmX3deAD+qwOag7XuIoW60wa14VDVnvzb4tT+/sKnG+BP44aoDtXJWSzhlaZF2OWlU4+pZY32ak72OV/e8iqv3YBXXAPCk3paQWgHgfW4mYosCn+D64Qsb8ZSCF42YHEdougMjgYjoag7UmslAAA="
       },
       "location": "嘉源海美术馆"
@@ -7173,9 +7173,9 @@
         "software": "Adobe Lightroom 10.0.1 (iOS)"
       },
       "assets": {
-        "thumb": "/media/default-dsc-0078-a61302-thumb.webp",
-        "medium": "/media/default-dsc-0078-a61302-medium.webp",
-        "full": "/media/default-dsc-0078-a61302-full.webp",
+        "thumb": "/r2/photos/default-dsc-0078-a61302-thumb.webp",
+        "medium": "/r2/photos/default-dsc-0078-a61302-medium.webp",
+        "full": "/r2/photos/default-dsc-0078-a61302-full.webp",
         "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAABQBQCdASoYABAAPt1apkyopSOiMAgBEBuJbACdMoR3IsC/zAAC7AAKjBiUDFnRwm2+qCAA/vLFYJuSfi14FbSSoQkt2/2kPNHDVCMBu5LsroH8gCRg1e/yhO7tZO+LpN7rKD8TjRCURT/OqEF86LuGD/y13h6kVMbII9t3ahWudMq2idbN8rkwaW42jc99eg3jvHTYVmhwOj11upQPCVwElFStKUr/oCzETvCDi3JkyBQaOkjCL4NpzAA="
       }
     },
@@ -7256,9 +7256,9 @@
         "software": "Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-9632-66aa8d-thumb.webp",
-        "medium": "/media/default-dsc-9632-66aa8d-medium.webp",
-        "full": "/media/default-dsc-9632-66aa8d-full.webp",
+        "thumb": "/r2/photos/default-dsc-9632-66aa8d-thumb.webp",
+        "medium": "/r2/photos/default-dsc-9632-66aa8d-medium.webp",
+        "full": "/r2/photos/default-dsc-9632-66aa8d-full.webp",
         "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABwBACdASoQABgAPt1apkyopSOiMAgBEBuJYgCsAywToQkzfHlVt5vA+U2sAADMfnOdriAfsiZK4U1bWlZIJhXjcxaxSSZUdBPIv/pbpETLo63zDLx2VeL7OUtKLyV97OBqAaBSL05UTSTkfFfkUwoXuxuTJBJRtf74zQ0DrigcrOwYK5d5B+cTdnUl7+r8eSqOWQ6bhn7xT8vcsulR4Vr9HcedJ8O4IycWsjt+/AA="
       }
     },
@@ -7339,9 +7339,9 @@
         "software": "Adobe Lightroom 9.5.1 (iOS)"
       },
       "assets": {
-        "thumb": "/media/default-dsc-9619-80280d-thumb.webp",
-        "medium": "/media/default-dsc-9619-80280d-medium.webp",
-        "full": "/media/default-dsc-9619-80280d-full.webp",
+        "thumb": "/r2/photos/default-dsc-9619-80280d-thumb.webp",
+        "medium": "/r2/photos/default-dsc-9619-80280d-medium.webp",
+        "full": "/r2/photos/default-dsc-9619-80280d-full.webp",
         "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAwBACdASoQABgAPt1cpkyopSOiMAgBEBuJagCdMoR3Ac8gzTxLY65iAwAA/ncWuifKRxRimYDgw/aJf42uvzEnsmVs92yN56Gs/qWQgTT6xmBJTNpRL+PqBt73oLBo/kaJx0Pp1GZps1b8hHEf7KSfh/qYC1FCsrspDFYpAAA="
       },
       "location": "杨浦滨江"
@@ -7423,9 +7423,9 @@
         "software": "Adobe Lightroom 9.5.1 (iOS)"
       },
       "assets": {
-        "thumb": "/media/default-dsc-9550-2b3a3e-thumb.webp",
-        "medium": "/media/default-dsc-9550-2b3a3e-medium.webp",
-        "full": "/media/default-dsc-9550-2b3a3e-full.webp",
+        "thumb": "/r2/photos/default-dsc-9550-2b3a3e-thumb.webp",
+        "medium": "/r2/photos/default-dsc-9550-2b3a3e-medium.webp",
+        "full": "/r2/photos/default-dsc-9550-2b3a3e-full.webp",
         "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAAAQBACdASoQABgAPt1apkyopSOiMAgBEBuJQBOmUABWql2hEUOlHZA/ogD+8eBmMQHpj0N4hydYkAuHlV0p9vESNywSdx7JZnP7GbufBSKm6vlp6d1pm2DKwSj0wNFVT1Aytb2q6llRt+Ti4vQeOH9xpJUzN2Lh1i7T+1sjhKNccJhGI0veyipwyFYUD7Fw+xy+vGn6Sa63uKYKJTMLpPrtf3A19+HXvUfQI0AA"
       },
       "location": "杨浦滨江 · 绿之丘"
@@ -7507,9 +7507,9 @@
         "software": "Adobe Lightroom 9.5.1 (iOS)"
       },
       "assets": {
-        "thumb": "/media/default-dsc-9493-7a53cf-thumb.webp",
-        "medium": "/media/default-dsc-9493-7a53cf-medium.webp",
-        "full": "/media/default-dsc-9493-7a53cf-full.webp",
+        "thumb": "/r2/photos/default-dsc-9493-7a53cf-thumb.webp",
+        "medium": "/r2/photos/default-dsc-9493-7a53cf-medium.webp",
+        "full": "/r2/photos/default-dsc-9493-7a53cf-full.webp",
         "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABQBACdASoYABAAPt1apkyopSOiMAgBEBuJbACdMoACxisNUDgEqWF6L5bgAP7ZUsPgb9uhi7o+JVJxEVZRVeScytq545nWIHZ+8vqIEgzKCJXV+8Nb7xA+ZP460NjfcnkeJl/Gr7aYeaMzafMw8ViiXlKoVnBpRWuvx2Zt6/pzATreTURp1TraylUJx6e0dsejMEesRiq6RwAA"
       },
       "location": "杨浦大桥"
@@ -7591,9 +7591,9 @@
         "software": "Adobe Lightroom 9.5.1 (iOS)"
       },
       "assets": {
-        "thumb": "/media/default-dsc-9350-0dee85-thumb.webp",
-        "medium": "/media/default-dsc-9350-0dee85-medium.webp",
-        "full": "/media/default-dsc-9350-0dee85-full.webp",
+        "thumb": "/r2/photos/default-dsc-9350-0dee85-thumb.webp",
+        "medium": "/r2/photos/default-dsc-9350-0dee85-medium.webp",
+        "full": "/r2/photos/default-dsc-9350-0dee85-full.webp",
         "lqip": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASoQABgAPt1apkyopSOiMAgBEBuJZgCdMoAJ9GEUigrBC2gIAP7J3zN4IHFPf61JBJ48TLOA7YfUdYHSro4y5ScsdUM6NuiKao5Sx4g9DliiQAAA"
       },
       "location": "太仓 · 七十二家理想村"
@@ -7675,9 +7675,9 @@
         "software": "Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-9330-4fe1ab-thumb.webp",
-        "medium": "/media/default-dsc-9330-4fe1ab-medium.webp",
-        "full": "/media/default-dsc-9330-4fe1ab-full.webp",
+        "thumb": "/r2/photos/default-dsc-9330-4fe1ab-thumb.webp",
+        "medium": "/r2/photos/default-dsc-9330-4fe1ab-medium.webp",
+        "full": "/r2/photos/default-dsc-9330-4fe1ab-full.webp",
         "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAwBACdASoYABAAPt1apkyopSOiMAgBEBuJYgC7B3gIIDWjC/Bb/Kkl4WAA/M3MMrTuJ3bUdWFBPHXe5GYfKw6RBJXB8iVrcxTRpg2tHS8irF6SPLczgSe4MySzWyYltaYxJ0YdOR1VRLlxWeT8Yy75pYGr3QiQ28wVz5phticDQOrTXub4zC4NfUBpLnZ/enHiIKlO4UwY7DQTj3DAAA=="
       },
       "location": "太仓 · 七十二家理想村"
@@ -7759,9 +7759,9 @@
         "software": "Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-9322-3cd0a9-thumb.webp",
-        "medium": "/media/default-dsc-9322-3cd0a9-medium.webp",
-        "full": "/media/default-dsc-9322-3cd0a9-full.webp",
+        "thumb": "/r2/photos/default-dsc-9322-3cd0a9-thumb.webp",
+        "medium": "/r2/photos/default-dsc-9322-3cd0a9-medium.webp",
+        "full": "/r2/photos/default-dsc-9322-3cd0a9-full.webp",
         "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAACQBACdASoYABAAPt1epkyopSOiMAgBEBuJYgCdMoR2er/S/4Dx+wQqUtsTN8AA8Wg/pIidljuqRU6wA2Vn3gjdjGzydPxm1ujqz/wYc3PoHZe7JFAza4RLmQdfZpXBnn/LsVwap6mR9oPCHiGIAA=="
       },
       "location": "太仓 · 七十二家理想村"
@@ -7843,9 +7843,9 @@
         "software": "Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-8903-b4a774-thumb.webp",
-        "medium": "/media/default-dsc-8903-b4a774-medium.webp",
-        "full": "/media/default-dsc-8903-b4a774-full.webp",
+        "thumb": "/r2/photos/default-dsc-8903-b4a774-thumb.webp",
+        "medium": "/r2/photos/default-dsc-8903-b4a774-medium.webp",
+        "full": "/r2/photos/default-dsc-8903-b4a774-full.webp",
         "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAADwBACdASoYABAAPt1apkyopSOiMAgBEBuJbACdMoRwDhYEaAGn+/v/pJ6HvDPC++AA/uUI4/Qm38D6ZZIkWQzVh5SQ2U8JrQctv2ZKwvI1NIwU3tPnh//Bi0knHHlqkVsAzXwARc8fOX8crkzjQolDFzHAbJNIRNPA6Mp9roW0Xf1jh+1XhPxRpj8+k5jUzOonZ9mEMFnkB/xJiy6udhDobwXa48d4oP/3fdb+WmOv6lsQAAA="
       },
       "location": "耀雪冰雪世界"
@@ -7927,9 +7927,9 @@
         "software": "Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-8726-a8dad1-thumb.webp",
-        "medium": "/media/default-dsc-8726-a8dad1-medium.webp",
-        "full": "/media/default-dsc-8726-a8dad1-full.webp",
+        "thumb": "/r2/photos/default-dsc-8726-a8dad1-thumb.webp",
+        "medium": "/r2/photos/default-dsc-8726-a8dad1-medium.webp",
+        "full": "/r2/photos/default-dsc-8726-a8dad1-full.webp",
         "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAwBACdASoYABAAPt1cp00opSOiMAgBEBuJYwC7AB5z66EXemGRXVeuFKAAzcBpBDvab2egZhf+soEEKaJz7EzRMWfpNxWqTRFA+hIm4AiafG2JkwDEZ5lgIrJeBIqTkhUqmCuFmXV/V2doWxluEEuLriQZq8jrJKUbNUYtvU/bCYA8C7/lbEKrRQxuGAAA"
       },
       "location": "远香湖"
@@ -8011,9 +8011,9 @@
         "software": "Adobe Lightroom 9.4.0 (iOS)"
       },
       "assets": {
-        "thumb": "/media/default-dsc-8314-fde168-thumb.webp",
-        "medium": "/media/default-dsc-8314-fde168-medium.webp",
-        "full": "/media/default-dsc-8314-fde168-full.webp",
+        "thumb": "/r2/photos/default-dsc-8314-fde168-thumb.webp",
+        "medium": "/r2/photos/default-dsc-8314-fde168-medium.webp",
+        "full": "/r2/photos/default-dsc-8314-fde168-full.webp",
         "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABQBACdASoQABgAPt1apkyopSOiMAgBEBuJYgCdIMgDAp9l7l0OxqSDefwAAP5Af9ugofElFSmlgWZuTfWKz99k6yvByJIIumRD0vFg2x5q9TzOBviPcr/mxfvfExcMPAckhQ1nwqRomePx5xhB5rn4nOs82AAA"
       },
       "location": "嘉定电视塔"
@@ -8095,9 +8095,9 @@
         "software": "NIKON Z 30 Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-7821-4466b8-thumb.webp",
-        "medium": "/media/default-dsc-7821-4466b8-medium.webp",
-        "full": "/media/default-dsc-7821-4466b8-full.webp",
+        "thumb": "/r2/photos/default-dsc-7821-4466b8-thumb.webp",
+        "medium": "/r2/photos/default-dsc-7821-4466b8-medium.webp",
+        "full": "/r2/photos/default-dsc-7821-4466b8-full.webp",
         "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAwCdASoQABgAPt1cp00opSOiMAgBEBuJZQDE2CHYdUvgFOiOFMuAAP7w0JQeZaR1gc1Et/tmXW8KBNrQR3rwo+E/GVcwzY7RMigtVQkzuLNqNOWc2+vMAAA="
       },
       "location": "千岛湖"
@@ -8179,9 +8179,9 @@
         "software": "Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-7804-1ac6ce-thumb.webp",
-        "medium": "/media/default-dsc-7804-1ac6ce-medium.webp",
-        "full": "/media/default-dsc-7804-1ac6ce-full.webp",
+        "thumb": "/r2/photos/default-dsc-7804-1ac6ce-thumb.webp",
+        "medium": "/r2/photos/default-dsc-7804-1ac6ce-medium.webp",
+        "full": "/r2/photos/default-dsc-7804-1ac6ce-full.webp",
         "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAAAwBACdASoYABAAPt1apkyopSOiMAgBEBuJQBOmUGMACTHYs4c4/4DLT8AA/ud62g2Xryk74eYuYc8Q2bMrQ+G0Oic7PRbkIcMNl3BwA/UrPXLKB5IodRpOixT3PgW33+T6tuIAruTe1v2fSxOc7t5vzWq3zBzfMGMmdwO52RV5HO9lpApKE7x5YtDVKqz8QAA="
       },
       "location": "千岛湖"
@@ -8263,9 +8263,9 @@
         "software": "Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-7770-463bd5-thumb.webp",
-        "medium": "/media/default-dsc-7770-463bd5-medium.webp",
-        "full": "/media/default-dsc-7770-463bd5-full.webp",
+        "thumb": "/r2/photos/default-dsc-7770-463bd5-thumb.webp",
+        "medium": "/r2/photos/default-dsc-7770-463bd5-medium.webp",
+        "full": "/r2/photos/default-dsc-7770-463bd5-full.webp",
         "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAACwBACdASoQABgAPt1cpkyopSOiMAgBEBuJbACdMoMYAEY97wQc9DXYTqTA2eIAAPHgxZxv+BZb/UPOVizeR1j5764HfpF4y22cdRWeNvnPxXj33kEvzit/xY87rttodVwgXIADU59t28thUJ7ekWgj6vteFFfSKbHZB3SkUFLftY9PWU10GIMrY9PUHAxx4CLuZ5+l1D1Ex3cHU3cDAmHsegpMl7yABZN8/q0mb7ylFIe5Ob+VPL6AAAA="
       }
     },
@@ -8346,9 +8346,9 @@
         "software": "NIKON Z 30 Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-7460-7f2c25-thumb.webp",
-        "medium": "/media/default-dsc-7460-7f2c25-medium.webp",
-        "full": "/media/default-dsc-7460-7f2c25-full.webp",
+        "thumb": "/r2/photos/default-dsc-7460-7f2c25-thumb.webp",
+        "medium": "/r2/photos/default-dsc-7460-7f2c25-medium.webp",
+        "full": "/r2/photos/default-dsc-7460-7f2c25-full.webp",
         "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAwCdASoQABgAPt1gqU2opaQiMAgBEBuJQBOmUDX/wDVR1ilQOesAAMLNQLzjYsXrYEsXND8pgkknCTGN6Sqt9veyFptF66mEhmw8c6aB63dODibRQXW30ISj3Y6fhiH+LkzBIYAAAA=="
       },
       "location": "大理 · 喜洲古镇"
@@ -8430,9 +8430,9 @@
         "software": "NIKON Z 30 Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-7347-2a930a-thumb.webp",
-        "medium": "/media/default-dsc-7347-2a930a-medium.webp",
-        "full": "/media/default-dsc-7347-2a930a-full.webp",
+        "thumb": "/r2/photos/default-dsc-7347-2a930a-thumb.webp",
+        "medium": "/r2/photos/default-dsc-7347-2a930a-medium.webp",
+        "full": "/r2/photos/default-dsc-7347-2a930a-full.webp",
         "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABwBACdASoYABAAPt1cpkyopSOiMAgBEBuJQBOmUGUgCTLLJAAdRu5XRdBgQAD+1O8sWhiDJ74sP4P2pBbmJSqk2z0lRgs5cHrnRJLd/DMtjwCEJGVAEG+p675Ed+JI52m50AIgUqJvkZ12QzqNSMsJqUs9S6aQKZi1ikXGPAP17ANOTPhhCulGuR3haQtq9s/6YSjy/AGoAAAA"
       },
       "location": "洱海"
@@ -8514,9 +8514,9 @@
         "software": "Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-7313-b12681-thumb.webp",
-        "medium": "/media/default-dsc-7313-b12681-medium.webp",
-        "full": "/media/default-dsc-7313-b12681-full.webp",
+        "thumb": "/r2/photos/default-dsc-7313-b12681-thumb.webp",
+        "medium": "/r2/photos/default-dsc-7313-b12681-medium.webp",
+        "full": "/r2/photos/default-dsc-7313-b12681-full.webp",
         "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAQBACdASoYABAAPt1gqU2opaQiMAgBEBuJagCxBuAA8cktjRG/SgfzAADdV2bbylgbHb7IDeTAysWP5a02sj0INZxceOoUp10hNCGrK9+7/cHXDAhHI1/A8QS+rv9CuGI+4t0EjLKf+AYGkb09C2jVACwxy2hRxiW9jmboNQAAAA=="
       },
       "location": "大理"
@@ -8598,9 +8598,9 @@
         "software": "NIKON Z 30 Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-7148-b9a827-thumb.webp",
-        "medium": "/media/default-dsc-7148-b9a827-medium.webp",
-        "full": "/media/default-dsc-7148-b9a827-full.webp",
+        "thumb": "/r2/photos/default-dsc-7148-b9a827-thumb.webp",
+        "medium": "/r2/photos/default-dsc-7148-b9a827-medium.webp",
+        "full": "/r2/photos/default-dsc-7148-b9a827-full.webp",
         "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAABwBACdASoYABAAPt1apkyopSOiMAgBEBuJagCdMoMpAEJeCOJAh/eyyIS9QAD+QF2CweG6oC43whNKv9VhvhYmgLQETJqJJe6vPew+6Vj74MNZY3+CCGyF35CCK3S6CcJtLRRRl1+OlskeoL5+qYV9zaeDf+74EU/UUJPwkQVnYdMnlIAr0AnhR9BbIUL3dExJn3MCdHMZRGy+gAA="
       },
       "location": "大理 · 云想山"
@@ -8682,9 +8682,9 @@
         "software": "Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-7076-dca876-thumb.webp",
-        "medium": "/media/default-dsc-7076-dca876-medium.webp",
-        "full": "/media/default-dsc-7076-dca876-full.webp",
+        "thumb": "/r2/photos/default-dsc-7076-dca876-thumb.webp",
+        "medium": "/r2/photos/default-dsc-7076-dca876-medium.webp",
+        "full": "/r2/photos/default-dsc-7076-dca876-full.webp",
         "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoYABAAPt1epkyopSOiMAgBEBuJQBOg7wATRuRny2NVXDzd2AD92EC/SQOpiDfcGhPcTMAIQVUJgRPKM1kxZX26IPPrkfxvt6fe4yEX3IVBM5Y55FLXbB7FRl/vAfCgAAA="
       },
       "location": "洱海"
@@ -8766,9 +8766,9 @@
         "software": "NIKON Z 30 Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-6943-880271-thumb.webp",
-        "medium": "/media/default-dsc-6943-880271-medium.webp",
-        "full": "/media/default-dsc-6943-880271-full.webp",
+        "thumb": "/r2/photos/default-dsc-6943-880271-thumb.webp",
+        "medium": "/r2/photos/default-dsc-6943-880271-medium.webp",
+        "full": "/r2/photos/default-dsc-6943-880271-full.webp",
         "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAADQBACdASoYABAAPt1apkyopSOiMAgBEBuJZgC073gN0AcHi3GXTc7sbB2wtDtC8AD+q/jVhJYe13vw2u6dxabwGe5GdSlvknMwtcxo9xBGgM6oASjIdrJTtaFukdyjxBpe4qt2N/wJOjAEzU61xARwrrbJfx2De46VvzWTqaE8O5UHa8FIOP4iQJEw3pNCpjc6KVB6ye7RcQjyEG3JkiL4WwutUIlrLRrRVzHYCL6YYAAA"
       }
     },
@@ -8849,9 +8849,9 @@
         "software": "NIKON Z 30 Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-6770-0fbe4e-thumb.webp",
-        "medium": "/media/default-dsc-6770-0fbe4e-medium.webp",
-        "full": "/media/default-dsc-6770-0fbe4e-full.webp",
+        "thumb": "/r2/photos/default-dsc-6770-0fbe4e-thumb.webp",
+        "medium": "/r2/photos/default-dsc-6770-0fbe4e-medium.webp",
+        "full": "/r2/photos/default-dsc-6770-0fbe4e-full.webp",
         "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACQAwCdASoYABAAPt1cp0yopSOiMAgBEBuJQBOgAlKJRXL51r4AAP6sChk3z8LCdTbaqTsn/tWuu77KrrdaUVFnpJgkstZju10FEGL0Hq5DPtdmH9qo4AddU6tAAA=="
       },
       "location": "洱海"
@@ -8933,9 +8933,9 @@
         "software": "NIKON Z 30 Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-6489-d0121b-thumb.webp",
-        "medium": "/media/default-dsc-6489-d0121b-medium.webp",
-        "full": "/media/default-dsc-6489-d0121b-full.webp",
+        "thumb": "/r2/photos/default-dsc-6489-d0121b-thumb.webp",
+        "medium": "/r2/photos/default-dsc-6489-d0121b-medium.webp",
+        "full": "/r2/photos/default-dsc-6489-d0121b-full.webp",
         "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADQAwCdASoYABAAPt1apkyopSOiMAgBEBuJYwCdAB+Ekwr9XyVbHwAA/ZycBEF9oQ8Zaqz/qA7AXF4GqaU9977jbrGWZtYKi+VQFMEF58uR7gwMnRqN1a9lI3BtrSXwNkvk7C1VJEmcP2Z+ydhigdfPhkDKqbV5ie7zzm8c6+WcMDKIBY/euLyeQ4wQdzDBzNav3FA4hlKLNNGYgPBgWW9vIRhzdKAOyAA="
       },
       "location": "上海 · 大学路"
@@ -9017,9 +9017,9 @@
         "software": "Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-6480-acd94f-thumb.webp",
-        "medium": "/media/default-dsc-6480-acd94f-medium.webp",
-        "full": "/media/default-dsc-6480-acd94f-full.webp",
+        "thumb": "/r2/photos/default-dsc-6480-acd94f-thumb.webp",
+        "medium": "/r2/photos/default-dsc-6480-acd94f-medium.webp",
+        "full": "/r2/photos/default-dsc-6480-acd94f-full.webp",
         "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAACwAwCdASoYABAALqVut1ujKKioiICkS2AE6ZQAL7gwM4Y2fcygAAD+8N9XDbww3b0ND4RBaM3AwR6phJL5k9o1mQxyqk2lmj887tF1mlMNdsMLnpluUOEZO2tmQ1TuzwYgd2dzZUuO/VuWvSQxZ/26EAA="
       }
     },
@@ -9100,9 +9100,9 @@
         "software": "NIKON Z 30 Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-6235-4e1f87-thumb.webp",
-        "medium": "/media/default-dsc-6235-4e1f87-medium.webp",
-        "full": "/media/default-dsc-6235-4e1f87-full.webp",
+        "thumb": "/r2/photos/default-dsc-6235-4e1f87-thumb.webp",
+        "medium": "/r2/photos/default-dsc-6235-4e1f87-medium.webp",
+        "full": "/r2/photos/default-dsc-6235-4e1f87-full.webp",
         "lqip": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAADwBACdASoQABgAPt1apkyopSOiMAgBEBuJbAC7MoR4Gc+A4vyv0of3UDXx5f+4v+AA/udXrKLnEfMulgWWJ5Ueac+qWjFrEuMrgWpAQ1G6y9RjF+QvSrIS8+sU/xENb3oMoRYzp6+2fexFJm2IqDnfarOaMRuYXS6q/dilMVr2lqpqAhAFDsJCmuzzsX9J0LvzGsLGN1AQieJvmtFNPjFgCPk9WgGDRKMPfSaMX8xKPmSf7lY+KciQunOIoivejtZNJJuk8wb84AAA"
       }
     },
@@ -9183,9 +9183,9 @@
         "software": "Adobe Imagecore (Linux)"
       },
       "assets": {
-        "thumb": "/media/xibei-dsc-6038-7a13f2-thumb.webp",
-        "medium": "/media/xibei-dsc-6038-7a13f2-medium.webp",
-        "full": "/media/xibei-dsc-6038-7a13f2-full.webp",
+        "thumb": "/r2/photos/xibei-dsc-6038-7a13f2-thumb.webp",
+        "medium": "/r2/photos/xibei-dsc-6038-7a13f2-medium.webp",
+        "full": "/r2/photos/xibei-dsc-6038-7a13f2-full.webp",
         "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoYAA8APt1apkyopSOiMAgBEBuJQBadBH+fgM/yp0pPshnjRADNuSZUmke93tHoACU6PMDHDIYvwry7OtC5oEJg31AFOwVI909/TIn9/IC51lXWG9ztem/P29Dg6ZAAAAA="
       }
     },
@@ -9266,9 +9266,9 @@
         "software": "NIKON Z 30 Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-5554-fe8b4a-thumb.webp",
-        "medium": "/media/default-dsc-5554-fe8b4a-medium.webp",
-        "full": "/media/default-dsc-5554-fe8b4a-full.webp",
+        "thumb": "/r2/photos/default-dsc-5554-fe8b4a-thumb.webp",
+        "medium": "/r2/photos/default-dsc-5554-fe8b4a-medium.webp",
+        "full": "/r2/photos/default-dsc-5554-fe8b4a-full.webp",
         "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABQBACdASoYABAAPt1cpkyopSOiMAgBEBuJbACdH8ACuACJg7hZfLLY4dIAAP7ZZyteB2iMI24F2eM5CN2qDVXs852cfdYBgKebpQvhyszwbD8PILwS2KBSDmHTlPx+AXwM0Bq+j4bwPLLaq4U3Ao45cpR94tL7EYZUymMGekJIAA=="
       },
       "location": "辰山植物园"
@@ -9350,9 +9350,9 @@
         "software": "Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-4883-05e89b-thumb.webp",
-        "medium": "/media/default-dsc-4883-05e89b-medium.webp",
-        "full": "/media/default-dsc-4883-05e89b-full.webp",
+        "thumb": "/r2/photos/default-dsc-4883-05e89b-thumb.webp",
+        "medium": "/r2/photos/default-dsc-4883-05e89b-medium.webp",
+        "full": "/r2/photos/default-dsc-4883-05e89b-full.webp",
         "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAABwAwCdASoQABgAPt1ep00opSOiMAgBEBuJZwCdAB4xSyOAfCwA/dJDhVkv7rmRt+WQooaKigOQBwx+4K73FqkebyFG5Wmb5e48CO9WE6L5k9/8HrZgAA=="
       },
       "location": "鼋头渚"
@@ -9434,9 +9434,9 @@
         "software": "Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-4577-7a26eb-thumb.webp",
-        "medium": "/media/default-dsc-4577-7a26eb-medium.webp",
-        "full": "/media/default-dsc-4577-7a26eb-full.webp",
+        "thumb": "/r2/photos/default-dsc-4577-7a26eb-thumb.webp",
+        "medium": "/r2/photos/default-dsc-4577-7a26eb-medium.webp",
+        "full": "/r2/photos/default-dsc-4577-7a26eb-full.webp",
         "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABQBACdASoYABAAPt1cp0yopSOiMAgBEBuJQBTkv/wXgl18BZjU6KcQPmJYAP7nrztS4in+hkFcy4WyJMykCNiAMB2DRy1NZyd7OUnue3Kgzr4kVM/LfA6LcH/3TumhGbmZdkR69rLhwjQHGagN2tRhSrmrwAAA"
       },
       "location": "鼋头渚"
@@ -9518,9 +9518,9 @@
         "software": "Adobe Imagecore (Linux)"
       },
       "assets": {
-        "thumb": "/media/xibei-dsc-4378-8d1b6a-thumb.webp",
-        "medium": "/media/xibei-dsc-4378-8d1b6a-medium.webp",
-        "full": "/media/xibei-dsc-4378-8d1b6a-full.webp",
+        "thumb": "/r2/photos/xibei-dsc-4378-8d1b6a-thumb.webp",
+        "medium": "/r2/photos/xibei-dsc-4378-8d1b6a-medium.webp",
+        "full": "/r2/photos/xibei-dsc-4378-8d1b6a-full.webp",
         "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACQBACdASoQABgAPt1cpkyopSOiMAgBEBuJYgCdAYye4EpsFo13sR4V/y0JaAAA/u/I4ZR3ezpghf6RDOarQEcKpZrWFTScCKT87FeYs8Xa4yun3FcKQ16jqSKAFV8ZkRqbG4GvOYYgq89Jj9dHU/PBM1Ufz2BCnTY72ANVCFPkhqDSTZ3a1vUohtQijseEPpe8gxvQJBcZaVIc6AA="
       },
       "location": "州桥老街"
@@ -9602,9 +9602,9 @@
         "software": "Adobe Imagecore (Linux)"
       },
       "assets": {
-        "thumb": "/media/xibei-dsc-4124-ec630e-thumb.webp",
-        "medium": "/media/xibei-dsc-4124-ec630e-medium.webp",
-        "full": "/media/xibei-dsc-4124-ec630e-full.webp",
+        "thumb": "/r2/photos/xibei-dsc-4124-ec630e-thumb.webp",
+        "medium": "/r2/photos/xibei-dsc-4124-ec630e-medium.webp",
+        "full": "/r2/photos/xibei-dsc-4124-ec630e-full.webp",
         "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwAwCdASoQABgALqVut1ujKKioiICkSgCdMoAEC+fYaPItHaZV15WEAOcgOns7SWWccxcpyYZJo/tobo2/iFnmJaE3wGBDhM/ZL7IE/T1Wmg7O+vrwG3HMRpgTInflBNEQl8FVhrlb+mOMRrOml9EiW8A0NhAA"
       },
       "location": "崇明 · 陈家镇"
@@ -9686,9 +9686,9 @@
         "software": "Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-3714-637bf4-thumb.webp",
-        "medium": "/media/default-dsc-3714-637bf4-medium.webp",
-        "full": "/media/default-dsc-3714-637bf4-full.webp",
+        "thumb": "/r2/photos/default-dsc-3714-637bf4-thumb.webp",
+        "medium": "/r2/photos/default-dsc-3714-637bf4-medium.webp",
+        "full": "/r2/photos/default-dsc-3714-637bf4-full.webp",
         "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAABwAwCdASoYABAAPt1cpkyopSOiMAgBEBuJZQC2yCHfjX08vIAA/vQeSu9RXW3vZ+eRxITtd1JepILV5SnZuL9nZLqGLVCRqsP5FDaY1yAAAA=="
       }
     },
@@ -9769,9 +9769,9 @@
         "software": "Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-3397-0cea27-thumb.webp",
-        "medium": "/media/default-dsc-3397-0cea27-medium.webp",
-        "full": "/media/default-dsc-3397-0cea27-full.webp",
+        "thumb": "/r2/photos/default-dsc-3397-0cea27-thumb.webp",
+        "medium": "/r2/photos/default-dsc-3397-0cea27-medium.webp",
+        "full": "/r2/photos/default-dsc-3397-0cea27-full.webp",
         "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAABQBACdASoYABAAPt1cpkyopSOiMAgBEBuJZACdMoRwACkxyUsmjcNXgNMQAP7pysH+cYeo8KsbsMxKzuOfkaF24RacAkIV0mGtMuWHJ9/7i7/n9KClwbCWtv/ingAA"
       }
     },
@@ -9852,9 +9852,9 @@
         "software": "Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-3328-812e5a-thumb.webp",
-        "medium": "/media/default-dsc-3328-812e5a-medium.webp",
-        "full": "/media/default-dsc-3328-812e5a-full.webp",
+        "thumb": "/r2/photos/default-dsc-3328-812e5a-thumb.webp",
+        "medium": "/r2/photos/default-dsc-3328-812e5a-medium.webp",
+        "full": "/r2/photos/default-dsc-3328-812e5a-full.webp",
         "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADQAwCdASoQABgAPt1cqUyopSQiMAgBEBuJZQAASmYZVQOSkWjTzQAA/vK0lgq1RlFfmVqT2yyLKlUo4D0LoanupaY4wRPi0R7qyEoKgHhloKjJxeNx4tVk77H+0YfRHSZpr6Tu1Jbn/TMi8r4w9vRuy1CwbJ/QJEUf4tdeMk0iIznruyT5JVgIAAA="
       }
     },
@@ -9935,9 +9935,9 @@
         "software": "NIKON Z 30 Ver.01.10"
       },
       "assets": {
-        "thumb": "/media/default-dsc-3208-fe3ac0-thumb.webp",
-        "medium": "/media/default-dsc-3208-fe3ac0-medium.webp",
-        "full": "/media/default-dsc-3208-fe3ac0-full.webp",
+        "thumb": "/r2/photos/default-dsc-3208-fe3ac0-thumb.webp",
+        "medium": "/r2/photos/default-dsc-3208-fe3ac0-medium.webp",
+        "full": "/r2/photos/default-dsc-3208-fe3ac0-full.webp",
         "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAADwAwCdASoQABgAPt1cp0yopSOiMAgBEBuJQBOmUAAyuusDV7oaULAAAN2qnwwN1IY6ByI0h7tp2XusJwpkgnhWFOeWMOTWyE9Tgluj6xC7p9BkwqGV8rd4TNZsHDNefTGk5myGgpLQB9d3lr6/iquQhH7sapPgCHNsw9VVtZ3nRWIGMFQZYyolpmR0p08O2XbfmuOUXPz5GwgZ8mU2A4gAAAA="
       }
     },
@@ -10018,9 +10018,9 @@
         "software": "Adobe Imagecore (Linux)"
       },
       "assets": {
-        "thumb": "/media/xibei-dsc-2944-864d92-thumb.webp",
-        "medium": "/media/xibei-dsc-2944-864d92-medium.webp",
-        "full": "/media/xibei-dsc-2944-864d92-full.webp",
+        "thumb": "/r2/photos/xibei-dsc-2944-864d92-thumb.webp",
+        "medium": "/r2/photos/xibei-dsc-2944-864d92-medium.webp",
+        "full": "/r2/photos/xibei-dsc-2944-864d92-full.webp",
         "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAAAwBACdASoQABgAPt1cpkyopSOiMAgBEBuJZgCdAGlaUz9wZrIgrNYY1EAA/uYBUmIHBP/LXFNWCVjuqWbQnoDOpszDzFNanpDzPaml3xD+/kVGXg7XGITgqRPOO9zCKWlhvfOCJYA89gpevLlvLCOx0sgunWJZOaRdQEQRIXGjH5UYZakByRhgNwT88gkKRU+kttoAAAA="
       },
       "location": "上海 · 天马射电望远镜"
