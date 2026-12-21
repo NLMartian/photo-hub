@@ -43,7 +43,7 @@ export function Lightbox({
 }: LightboxProps) {
   const photo = photos[activeIndex];
   const [showExif, setShowExif] = useState(true);
-  const [zoomed, setZoomed] = useState(false);
+  const [fullscreen, setFullscreen] = useState(false);
   const [paperMat, setPaperMat] = useState(false);
   const [imgLoaded, setImgLoaded] = useState(false);
   const [copiedHex, setCopiedHex] = useState<string | null>(null);
@@ -53,7 +53,6 @@ export function Lightbox({
 
   const goPrev = useCallback(() => {
     if (hasPrev) {
-      setZoomed(false);
       setImgLoaded(false);
       onNavigate(activeIndex - 1);
     }
@@ -61,7 +60,6 @@ export function Lightbox({
 
   const goNext = useCallback(() => {
     if (hasNext) {
-      setZoomed(false);
       setImgLoaded(false);
       onNavigate(activeIndex + 1);
     }
@@ -80,23 +78,24 @@ export function Lightbox({
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
-        if (zoomed) setZoomed(false);
+        if (fullscreen) setFullscreen(false);
         else onClose();
       } else if (e.key === 'ArrowLeft') {
         goPrev();
       } else if (e.key === 'ArrowRight') {
         goNext();
       } else if (e.key.toLowerCase() === 'i') {
+        if (fullscreen) setFullscreen(false);
         setShowExif((v) => !v);
-      } else if (e.key.toLowerCase() === 'z') {
-        setZoomed((v) => !v);
+      } else if (e.key.toLowerCase() === 'z' || e.key.toLowerCase() === 'f') {
+        setFullscreen((v) => !v);
       } else if (e.key.toLowerCase() === 'm') {
         setPaperMat((v) => !v);
       }
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [goPrev, goNext, onClose, zoomed]);
+  }, [goPrev, goNext, onClose, fullscreen]);
 
   // Preload adjacent medium images for instant navigation
   useEffect(() => {
@@ -148,103 +147,121 @@ export function Lightbox({
 
   return (
     <div
-      className="animate-lightbox-in fixed inset-0 z-50 flex flex-col transition-colors duration-300"
+      className="animate-lightbox-in fixed inset-0 z-50 flex h-dvh flex-col transition-colors duration-300"
       style={{ backgroundColor: surfaceBg, color: surfaceText }}
       role="dialog"
       aria-modal="true"
       aria-label={`照片详情：${photo.title}`}
     >
-      {/* Top Bar */}
-      <header
-        className="flex h-14 shrink-0 items-center justify-between border-b px-4 sm:px-6"
-        style={{ borderColor: surfaceBorder }}
-      >
-        <div className="flex min-w-0 items-baseline gap-3">
-          <span
-            className="font-mono-tech shrink-0 text-xs tracking-[0.16em]"
-            style={{ color: surfaceMuted }}
-          >
-            {String(activeIndex + 1).padStart(2, '0')} / {String(photos.length).padStart(2, '0')}
-          </span>
-          <span
-            className="hidden h-3 w-px sm:inline-block"
-            style={{ backgroundColor: surfaceBorder }}
-          />
-          <h2 className="font-serif-editorial truncate text-lg tracking-wide">{photo.title}</h2>
-          <span
-            className="font-mono-tech hidden text-[11px] md:inline"
-            style={{ color: surfaceMuted }}
-          >
-            {formatShortDate(photo)}
-          </span>
-        </div>
-
-        <div className="flex items-center gap-1.5 sm:gap-2">
-          {onEditPhoto && (
-            <ToolbarButton
-              onClick={() => onEditPhoto(photo)}
-              title="编辑这张照片的文案（本地开发模式）"
-              paperMat={paperMat}
-              label="编辑"
+      {/* Top Bar (hidden in fullscreen immersive view) */}
+      {!fullscreen && (
+        <header
+          className="flex h-14 shrink-0 items-center justify-between gap-2 border-b px-4 sm:px-6"
+          style={{ borderColor: surfaceBorder }}
+        >
+          <div className="flex min-w-0 items-baseline gap-2.5 sm:gap-3">
+            <span
+              className="font-mono-tech shrink-0 text-xs tracking-[0.16em]"
+              style={{ color: surfaceMuted }}
             >
-              <PenLine className="h-3.5 w-3.5" strokeWidth={1.6} />
-            </ToolbarButton>
-          )}
+              {String(activeIndex + 1).padStart(2, '0')} / {String(photos.length).padStart(2, '0')}
+            </span>
+            <span
+              className="hidden h-3 w-px sm:inline-block"
+              style={{ backgroundColor: surfaceBorder }}
+            />
+            <h2 className="font-serif-editorial truncate text-base tracking-wide sm:text-lg">
+              {photo.title}
+            </h2>
+            <span
+              className="font-mono-tech hidden text-[11px] md:inline"
+              style={{ color: surfaceMuted }}
+            >
+              {formatShortDate(photo)}
+            </span>
+          </div>
 
-          <ToolbarButton
-            onClick={() => setPaperMat((v) => !v)}
-            title="切换画廊底色 (M)"
-            active={paperMat}
-            paperMat={paperMat}
-          >
-            <Contrast className="h-4 w-4" strokeWidth={1.6} />
-          </ToolbarButton>
-
-          <ToolbarButton
-            onClick={() => setZoomed((v) => !v)}
-            title={zoomed ? '适应屏幕 (Z)' : '查看高清原图 (Z)'}
-            active={zoomed}
-            paperMat={paperMat}
-          >
-            {zoomed ? (
-              <Minimize2 className="h-4 w-4" strokeWidth={1.6} />
-            ) : (
-              <Maximize2 className="h-4 w-4" strokeWidth={1.6} />
+          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+            {onEditPhoto && (
+              <ToolbarButton
+                onClick={() => onEditPhoto(photo)}
+                title="编辑这张照片的文案（本地开发模式）"
+                paperMat={paperMat}
+                label="编辑"
+              >
+                <PenLine className="h-3.5 w-3.5" strokeWidth={1.6} />
+              </ToolbarButton>
             )}
-          </ToolbarButton>
 
-          <ToolbarButton
-            onClick={() => setShowExif((v) => !v)}
-            title="展开/收起 EXIF 信息 (I)"
-            active={showExif}
-            paperMat={paperMat}
-            label="EXIF"
-          >
-            <Info className="h-4 w-4" strokeWidth={1.6} />
-          </ToolbarButton>
+            <ToolbarButton
+              onClick={() => setPaperMat((v) => !v)}
+              title="切换画廊底色 (M)"
+              active={paperMat}
+              paperMat={paperMat}
+            >
+              <Contrast className="h-4 w-4" strokeWidth={1.6} />
+            </ToolbarButton>
 
-          <ToolbarButton onClick={onClose} title="关闭 (Esc)" paperMat={paperMat}>
-            <X className="h-4 w-4" strokeWidth={1.7} />
-          </ToolbarButton>
-        </div>
-      </header>
+            <ToolbarButton
+              onClick={() => setFullscreen(true)}
+              title="全屏查看图片 (Z)"
+              active={fullscreen}
+              paperMat={paperMat}
+            >
+              <Maximize2 className="h-4 w-4" strokeWidth={1.6} />
+            </ToolbarButton>
+
+            <ToolbarButton
+              onClick={() => setShowExif((v) => !v)}
+              title="展开/收起 EXIF 信息 (I)"
+              active={showExif}
+              paperMat={paperMat}
+              label="EXIF"
+            >
+              <Info className="h-4 w-4" strokeWidth={1.6} />
+            </ToolbarButton>
+
+            <ToolbarButton onClick={onClose} title="关闭 (Esc)" paperMat={paperMat}>
+              <X className="h-4 w-4" strokeWidth={1.7} />
+            </ToolbarButton>
+          </div>
+        </header>
+      )}
 
       {/* Main Content Area: Stage + Collapsible EXIF Drawer */}
       <div className="flex min-h-0 flex-1 flex-col lg:flex-row">
         {/* Image Stage */}
         <div
           className="relative flex min-h-0 flex-1 items-center justify-center overflow-hidden select-none"
-          onClick={(e) => {
-            if (e.target === e.currentTarget && !zoomed) onClose();
-          }}
         >
+          {/* Floating Exit-Fullscreen Button */}
+          {fullscreen && (
+            <button
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation();
+                setFullscreen(false);
+              }}
+              aria-label="退出全屏"
+              title="恢复详情视图 (Esc / Z)"
+              className="absolute top-4 right-4 z-30 flex h-10 w-10 items-center justify-center rounded-full border backdrop-blur-md transition-all hover:scale-105 cursor-pointer"
+              style={{
+                borderColor: surfaceBorder,
+                backgroundColor: paperMat ? 'rgba(255,255,255,0.78)' : 'rgba(18,18,20,0.72)',
+                color: surfaceText,
+              }}
+            >
+              <Minimize2 className="h-4 w-4" strokeWidth={1.6} />
+            </button>
+          )}
+
           {/* Prev / Next Navigation Buttons */}
-          {hasPrev && !zoomed && (
+          {hasPrev && !fullscreen && (
             <button
               type="button"
               onClick={goPrev}
               aria-label="上一张"
-              className="absolute top-1/2 left-3 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border backdrop-blur-md transition-all hover:scale-105 sm:left-5 cursor-pointer"
+              className="absolute top-1/2 left-3 z-20 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border backdrop-blur-md transition-all hover:scale-105 sm:left-5 sm:h-10 sm:w-10 cursor-pointer"
               style={{
                 borderColor: surfaceBorder,
                 backgroundColor: paperMat ? 'rgba(255,255,255,0.72)' : 'rgba(18,18,20,0.68)',
@@ -254,12 +271,12 @@ export function Lightbox({
               <ChevronLeft className="h-5 w-5" strokeWidth={1.5} />
             </button>
           )}
-          {hasNext && !zoomed && (
+          {hasNext && !fullscreen && (
             <button
               type="button"
               onClick={goNext}
               aria-label="下一张"
-              className="absolute top-1/2 right-3 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border backdrop-blur-md transition-all hover:scale-105 sm:right-5 cursor-pointer"
+              className="absolute top-1/2 right-3 z-20 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border backdrop-blur-md transition-all hover:scale-105 sm:right-5 sm:h-10 sm:w-10 cursor-pointer"
               style={{
                 borderColor: surfaceBorder,
                 backgroundColor: paperMat ? 'rgba(255,255,255,0.72)' : 'rgba(18,18,20,0.68)',
@@ -270,50 +287,50 @@ export function Lightbox({
             </button>
           )}
 
-          {/* Photo Viewport */}
+          {/* Photo Viewport: Strictly constrained to available container height/width so portraits never crop */}
           <div
-            className={`flex h-full w-full items-center justify-center ${
-              zoomed ? 'overflow-auto p-4' : 'p-4 sm:p-8 lg:p-12'
+            onClick={(e) => {
+              if (e.target !== e.currentTarget) return;
+              if (fullscreen) setFullscreen(false);
+              else onClose();
+            }}
+            className={`relative flex h-full w-full items-center justify-center overflow-hidden ${
+              fullscreen
+                ? 'cursor-zoom-out p-2 sm:p-4'
+                : 'p-3 sm:p-8 sm:pb-16 lg:p-12 lg:pb-16'
             }`}
           >
-            <div
-              className="relative flex items-center justify-center"
-              style={{
-                maxWidth: zoomed ? 'none' : '100%',
-                maxHeight: zoomed ? 'none' : '100%',
-              }}
-            >
-              {!imgLoaded && (
-                <img
-                  src={photo.assets.lqip}
-                  alt=""
-                  aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 h-full w-full object-contain blur-xl"
-                />
-              )}
+            {!imgLoaded && (
               <img
-                key={photo.id}
-                src={zoomed ? photo.assets.full : photo.assets.medium}
-                alt={photo.title}
-                onLoad={() => setImgLoaded(true)}
-                onClick={() => setZoomed((v) => !v)}
-                className={`transition-opacity duration-300 ${
-                  zoomed
-                    ? 'max-w-none cursor-zoom-out'
-                    : 'max-h-[calc(100vh-11rem)] max-w-full cursor-zoom-in object-contain lg:max-h-[calc(100vh-9.5rem)]'
-                }`}
-                style={{
-                  opacity: imgLoaded ? 1 : 0.4,
-                  boxShadow: paperMat
-                    ? '0 20px 55px -20px rgba(23, 22, 20, 0.25)'
-                    : '0 24px 64px -18px rgba(0, 0, 0, 0.72)',
-                }}
+                src={photo.assets.lqip}
+                alt=""
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 m-auto max-h-full max-w-full object-contain p-3 blur-xl sm:p-8"
               />
-            </div>
+            )}
+            <img
+              key={photo.id}
+              src={fullscreen ? photo.assets.full : photo.assets.medium}
+              alt={photo.title}
+              onLoad={() => setImgLoaded(true)}
+              onClick={(e) => {
+                e.stopPropagation();
+                setFullscreen((v) => !v);
+              }}
+              className={`relative max-h-full max-w-full object-contain transition-opacity duration-300 ${
+                fullscreen ? 'cursor-zoom-out' : 'cursor-zoom-in'
+              }`}
+              style={{
+                opacity: imgLoaded ? 1 : 0.4,
+                boxShadow: paperMat
+                  ? '0 20px 55px -20px rgba(23, 22, 20, 0.25)'
+                  : '0 24px 64px -18px rgba(0, 0, 0, 0.72)',
+              }}
+            />
           </div>
 
           {/* Subtle Bottom Filmstrip (windowed around active frame for 100+ photo archives) */}
-          {photos.length > 1 && !zoomed && (
+          {photos.length > 1 && !fullscreen && (
             <div className="pointer-events-none absolute right-0 bottom-3 left-0 z-10 hidden justify-center sm:flex">
               <div
                 className="pointer-events-auto flex max-w-[85%] items-center gap-1.5 overflow-x-auto rounded-full border px-2.5 py-1.5 backdrop-blur-md"
@@ -367,9 +384,9 @@ export function Lightbox({
         </div>
 
         {/* Detailed EXIF Inspector Drawer */}
-        {showExif && (
+        {showExif && !fullscreen && (
           <aside
-            className="max-h-[44vh] w-full shrink-0 overflow-y-auto border-t px-5 py-5 lg:max-h-none lg:w-[360px] lg:border-t-0 lg:border-l lg:px-6 lg:py-6"
+            className="max-h-[42dvh] w-full shrink-0 overflow-y-auto border-t px-5 py-5 lg:max-h-none lg:w-[360px] lg:border-t-0 lg:border-l lg:px-6 lg:py-6"
             style={{
               borderColor: surfaceBorder,
               backgroundColor: paperMat ? '#FAF8F3' : '#121214',
@@ -615,7 +632,7 @@ export function Lightbox({
                 style={{ borderColor: surfaceBorder, color: surfaceMuted }}
               >
                 <span>←/→ 切换</span>
-                <span>Z 缩放</span>
+                <span>Z 全屏</span>
                 <span>M 底色</span>
                 <span>I 参数</span>
               </div>
